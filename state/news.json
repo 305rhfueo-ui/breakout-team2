@@ -1,6 +1,6 @@
 {
  "LNTH": {
-  "updated": "2026-11-28T04:04:08.552Z",
+  "updated": "2026-11-28T22:21:16.319Z",
   "items": [
    {
     "title": "Lantheus Presents Data from Two Pivotal Phase 3 Studies of TAUKLARIFY (Florquinitau F 18 Injection) PET Imaging in Early Alzheimer’s Disease",
@@ -47,7 +47,7 @@
   }
  },
  "STN": {
-  "updated": "2026-11-28T04:04:12.006Z",
+  "updated": "2026-11-28T22:21:18.963Z",
   "items": [
    {
     "title": "Stantec Secures $75 Million Dam Modernization Project From City of San Diego",
@@ -184,7 +184,7 @@
   }
  },
  "COR": {
-  "updated": "2026-11-28T04:04:17.007Z",
+  "updated": "2026-11-28T22:21:20.900Z",
   "items": [
    {
     "title": "JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25",
@@ -193,7 +193,7 @@
     "publisher": "GuruFocus.com",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Cencora (COR) Stock Looks Reasonable Following Its 217% Five Year Run",
@@ -321,8 +321,26 @@
   }
  },
  "KO": {
-  "updated": "2026-11-28T04:04:21.683Z",
+  "updated": "2026-11-28T22:21:23.039Z",
   "items": [
+   {
+    "title": "This Dividend King Has Raised Its Payout 54 Straight Years. It's My Top Pick for December.",
+    "url": "https://www.nasdaq.com/articles/dividend-king-has-raised-its-payout-54-straight-years-its-my-top-pick-december",
+    "date": "2026-11-28",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "$1,000 Invested in Berkshire Hathaway Stock 10 Years Ago Is Worth About $3,650. Where Will It Be in 2036?",
+    "url": "https://www.nasdaq.com/articles/1000-invested-berkshire-hathaway-stock-10-years-ago-worth-about-3650-where-will-it-be-2036",
+    "date": "2026-11-28",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "3 Reasons I’d Be Nervous Buying Coca-Cola’s Stock Today",
     "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-d-nervous-buying-034158527.html",
@@ -330,7 +348,7 @@
     "publisher": "TIKR",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Coca-Cola Company, GFI Complete Sale Of 75% Controlling Interest In CCBA",
@@ -339,7 +357,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Coca-Cola (KO) Hands 75% Of Its African Bottler To A Bigger Franchise Partner",
@@ -348,7 +366,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Coca-Cola Completes Major $2.6 Billion Africa Deal",
@@ -357,7 +375,7 @@
     "publisher": "GuruFocus.com",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "If This Dividend King Doubles, Here’s What $10,000 Could Become",
@@ -366,7 +384,7 @@
     "publisher": "24/7 Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Coca-Cola (KO) Up 6.4% Since Last Earnings Report: Can It Continue?",
@@ -405,15 +423,6 @@
     "isNew": false
    },
    {
-    "title": "Coca-Cola (KO) Just Reclaimed the 20-Day Moving Average",
-    "url": "https://www.nasdaq.com/articles/coca-cola-ko-just-reclaimed-20-day-moving-average",
-    "date": "2026-11-25",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Here’s How Many Coca-Cola Shares It Takes to Earn $1,300 Every Quarter in Dividends",
     "url": "https://www.nasdaq.com/articles/heres-how-many-coca-cola-shares-it-takes-earn-1300-every-quarter-dividends",
     "date": "2026-11-25",
@@ -446,15 +455,6 @@
     "date": "2026-11-25",
     "publisher": "CNBC",
     "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Prediction: Here's What $10,000 in Coca-Cola Could Pay You in Dividends by 2036",
-    "url": "https://www.nasdaq.com/articles/prediction-heres-what-10000-coca-cola-could-pay-you-dividends-2036",
-    "date": "2026-11-24",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
     "paywall": false,
     "isNew": false
    },
@@ -539,7 +539,7 @@
   }
  },
  "GRVY": {
-  "updated": "2026-11-28T04:04:25.970Z",
+  "updated": "2026-11-28T22:21:25.243Z",
   "items": [
    {
     "title": "Gravity Q3 Earnings Climb 7.7%",
@@ -559,7 +559,7 @@
   }
  },
  "GHC": {
-  "updated": "2026-11-28T04:04:31.057Z",
+  "updated": "2026-11-28T22:21:27.015Z",
   "items": [
    {
     "title": "Kaplan Earns 2027 Military Friendly® Employer Gold and Military Spouse Friendly® Employer Designations",
@@ -642,7 +642,7 @@
   }
  },
  "VIK": {
-  "updated": "2026-11-28T04:04:35.706Z",
+  "updated": "2026-11-28T22:21:29.572Z",
   "items": [
    {
     "title": "Viking Takes Delivery of Newest Ocean Ship",
@@ -824,7 +824,7 @@
   }
  },
  "JJSF": {
-  "updated": "2026-11-28T04:04:40.038Z",
+  "updated": "2026-11-28T22:21:32.449Z",
   "items": [
    {
     "title": "3 Top Dividend Stocks To Watch With Up To 4% Yield",
@@ -952,7 +952,7 @@
   }
  },
  "PDD": {
-  "updated": "2026-11-28T04:04:43.100Z",
+  "updated": "2026-11-28T22:21:35.065Z",
   "items": [
    {
     "title": "PDD: 3 Key Takeaways for Long-Term Investors",
@@ -1125,8 +1125,17 @@
   }
  },
  "KYMR": {
-  "updated": "2026-11-28T04:04:46.876Z",
+  "updated": "2026-11-28T22:21:37.031Z",
   "items": [
+   {
+    "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+    "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
+    "date": "2026-11-27",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Was There An Early Sign Kymera Stock Would Run?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/early-sign-kymera-stock-run-194828736.html",
@@ -1134,16 +1143,7 @@
     "publisher": "Trefis",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-    "url": "https://finance.yahoo.com/healthcare/articles/kymera-therapeutics-oral-eczema-drug-141207843.html",
-    "date": "2026-11-27",
-    "publisher": "MarketBeat",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Kymera Therapeutics, Inc. Enters into Underwriting Agreement for Common Stock Offering",
@@ -1315,15 +1315,6 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Can KYMR's Targeted Protein Degradation Pipeline Drive Future Growth?",
-    "url": "https://www.nasdaq.com/articles/can-kymrs-targeted-protein-degradation-pipeline-drive-future-growth",
-    "date": "2026-10-19",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
@@ -1334,7 +1325,7 @@
   }
  },
  "MIRM": {
-  "updated": "2026-11-28T04:04:50.236Z",
+  "updated": "2026-11-28T22:21:37.039Z",
   "items": [
    {
     "title": "Mirum Pharmaceuticals (MIRM) Stock Gets Fair Value Bump After Phase 3 Wins And Target Hikes",
@@ -1471,7 +1462,7 @@
   }
  },
  "DNTH": {
-  "updated": "2026-11-28T04:04:54.962Z",
+  "updated": "2026-11-28T22:21:37.045Z",
   "items": [
    {
     "title": "Dianthus Therapeutics (DNTH) Stock May Be Fully Priced After A 7x Run",
@@ -1480,7 +1471,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "How Much Upside is Left in Dianthus Therapeutics, Inc. (DNTH)? Wall Street Analysts Think 37.15%",
@@ -1572,7 +1563,7 @@
   }
  },
  "BIIB": {
-  "updated": "2026-11-28T04:04:58.940Z",
+  "updated": "2026-11-28T22:21:37.052Z",
   "items": [
    {
     "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
@@ -1581,7 +1572,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Neurology Clinical Trials - Global Strategic Business Report 2026: Capitalize on the Surge to $7.9 Billion by 2032 as IQVIA, ICON, Biogen, AbbVie, and Eisai Vie for Share",
@@ -1590,7 +1581,7 @@
     "publisher": "GlobeNewswire",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Michael Kreppel-Friedbichler Appointed New COO of AOP Health",
@@ -1736,7 +1727,7 @@
   }
  },
  "A": {
-  "updated": "2026-11-28T04:05:05.864Z",
+  "updated": "2026-11-28T22:21:39.727Z",
   "items": [
    {
     "title": "Agilent and Chulalongkorn University Open First Experience Center in Thailand",
@@ -1963,7 +1954,7 @@
   }
  },
  "ABBV": {
-  "updated": "2026-11-28T04:05:09.991Z",
+  "updated": "2026-11-28T22:21:41.666Z",
   "items": [
    {
     "title": "Pfizer's 6% Yield vs. AbbVie's 53-Year Dividend Streak: Which Stock Is the Better Buy?",
@@ -1972,7 +1963,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Where Will AbbVie Stock Be in 5 Years? Its 2 Immunology Blockbusters Are Still Growing 20%-Plus per Year",
@@ -1981,7 +1972,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Can BMY's Cobenfy Unlock Growth in Alzheimer's Psychosis?",
@@ -1990,7 +1981,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Is AbbVie Stock Outperforming the S&P 500?",
@@ -1999,7 +1990,7 @@
     "publisher": "Barchart",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "AbbVie Inc. (ABBV) Is Moving Beyond Humira. Is ABBV Stock a Buy for 2027?",
@@ -2008,7 +1999,7 @@
     "publisher": "Insider Monkey",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "AbbVie's (ABBV) RINVOQ Becomes First FDA-Approved Systemic Treatment For Vitiligo",
@@ -2118,7 +2109,7 @@
   }
  },
  "KRYS": {
-  "updated": "2026-11-28T04:05:14.105Z",
+  "updated": "2026-11-28T22:21:43.886Z",
   "items": [
    {
     "title": "Krystal Biotech Readout on Hailey-Hailey Disease Treatment Seen Offering Upside, RBC Says",
@@ -2246,7 +2237,7 @@
   }
  },
  "CHKP": {
-  "updated": "2026-11-28T04:05:18.561Z",
+  "updated": "2026-11-28T22:21:45.721Z",
   "items": [
    {
     "title": "How Investors Are Reacting To Check Point Stock As FedRAMP Approval Supports 2027 Growth Plan",
@@ -2338,7 +2329,7 @@
   }
  },
  "COKE": {
-  "updated": "2026-11-28T04:05:22.451Z",
+  "updated": "2026-11-28T22:21:49.271Z",
   "items": [
    {
     "title": "Coca Cola Consolidated (COKE) Stock Looks Expensive As Its 269% Five Year Run Continues",
@@ -2367,7 +2358,7 @@
   }
  },
  "NPK": {
-  "updated": "2026-11-28T04:05:26.794Z",
+  "updated": "2026-11-28T22:21:51.969Z",
   "items": [
    {
     "title": "Learn Why The Bull Case For National Presto Industries Stock Could Change Following Strong Earnings Report",
