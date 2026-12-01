@@ -32,14 +32,72 @@ svg text{font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif}
 <body>
 <a class="back" href="index.html">← 대시보드로</a>
 <h1>📘 브레이크아웃팀2는 어떻게 움직이나요?</h1>
-<p class="dim sm">처음 보는 분을 위한 설명서입니다. 2026-11-22 기준 규칙입니다.</p>
+<p class="dim sm">처음 보는 분을 위한 설명서입니다. 2026-11-22 기준 규칙입니다. (12-01 쿨라매기 설명 추가)</p>
 
 <div class="lead"><b>한 줄 요약:</b> 크게 오른 종목이 한동안 쉬다가(가격 폭이 좁아짐) <b>거래량과 함께 다시 튀어 오르는 첫날</b>을 숫자로 찾아냅니다. 바탕은 미국 트레이더 쿨라매기(Qullamaggie)의 "강하게 오른 뒤 횡보 수렴 → 돌파" 방식이고, 사람 눈으로 하던 "수렴했나?"를 <b>볼린저 밴드</b>라는 숫자로 바꾼 것입니다.</div>
 
-<div class="toc"><b>목차</b><ol>
-<li><a href="#bb">볼린저 밴드란</a></li><li><a href="#sq">수렴 → 돌파: 6가지 조건</a></li><li><a href="#rs">RS 상위 2%와 150일선</a></li>
+<div class="toc"><b>목차</b><ol start="0">
+<li><a href="#qm">쿨라매기 전략이란</a></li><li><a href="#bb">볼린저 밴드란</a></li><li><a href="#sq">수렴 → 돌파: 6가지 조건</a></li><li><a href="#rs">RS 상위 2%와 150일선</a></li>
 <li><a href="#cat">촉매 등급표</a></li><li><a href="#team">두 에이전트와 실장, 모의투자</a></li><li><a href="#mkt">시장 신호등과 투자 비중</a></li>
 <li><a href="#sell">매도 규칙</a></li><li><a href="#track">돌파 뒤 60일 추적</a></li><li><a href="#test">검증 결과</a></li><li><a href="#limit">한계와 주의</a></li><li><a href="#dict">용어 사전</a></li></ol></div>
+
+<h2 id="qm">0. 먼저, 쿨라매기 전략이란</h2>
+<p><b>쿨라매기(Kristjan Kullamägi, 스웨덴)</b>는 적은 돈으로 시작해 큰 자산을 만든 것으로 알려진 개인 트레이더입니다. 매매 방법을 유튜브·트위치 방송으로 공개해 널리 알려졌습니다. 이 팀의 바탕이 된 것은 그의 대표 방법인 <b>"돌파(Breakout)" 셋업</b>입니다.</p>
+<div class="box"><b>쉽게 비유하면:</b> 달리기 선수가 한 번 크게 앞서 달린 뒤 <b>잠깐 숨을 고르고</b>, 다시 출발 신호가 울려 <b>뛰쳐나가는 순간</b>에 같이 올라타는 방법입니다. 처음부터 잘 달린 선수(강한 종목)만 골라서, 쉬었다가 다시 달리기 시작하는 순간을 노립니다.</div>
+<figure>
+<svg viewBox="0 0 720 400" role="img" aria-label="쿨라매기 돌파 셋업 세 단계: 크게 오름, 쉬면서 폭이 좁아짐, 거래량과 함께 돌파">
+  <rect x="230" y="98" width="300" height="72" fill="var(--base)"/>
+  <line x1="230" y1="20" x2="230" y2="390" stroke="var(--bd)" stroke-dasharray="4 4"/>
+  <line x1="530" y1="20" x2="530" y2="390" stroke="var(--bd)" stroke-dasharray="4 4"/>
+  <g font-size="15" font-weight="800" text-anchor="middle">
+    <text x="130" y="34" fill="var(--grn)">① 크게 오른다</text>
+    <text x="380" y="34" fill="var(--yel)">② 쉬면서 좁아진다</text>
+    <text x="625" y="34" fill="var(--acc)">③ 거래량과 함께 뚫는다</text>
+  </g>
+  <g font-size="13" fill="var(--dim)" text-anchor="middle">
+    <text x="130" y="54">1~3개월에 +30~100% 이상</text>
+    <text x="380" y="54">보통 2~8주 · 저점은 높아지고 폭은 좁아짐</text>
+    <text x="625" y="54">쉬던 구간의 고점을 넘는 날</text>
+  </g>
+  <path d="M30 300 L80 270 L120 240 L160 190 L200 140 L230 110 L270 160 L310 118 L350 152 L390 122 L430 145 L470 127 L505 138 L530 130 L560 96 L600 104 L640 86 L700 72" fill="none" stroke="var(--tx)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M30 315 L120 280 L230 185 L320 160 L430 150 L530 142 L610 126 L700 112" fill="none" stroke="var(--pur)" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="170" y="300" fill="var(--pur)" font-size="13">10·20일 이동평균선</text>
+  <line x1="530" y1="140" x2="660" y2="140" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="664" y="144" fill="var(--red)" font-size="13">손절선</text>
+  <circle cx="560" cy="96" r="9" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <text x="546" y="92" fill="var(--acc)" font-size="14" font-weight="800" text-anchor="end">매수</text>
+  <text x="380" y="192" fill="var(--yel)" font-size="13" text-anchor="middle">위아래로 흔들림이 점점 작아짐</text>
+  <line x1="20" y1="390" x2="700" y2="390" stroke="var(--bd)"/>
+  <text x="20" y="335" fill="var(--dim)" font-size="13">거래량</text>
+  <g fill="var(--grn)" opacity=".75"><rect x="60" y="352" width="10" height="38"/><rect x="90" y="348" width="10" height="42"/><rect x="120" y="350" width="10" height="40"/><rect x="150" y="345" width="10" height="45"/><rect x="180" y="349" width="10" height="41"/><rect x="210" y="354" width="10" height="36"/></g>
+  <g fill="var(--gry)" opacity=".7"><rect x="250" y="362" width="10" height="28"/><rect x="285" y="366" width="10" height="24"/><rect x="320" y="370" width="10" height="20"/><rect x="355" y="373" width="10" height="17"/><rect x="390" y="376" width="10" height="14"/><rect x="425" y="378" width="10" height="12"/><rect x="460" y="380" width="10" height="10"/><rect x="495" y="381" width="10" height="9"/></g>
+  <rect x="553" y="338" width="14" height="52" fill="var(--acc)"/>
+  <g fill="var(--acc)" opacity=".5"><rect x="590" y="360" width="10" height="30"/><rect x="625" y="364" width="10" height="26"/><rect x="660" y="366" width="10" height="24"/></g>
+  <text x="380" y="356" fill="var(--dim)" font-size="13" text-anchor="middle">거래량이 마름 (팔 사람이 다 팔았다)</text>
+  <text x="560" y="330" fill="var(--acc)" font-size="13" font-weight="700" text-anchor="middle">거래량 폭발</text>
+</svg>
+<figcaption>예시 그림입니다(실제 종목 아님). 돌파 뒤에는 오르면 일부를 팔아 이익을 챙기고, 나머지는 이동평균선을 깰 때까지 들고 갑니다.</figcaption>
+</figure>
+<h3>세 단계를 쉬운 말로</h3>
+<ol class="steps">
+<li><b>크게 오른 종목만 본다.</b> 최근 1·3·6개월 동안 시장에서 가장 많이 오른 종목(상위 1~2%)부터 추립니다. 이미 사람들이 좋아하는 "주도주"라는 증거입니다.</li>
+<li><b>쉬는 모습을 기다린다.</b> 크게 오른 뒤에는 보통 몇 주 쉬어 갑니다. 이때 가격이 좁은 범위에서 오르내리고, 거래량이 줄어듭니다. 팔고 싶은 사람은 이 사이에 다 팔고 나간다는 뜻입니다.</li>
+<li><b>다시 뚫는 날 산다.</b> 쉬던 구간의 위쪽을 거래량과 함께 뚫고 올라가는 날이 매수 신호입니다. 손절은 가깝게 둡니다(원래는 그날 저가). 틀리면 작게 잃고, 맞으면 크게 버는 구조입니다.</li>
+</ol>
+<p><b>왜 통할까요?</b> 강한 종목은 한동안 계속 강한 경향(모멘텀)이 있습니다. 쉬는 동안 팔 물량이 줄어들어, 다시 사람들이 몰리면 적은 매수로도 빠르게 오릅니다. 다만 모든 돌파가 성공하지는 않습니다. 쿨라매기 본인도 <b>여러 번 작게 잃고, 가끔 크게 버는</b> 방식이라고 설명합니다.</p>
+<h3>쿨라매기 원래 방식 vs 팀2</h3>
+<p>쿨라매기는 차트를 <b>눈으로</b> 보고 장중에 매매합니다. 직장인은 그렇게 할 시간이 없어서, 팀2는 같은 생각을 <b>숫자 규칙</b>으로 바꾸고 <b>장 마감 후 판단 → 다음 날 시가 실행</b>으로 고쳤습니다.</p>
+<table>
+<tr><th>항목</th><th>쿨라매기 원래</th><th>팀2</th></tr>
+<tr><td>강한 종목 고르기</td><td>1·3·6개월 상승률 상위 1~2%</td><td>RS 1·3·6개월 중 하나라도 <b>상위 2%</b> (① RS 돌파)</td></tr>
+<tr><td>"쉬었나?" 판단</td><td>차트를 눈으로 보고 "좁아졌다"</td><td>전날 <b>볼린저 폭 0.25 이하</b> (숫자)</td></tr>
+<tr><td>"뚫었나?" 판단</td><td>쉬던 구간 고점을 장중에 넘는 순간</td><td>당일 <b>종가가 상단 밴드 위</b> + 밴드 벌어짐 + 거래량 50일 평균 위</td></tr>
+<tr><td>매수 시점</td><td>장중, 넘는 순간</td><td><b>다음 날 시가</b> (장중 대응 불가)</td></tr>
+<tr><td>손절</td><td>돌파한 날의 저가</td><td>매수가 − <b>ADR 1배</b>, 종가 기준</td></tr>
+<tr><td>매도</td><td>며칠 뒤 일부 팔고, 나머지는 10·20일선 깰 때까지</td><td>신고가인데 상단 아래 마감 → 1/3, 나머지는 20일선 (촉매 있으면 50·200일선까지 나눠서)</td></tr>
+<tr><td>재료(실적 등)</td><td>실적 갭 상승은 별도 셋업 "EP(에피소딕 피벗)"</td><td>AI 촉매 등급 S/A로 따로 봄 (② 촉매 돌파, 검증 중)</td></tr>
+</table>
+<p class="dim sm">쿨라매기에 대한 설명은 그가 공개한 방송·글로 널리 알려진 내용을 쉽게 정리한 것입니다. 숫자(1~2%, 2~8주 등)는 대략적인 기준이며 그가 정한 엄격한 규칙은 아닙니다.</p>
 
 <h2 id="bb">1. 볼린저 밴드란</h2>
 <p>최근 20일 종가의 평균선(=20일 이동평균선, <b>중심선</b>) 위아래로 "평소 흔들리는 정도"만큼 띠를 그린 것입니다. 위쪽 선을 <b>상단 밴드</b>, 아래쪽 선을 <b>하단 밴드</b>라고 합니다. 띠 폭은 표준편차의 2배씩입니다.</p>
