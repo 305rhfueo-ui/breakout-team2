@@ -1,16 +1,7 @@
 {
  "LNTH": {
-  "updated": "2026-11-29T22:17:35.083Z",
+  "updated": "2026-12-01T04:38:07.411Z",
   "items": [
-   {
-    "title": "Lantheus Presents Data from Two Pivotal Phase 3 Studies of TAUKLARIFY (Florquinitau F 18 Injection) PET Imaging in Early Alzheimer’s Disease",
-    "url": "https://finance.yahoo.com/healthcare/articles/lantheus-presents-data-two-pivotal-140000573.html",
-    "date": "2026-11-16",
-    "publisher": "GlobeNewswire",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
    {
     "title": "SEC 8-K · 기타 중요사건",
     "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526453913/d166239d8k.htm",
@@ -42,13 +33,22 @@
   "sources": {
    "nasdaq": 4,
    "cnbc": 0,
-   "yahoo": 1,
+   "yahoo": 0,
    "sec": 8
   }
  },
  "STN": {
-  "updated": "2026-11-29T22:17:38.853Z",
+  "updated": "2026-12-01T04:38:10.694Z",
   "items": [
+   {
+    "title": "North America Lithium and Gold Corp. Identifies Extensive 3/4 Mile by 2.5 Mile Pegmatite Swarm at Midnight Owl",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/north-america-lithium-gold-corp-140000319.html",
+    "date": "2026-11-30",
+    "publisher": "TMX Newsfile",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Stantec Secures $75 Million Dam Modernization Project From City of San Diego",
     "url": "https://finance.yahoo.com/markets/stocks/articles/stantec-secures-75-million-dam-123027430.html",
@@ -177,14 +177,14 @@
    }
   ],
   "sources": {
-   "nasdaq": 15,
+   "nasdaq": 14,
    "cnbc": 0,
-   "yahoo": 2,
+   "yahoo": 3,
    "sec": 0
   }
  },
  "COR": {
-  "updated": "2026-11-29T22:17:42.989Z",
+  "updated": "2026-12-01T04:38:14.112Z",
   "items": [
    {
     "title": "JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25",
@@ -321,11 +321,56 @@
   }
  },
  "KO": {
-  "updated": "2026-11-29T22:17:48.145Z",
+  "updated": "2026-12-01T04:38:17.028Z",
   "items": [
    {
-    "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
-    "url": "https://www.nasdaq.com/articles/meet-dividend-stock-warren-buffett-backed-decades-heres-why-greg-abel-still-holding",
+    "title": "This 3 Stock Combination Pays Dividends Nearly Every Month",
+    "url": "https://www.nasdaq.com/articles/3-stock-combination-pays-dividends-nearly-every-month",
+    "date": "2026-12-01",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Coca-Cola Is a Great Dividend Stock, but Has It Gotten Too Expensive?",
+    "url": "https://www.nasdaq.com/articles/coca-cola-great-dividend-stock-has-it-gotten-too-expensive",
+    "date": "2026-11-30",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends",
+    "url": "https://www.nasdaq.com/articles/warren-buffett-paid-13-billion-coca-cola-heres-what-it-now-pays-berkshire-hathaway-0",
+    "date": "2026-11-30",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+    "url": "https://www.nasdaq.com/articles/id-put-1000-dividend-king-start-december-and-never-sell",
+    "date": "2026-11-30",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Coca-Cola’s New CEO Just Filed to Sell $9 Million of Stock Near Its High",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ceo-just-filed-192219455.html",
+    "date": "2026-11-30",
+    "publisher": "24/7 Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
+    "url": "https://www.nasdaq.com/articles/coca-cola-vs-starbucks-two-iconic-brands-one-generates-nearly-6-times-more-profit-which",
     "date": "2026-11-29",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
@@ -333,13 +378,13 @@
     "isNew": true
    },
    {
-    "title": "3 Great Dividend Stocks To Own In November 2026",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-170806996.html",
+    "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
+    "url": "https://www.nasdaq.com/articles/meet-dividend-stock-warren-buffett-backed-decades-heres-why-greg-abel-still-holding",
     "date": "2026-11-29",
-    "publisher": "Simply Wall St.",
-    "via": "Yahoo",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "This Dividend King Has Raised Its Payout 54 Straight Years. It's My Top Pick for December.",
@@ -360,82 +405,10 @@
     "isNew": false
    },
    {
-    "title": "3 Reasons I’d Be Nervous Buying Coca-Cola’s Stock Today",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-d-nervous-buying-034158527.html",
-    "date": "2026-11-28",
-    "publisher": "TIKR",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Coca-Cola Company, GFI Complete Sale Of 75% Controlling Interest In CCBA",
     "url": "https://www.nasdaq.com/articles/coca-cola-company-gfi-complete-sale-75-controlling-interest-ccba",
     "date": "2026-11-27",
     "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Coca-Cola (KO) Hands 75% Of Its African Bottler To A Bigger Franchise Partner",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-hands-75-161050734.html",
-    "date": "2026-11-27",
-    "publisher": "Simply Wall St.",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Coca-Cola (KO) Up 6.4% Since Last Earnings Report: Can It Continue?",
-    "url": "https://www.nasdaq.com/articles/coca-cola-ko-64-last-earnings-report-can-it-continue",
-    "date": "2026-11-26",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Forget the Market's Hottest Stocks. This Boring Dividend Stock Is Where I'd Put $1,000 Before 2027.",
-    "url": "https://www.nasdaq.com/articles/forget-markets-hottest-stocks-boring-dividend-stock-where-id-put-1000-2027-0",
-    "date": "2026-11-26",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Coca-Cola vs. Keurig Dr Pepper: Which Beverage Stock Looks Stronger?",
-    "url": "https://www.nasdaq.com/articles/coca-cola-vs-keurig-dr-pepper-which-beverage-stock-looks-stronger",
-    "date": "2026-11-26",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Coca-Cola Is the Most Boring Stock I Own. After 64 Years of Dividend Raises, I'll Never Sell.",
-    "url": "https://www.nasdaq.com/articles/coca-cola-most-boring-stock-i-own-after-64-years-dividend-raises-ill-never-sell-0",
-    "date": "2026-11-26",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Here’s How Many Coca-Cola Shares It Takes to Earn $1,300 Every Quarter in Dividends",
-    "url": "https://www.nasdaq.com/articles/heres-how-many-coca-cola-shares-it-takes-earn-1300-every-quarter-dividends",
-    "date": "2026-11-25",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Coca-Cola Has Raised Its Dividend 64 Straight Years. Here's What $10,000 Will Pay You in 2027.",
-    "url": "https://www.nasdaq.com/articles/coca-cola-has-raised-its-dividend-64-straight-years-heres-what-10000-will-pay-you-2027-0",
-    "date": "2026-11-25",
-    "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
@@ -495,15 +468,6 @@
     "isNew": false
    },
    {
-    "title": "Tuesday, October 27, 2026: Cramer wants to buy this shipping giant's stock",
-    "url": "https://www.cnbc.com/investingclub/video/2026/10/27/tuesday-october-27-2026-cramer-wants-to-buy-this-shipping-giants-stock.html",
-    "date": "2026-10-27",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Tuesday's stock stories: What’s likely to move the market in the next session",
     "url": "https://www.cnbc.com/2026/10/26/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
     "date": "2026-10-26",
@@ -523,14 +487,14 @@
    }
   ],
   "sources": {
-   "nasdaq": 10,
+   "nasdaq": 9,
    "cnbc": 8,
-   "yahoo": 5,
+   "yahoo": 3,
    "sec": 8
   }
  },
  "GRVY": {
-  "updated": "2026-11-29T22:17:50.871Z",
+  "updated": "2026-12-01T04:38:21.442Z",
   "items": [
    {
     "title": "Gravity Q3 Earnings Climb 7.7%",
@@ -550,8 +514,17 @@
   }
  },
  "GHC": {
-  "updated": "2026-11-29T22:17:55.913Z",
+  "updated": "2026-12-01T04:38:25.006Z",
   "items": [
+   {
+    "title": "Kaplan Survey: Little Has Changed as Most Colleges Continue to Keep Applicants Guessing About GenAI Rules for Admissions Essays",
+    "url": "https://finance.yahoo.com/technology/ai/articles/kaplan-survey-little-changed-most-135500877.html",
+    "date": "2026-11-30",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Kaplan Earns 2027 Military Friendly® Employer Gold and Military Spouse Friendly® Employer Designations",
     "url": "https://finance.yahoo.com/small-business/articles/kaplan-earns-2027-military-friendly-135500998.html",
@@ -584,15 +557,6 @@
     "url": "https://finance.yahoo.com/healthcare/articles/residential-home-health-hospice-receives-130000198.html",
     "date": "2026-11-17",
     "publisher": "PR Newswire",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Graham Holdings (GHC) Stock Looks About Right For Its Earnings",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/graham-holdings-ghc-stock-looks-232329920.html",
-    "date": "2026-11-16",
-    "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -633,8 +597,17 @@
   }
  },
  "VIK": {
-  "updated": "2026-11-29T22:17:59.683Z",
+  "updated": "2026-12-01T04:38:28.286Z",
   "items": [
+   {
+    "title": "Viking Takes Delivery of Newest Ocean Ship",
+    "url": "https://finance.yahoo.com/energy/articles/viking-takes-delivery-newest-ocean-213000433.html",
+    "date": "2026-11-25",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "RCL or VIK: Which Is the Better Value Stock Right Now?",
     "url": "https://www.nasdaq.com/articles/rcl-or-vik-which-better-value-stock-right-now",
@@ -645,6 +618,24 @@
     "isNew": false
    },
    {
+    "title": "Viking Holdings Insider Sold Shares Worth $7,410,348, According to a Recent SEC Filing",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/viking-holdings-insider-sold-shares-082822091.html",
+    "date": "2026-11-20",
+    "publisher": "MT Newswires",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Viking Holdings Stock Earnings Miss After River Cruise Disruptions##",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/viking-holdings-stock-earnings-miss-101958710.html",
+    "date": "2026-11-19",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
     "title": "Viking’s Low-Water Miss Looks Like a Buy-the-Dip Opportunity",
     "url": "https://www.nasdaq.com/articles/vikings-low-water-miss-looks-buy-dip-opportunity",
     "date": "2026-11-18",
@@ -652,6 +643,15 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
+   },
+   {
+    "title": "Viking Takes Delivery of Newest River Ship in Europe",
+    "url": "https://finance.yahoo.com/media-advertising/articles/viking-takes-delivery-newest-river-211500935.html",
+    "date": "2026-11-18",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
    },
    {
     "title": "Viking (VIK) Q3 2026 Earnings Call Transcript",
@@ -774,12 +774,12 @@
   "sources": {
    "nasdaq": 14,
    "cnbc": 4,
-   "yahoo": 0,
+   "yahoo": 6,
    "sec": 0
   }
  },
  "JJSF": {
-  "updated": "2026-11-29T22:18:03.048Z",
+  "updated": "2026-12-01T04:38:33.393Z",
   "items": [
    {
     "title": "3 Top Dividend Stocks To Watch With Up To 4% Yield",
@@ -907,7 +907,7 @@
   }
  },
  "PDD": {
-  "updated": "2026-11-29T22:18:08.085Z",
+  "updated": "2026-12-01T04:38:38.045Z",
   "items": [
    {
     "title": "PDD: 3 Key Takeaways for Long-Term Investors",
@@ -1080,8 +1080,26 @@
   }
  },
  "KYMR": {
-  "updated": "2026-11-29T22:18:12.965Z",
+  "updated": "2026-12-01T04:38:41.217Z",
   "items": [
+   {
+    "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
+    "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html",
+    "date": "2026-11-30",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Kymera Therapeutics Insider Sold Shares Worth $132,380,833, According to a Recent SEC Filing",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kymera-therapeutics-insider-sold-shares-084644379.html",
+    "date": "2026-11-30",
+    "publisher": "MT Newswires",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Kymera Therapeutics (KYMR) Stock Gets Fair Value Boost After KT 621 Phase 2b Data",
     "url": "https://finance.yahoo.com/healthcare/articles/kymera-therapeutics-kymr-stock-gets-220708497.html",
@@ -1089,7 +1107,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
@@ -1191,15 +1209,6 @@
     "isNew": false
    },
    {
-    "title": "Kymera Therapeutics Posts 'Solid Win' in Phase 2b Results, But Upside Likely Priced In, RBC Says",
-    "url": "https://finance.yahoo.com/healthcare/articles/kymera-therapeutics-posts-apos-solid-164542597.html",
-    "date": "2026-11-24",
-    "publisher": "MT Newswires",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "SEC 8-K · 중요 계약 체결, 기타 중요사건, 재무제표·첨부",
     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526476205/d94169d8k.htm",
     "date": "2026-11-24",
@@ -1283,13 +1292,13 @@
   ],
   "sources": {
    "nasdaq": 12,
-   "cnbc": 0,
+   "cnbc": 1,
    "yahoo": 9,
    "sec": 8
   }
  },
  "MIRM": {
-  "updated": "2026-11-29T22:18:16.879Z",
+  "updated": "2026-12-01T04:38:45.816Z",
   "items": [
    {
     "title": "Mirum Pharmaceuticals (MIRM) Stock Gets Fair Value Bump After Phase 3 Wins And Target Hikes",
@@ -1426,8 +1435,17 @@
   }
  },
  "DNTH": {
-  "updated": "2026-11-29T22:18:21.206Z",
+  "updated": "2026-12-01T04:38:48.905Z",
   "items": [
+   {
+    "title": "Dianthus Therapeutics to Participate in Two Investor Conferences During December",
+    "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-participate-two-investor-120000312.html",
+    "date": "2026-11-30",
+    "publisher": "GlobeNewswire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Dianthus Therapeutics (DNTH) Stock May Be Fully Priced After A 7x Run",
     "url": "https://finance.yahoo.com/markets/stocks/articles/dianthus-therapeutics-dnth-stock-may-121622192.html",
@@ -1522,13 +1540,22 @@
   "sources": {
    "nasdaq": 10,
    "cnbc": 0,
-   "yahoo": 2,
+   "yahoo": 3,
    "sec": 8
   }
  },
  "BIIB": {
-  "updated": "2026-11-29T22:18:25.926Z",
+  "updated": "2026-12-01T04:38:52.629Z",
   "items": [
+   {
+    "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+    "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
+    "date": "2026-11-30",
+    "publisher": "MarketBeat",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
     "url": "https://www.nasdaq.com/articles/biogen-biib-47-last-earnings-report-can-it-continue",
@@ -1602,15 +1629,6 @@
     "isNew": false
    },
    {
-    "title": "Clarity AD CSF Substudy Findings on Lecanemab Treatment and α-Synuclein Co-Pathology Presented at CTAD 2026",
-    "url": "https://finance.yahoo.com/healthcare/articles/clarity-ad-csf-substudy-findings-183500053.html",
-    "date": "2026-11-19",
-    "publisher": "GlobeNewswire",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Biogen Reports Two-Year Data Showing Continued Benefit Of Dianersen In Early Alzheimer's Disease",
     "url": "https://www.nasdaq.com/articles/biogen-reports-two-year-data-showing-continued-benefit-dianersen-early-alzheimers-disease",
     "date": "2026-11-18",
@@ -1665,15 +1683,6 @@
     "isNew": false
    },
    {
-    "title": "Eisai, Biogen Report Five-Year Leqembi Data Showing Sustained Alzheimer's Benefit",
-    "url": "https://www.nasdaq.com/articles/eisai-biogen-report-five-year-leqembi-data-showing-sustained-alzheimers-benefit",
-    "date": "2026-11-17",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm",
     "date": "2026-10-28",
@@ -1684,15 +1693,24 @@
    }
   ],
   "sources": {
-   "nasdaq": 9,
-   "cnbc": 8,
+   "nasdaq": 8,
+   "cnbc": 7,
    "yahoo": 8,
    "sec": 8
   }
  },
  "A": {
-  "updated": "2026-11-29T22:18:30.931Z",
+  "updated": "2026-12-01T04:38:55.889Z",
   "items": [
+   {
+    "title": "Global Deoxyribonucleic Acid (DNA) Damage Repair Enzyme Mixes Market Report 2026 | Capitalize on 10% CAGR with Thermo Fisher, Merck, Agilent and QIAGEN Advancing AI-Driven Genomics",
+    "url": "https://finance.yahoo.com/healthcare/articles/global-deoxyribonucleic-acid-dna-damage-154100216.html",
+    "date": "2026-11-30",
+    "publisher": "GlobeNewswire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Agilent and Chulalongkorn University Open First Experience Center in Thailand",
     "url": "https://finance.yahoo.com/healthcare/articles/agilent-chulalongkorn-university-open-first-023000059.html",
@@ -1788,15 +1806,6 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/agilent-earnings-analysis-questions-answered-182934756.html",
     "date": "2026-11-24",
     "publisher": "Investing.com",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Piper Sandler Adjusts Agilent Technologies Price Target to $190 From $160",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-adjusts-agilent-technologies-172958134.html",
-    "date": "2026-11-24",
-    "publisher": "MT Newswires",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -1909,8 +1918,44 @@
   }
  },
  "ABBV": {
-  "updated": "2026-11-29T22:18:35.039Z",
+  "updated": "2026-12-01T04:39:00.331Z",
   "items": [
+   {
+    "title": "Investors Heavily Search AbbVie Inc. (ABBV): Here is What You Need to Know",
+    "url": "https://www.nasdaq.com/articles/investors-heavily-search-abbvie-inc-abbv-here-what-you-need-know-0",
+    "date": "2026-11-30",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "8 Big Funds Bought AbbVie Last Quarter, While 6 Sold. Who’s Right?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/8-big-funds-bought-abbvie-150718620.html",
+    "date": "2026-11-30",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "What Is The Best Case For AbbVie Stock Now?",
+    "url": "https://finance.yahoo.com/healthcare/articles/best-case-abbvie-stock-now-135251630.html",
+    "date": "2026-11-30",
+    "publisher": "Trefis",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Merck Is Up 37% This Year, but AbbVie Could Be the Better Income Investment",
+    "url": "https://finance.yahoo.com/healthcare/articles/merck-37-abbvie-could-better-131708804.html",
+    "date": "2026-11-30",
+    "publisher": "24/7 Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "AbbVie (ABBV) Stock Could Trade Below Fair Value As Its 193% Run Continues",
     "url": "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-stock-could-trade-040954399.html",
@@ -1918,7 +1963,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Pfizer's 6% Yield vs. AbbVie's 53-Year Dividend Streak: Which Stock Is the Better Buy?",
@@ -1948,15 +1993,6 @@
     "isNew": false
    },
    {
-    "title": "Is AbbVie Stock Outperforming the S&P 500?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/abbvie-stock-outperforming-p-500-093837763.html",
-    "date": "2026-11-27",
-    "publisher": "Barchart",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "AbbVie's (ABBV) RINVOQ Becomes First FDA-Approved Systemic Treatment For Vitiligo",
     "url": "https://www.nasdaq.com/articles/abbvies-abbv-rinvoq-becomes-first-fda-approved-systemic-treatment-vitiligo",
     "date": "2026-11-24",
@@ -1970,24 +2006,6 @@
     "url": "https://www.nasdaq.com/articles/abbvie-gets-fda-approval-rinvoq-nonsegmental-vitiligo",
     "date": "2026-11-24",
     "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "AbbVie (ABBV) Stock Just Got a 5.2% Dividend Increase. Here's How Many Shares You Need to Generate $1,000 a Year.",
-    "url": "https://www.nasdaq.com/articles/abbvie-abbv-stock-just-got-52-dividend-increase-heres-how-many-shares-you-need-generate",
-    "date": "2026-11-21",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "AbbVie vs. Eli Lilly: Which Healthcare Stock Is a Better Buy for 2027?",
-    "url": "https://www.nasdaq.com/articles/abbvie-vs-eli-lilly-which-healthcare-stock-better-buy-2027",
-    "date": "2026-11-20",
-    "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
@@ -2045,27 +2063,27 @@
     "via": "CNBC",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Trade Tracker: Kevin Simpson buys AbbVie",
-    "url": "https://www.cnbc.com/video/2026/10/16/trade-tracker-kevin-simpson-buys-abbvie.html",
-    "date": "2026-10-16",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
-   "nasdaq": 7,
+   "nasdaq": 6,
    "cnbc": 8,
-   "yahoo": 4,
+   "yahoo": 5,
    "sec": 8
   }
  },
  "KRYS": {
-  "updated": "2026-11-29T22:18:39.328Z",
+  "updated": "2026-12-01T04:39:03.421Z",
   "items": [
+   {
+    "title": "Krystal Biotech: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/krystal-biotech-3-key-takeaways-long-term-investors",
+    "date": "2026-11-30",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Krystal Biotech Readout on Hailey-Hailey Disease Treatment Seen Offering Upside, RBC Says",
     "url": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-readout-hailey-hailey-174855391.html",
@@ -2155,45 +2173,27 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Krystal Biotech Sees Broad Antitumor Activity With KB113 In Gorlin Syndrome; Stock Up",
-    "url": "https://www.nasdaq.com/articles/krystal-biotech-sees-broad-antitumor-activity-kb113-gorlin-syndrome-stock",
-    "date": "2026-10-15",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Krystal Biotech Reports Over 80% Lesion Regression With KB113 In Gorlin Syndrome",
-    "url": "https://www.nasdaq.com/articles/krystal-biotech-reports-over-80-lesion-regression-kb113-gorlin-syndrome",
-    "date": "2026-10-15",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "SEC 8-K · Reg FD 공시, 재무제표·첨부",
-    "url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000064/krys-20261015.htm",
-    "date": "2026-10-15",
-    "publisher": "SEC",
-    "via": "SEC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
    "nasdaq": 11,
    "cnbc": 0,
-   "yahoo": 2,
+   "yahoo": 3,
    "sec": 8
   }
  },
  "CHKP": {
-  "updated": "2026-11-29T22:18:43.536Z",
+  "updated": "2026-12-01T04:39:06.491Z",
   "items": [
+   {
+    "title": "Check Point Launches Cloud Firewall as a Service to Help Enterprises Scale Network Security Across Public Clouds",
+    "url": "https://finance.yahoo.com/technology/ai/articles/check-point-launches-cloud-firewall-140000089.html",
+    "date": "2026-11-30",
+    "publisher": "PR Newswire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "How Investors Are Reacting To Check Point Stock As FedRAMP Approval Supports 2027 Growth Plan",
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-check-point-stock-001604410.html",
@@ -2231,24 +2231,6 @@
     "isNew": false
    },
    {
-    "title": "Check Point Scales Its SASE Platform on Microsoft Azure for Global Enterprise Deployment",
-    "url": "https://finance.yahoo.com/technology/ai/articles/check-point-scales-sase-platform-140000411.html",
-    "date": "2026-11-18",
-    "publisher": "PR Newswire",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Check Point Software Technologies Insider Sold Shares Worth $638,735, According to a Recent SEC Filing",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/check-point-software-technologies-insider-122102552.html",
-    "date": "2026-11-18",
-    "publisher": "MT Newswires",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Can Software Firewall Demand Boost PANW's Network Security Growth?",
     "url": "https://www.nasdaq.com/articles/can-software-firewall-demand-boost-panws-network-security-growth",
     "date": "2026-11-11",
@@ -2279,12 +2261,12 @@
   "sources": {
    "nasdaq": 4,
    "cnbc": 2,
-   "yahoo": 6,
+   "yahoo": 5,
    "sec": 0
   }
  },
  "COKE": {
-  "updated": "2026-11-29T22:18:47.446Z",
+  "updated": "2026-12-01T04:39:11.688Z",
   "items": [
    {
     "title": "Coca Cola Consolidated (COKE) Stock Looks Expensive As Its 269% Five Year Run Continues",
@@ -2313,7 +2295,7 @@
   }
  },
  "NPK": {
-  "updated": "2026-11-29T22:18:51.689Z",
+  "updated": "2026-12-01T04:39:15.654Z",
   "items": [
    {
     "title": "Learn Why The Bull Case For National Presto Industries Stock Could Change Following Strong Earnings Report",
