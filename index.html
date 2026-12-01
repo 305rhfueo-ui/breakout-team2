@@ -158,10 +158,11 @@ function head(){
   const tk=(L,f)=>L.slice().sort((a,b)=>b.session.localeCompare(a.session)).slice(0,4).map(x=>`<span data-tk="${esc(x.ticker)}">${x.star?'★':''}${esc(x.ticker)} <span class="dim">${esc(x.session.slice(5))}${f?f(x):''}</span></span>`).join('')||'<span class="dim" style="border:0;background:none">아직 없음</span>';
   const RS=S.filter(x=>x.rs2),CA=S.filter(x=>x.sa),TR=(D.track||[]).filter(t=>t.status==='active'),PO=(pp.positions||[]).filter(x=>x.open);
   const NW=Object.entries(NEWS).map(([t,v])=>({t,n:(v.items||[]).length,nw:(v.items||[]).filter(q=>q.isNew).length})).filter(x=>x.n).sort((a,b)=>b.nw-a.nw||b.n-a.n),MK=D.market;
+  const GR=x=>x.grade&&x.grade.grades&&x.grade.grades.length?' '+x.grade.grades.join(''):'';   // 등급 칩 — 박과장·김대리 카드 같이 (12-01)
   const V={
     chief:[`${(D.chief&&D.chief.picks||[]).length}<small> 오늘 추천</small>`,(D.chief&&D.chief.picks||[]).map(p=>`<span data-tk="${esc(p.ticker)}">${esc(p.ticker)}</span>`).join('')||'<span class="dim">추천 없음</span>'],
-    rs:[`${RS.filter(x=>x.session===ses).length}<small> 오늘 · 최근 ${RS.length}</small>`,tk(RS)],
-    cat:[`${CA.filter(x=>x.session===ses).length}<small> 오늘 · 최근 ${CA.length}</small>`,tk(CA,x=>x.grade&&x.grade.grades?' '+x.grade.grades.join(''):'')],
+    rs:[`${RS.filter(x=>x.session===ses).length}<small> 오늘 · 최근 ${RS.length}</small>`,tk(RS,GR)],
+    cat:[`${CA.filter(x=>x.session===ses).length}<small> 오늘 · 최근 ${CA.length}</small>`,tk(CA,GR)],
     track:[`${TR.length}<small> 종목</small>`,TR.slice(-4).map(t=>`<span data-tk="${esc(t.ticker)}">${esc(t.ticker)} <span class="${t.retPct>0?'up':t.retPct<0?'dn':'dim'}">${pct(t.retPct,1)}</span></span>`).join('')||'<span class="dim">없음</span>'],
     paper:[`<span class="${pp.acctPct>0?'up':pp.acctPct<0?'dn':''}">${pct(pp.acctPct,2)}</span><small> 계좌 · 보유 ${PO.length}</small>`,PO.map(x=>`<span data-tk="${esc(x.ticker)}">${esc(x.ticker)} <span class="${x.retPct>0?'up':'dn'}">${pct(x.retPct,1)}</span></span>`).join('')||'<span class="dim">보유 없음</span>'],
     news:[`${NW.reduce((s,x)=>s+x.nw,0)}<small> 새 기사 · ${NW.length}종목</small>`,NW.slice(0,4).map(x=>`<span data-tk="${esc(x.t)}">${esc(x.t)} <span class="dim">${x.n}</span></span>`).join('')||'<span class="dim">없음</span>'],
