@@ -55,14 +55,6 @@
    "agent": [
     "cat"
    ]
-  },
-  {
-   "ticker": "PANW",
-   "session": "2026-11-30",
-   "star": false,
-   "agent": [
-    "cat"
-   ]
   }
  ]
 }

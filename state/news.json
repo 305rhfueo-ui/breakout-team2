@@ -1,162 +1,16 @@
 {
- "PANW": {
-  "updated": "2026-12-01T09:24:19.662Z",
-  "items": [
-   {
-    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend rebound",
-    "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
-    "date": "2026-11-30",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Final Trades: Amazon, Meta, Valero Energy and Roundhill Memory ETF",
-    "url": "https://www.cnbc.com/video/2026/11/30/final-trades-amazon-meta-valero-energy-roundhill-memory-etf.html",
-    "date": "2026-11-30",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
-    "url": "https://www.nasdaq.com/articles/should-you-buy-sentinelone-stock-dec-3-palo-alto-networks-just-gave-you-big-hint",
-    "date": "2026-11-29",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Your Palo Alto Networks Thesis Has One Loose End",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-thesis-one-204630643.html",
-    "date": "2026-11-27",
-    "publisher": "Trefis",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Palo Alto Networks hit with fraud claims after blowout quarter",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-hit-fraud-174700567.html",
-    "date": "2026-11-27",
-    "publisher": "TheStreet",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Palo Alto Networks (PANW) Stock Looks Fully Valued Despite Firewall Patch News",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-151152236.html",
-    "date": "2026-11-27",
-    "publisher": "Simply Wall St.",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Okta Pushes for Large Enterprise Adoption: Will It Drive Growth?",
-    "url": "https://www.nasdaq.com/articles/okta-pushes-large-enterprise-adoption-will-it-drive-growth",
-    "date": "2026-11-25",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Intuit vs. Palo Alto Networks: Which Technology Stock Is a Better Buy for 2027?",
-    "url": "https://www.nasdaq.com/articles/intuit-vs-palo-alto-networks-which-technology-stock-better-buy-2027-0",
-    "date": "2026-11-24",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?",
-    "url": "https://www.nasdaq.com/articles/accenture-vs-palo-alto-networks-which-tech-stock-better-buy-2027",
-    "date": "2026-11-24",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "S&P 500 heads for 6th straight decline. Plus, J&J advances two key products",
-    "url": "https://www.cnbc.com/investingclub/2026/11/19/sp-500-heads-for-6th-straight-decline-plus-jj-advances-two-key-products.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Palo Alto stock jumps on earnings beat, company's bet on securing open-weight models",
-    "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-    "url": "https://www.cnbc.com/investingclub/2026/11/19/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Intuit, Gap, Anthropic, Ross Stores & more",
-    "url": "https://www.cnbc.com/2026/11/19/stocks-moving-the-most-today-live-updates.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Cybersecurity stocks extend gains",
-    "url": "https://www.cnbc.com/video/2026/11/19/cybersecurity-stocks-extend-gains.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "Palo Alto earnings rally lifts cybersecurity stocks",
-    "url": "https://www.cnbc.com/video/2026/11/19/palo-alto-earnings-rally-lifts-cybersecurity-stocks.html",
-    "date": "2026-11-19",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": true
-   },
-   {
-    "title": "SEC 8-K · 실적 발표, 3.02, Reg FD 공시, 기타 중요사건, 재무제표·첨부 (실적 발표)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/panw-20261117.htm",
-    "date": "2026-11-18",
-    "publisher": "SEC",
-    "via": "SEC",
-    "paywall": false,
-    "isNew": true
-   }
-  ],
-  "sources": {
-   "nasdaq": 4,
-   "cnbc": 8,
-   "yahoo": 3,
-   "sec": 8
-  }
- },
  "VRSN": {
-  "updated": "2026-12-01T09:24:19.672Z",
+  "updated": "2026-12-01T22:58:56.490Z",
   "items": [
+   {
+    "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
+    "url": "https://www.nasdaq.com/articles/warren-buffetts-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-another",
+    "date": "2026-12-01",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "AI Is Boosting Domain Sales. Is Renaissance Right to Hold VeriSign (VRSN)?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boosting-domain-sales-renaissance-211128893.html",
@@ -164,7 +18,7 @@
     "publisher": "Insider Monkey",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Why Is Tyler Technologies (TYL) Up 12.4% Since Last Earnings Report?",
@@ -173,7 +27,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Verisign Insider Sold Shares Worth $1,043,989, According to a Recent SEC Filing",
@@ -182,7 +36,7 @@
     "publisher": "MT Newswires",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Is Wall Street Bullish or Bearish on VeriSign Stock?",
@@ -191,7 +45,7 @@
     "publisher": "Barchart",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
@@ -200,7 +54,7 @@
     "publisher": "TIKR",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Verisign Insider Sold Shares Worth $1,006,275, According to a Recent SEC Filing",
@@ -209,7 +63,7 @@
     "publisher": "MT Newswires",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Warren Buffett’s Berkshire Sold a Third of One Tech Stock Last Quarter. Those Shares Are Worth $81 Million More Today",
@@ -218,7 +72,7 @@
     "publisher": "24/7 Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "VeriSign Inc's Dividend Analysis",
@@ -227,7 +81,7 @@
     "publisher": "GuruFocus.com",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Reminder - Verisign (VRSN) Goes Ex-Dividend Soon",
@@ -236,7 +90,7 @@
     "publisher": "BNK Invest",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Republic Services Moves Up In Analyst Rankings, Passing Verisign",
@@ -245,7 +99,7 @@
     "publisher": "BNK Invest",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "VeriSign: 3 Key Takeaways for Long-Term Investors",
@@ -254,7 +108,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "What VeriSign (VRSN) Said on Its Q3 Earnings Call",
@@ -263,7 +117,7 @@
     "publisher": "MarketBeat",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "VeriSign (VRSN) Q3 2026 Earnings Call Transcript",
@@ -272,7 +126,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "VeriSign (VRSN) Lags Q3 Earnings Estimates",
@@ -281,7 +135,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Here's Why VeriSign (VRSN) is a Strong Momentum Stock",
@@ -290,7 +144,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "VeriSign, Inc. Reports Third Quarter 2026 Revenue of $443 million",
@@ -299,7 +153,7 @@
     "publisher": "Fintel",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Verisign Inc. Q3 Sales Increase",
@@ -308,7 +162,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Verisign Q3 26 Earnings Conference Call At 4:30 PM ET",
@@ -317,7 +171,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
@@ -326,7 +180,7 @@
     "publisher": "SEC",
     "via": "SEC",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    }
   ],
   "sources": {
@@ -337,7 +191,7 @@
   }
  },
  "LNTH": {
-  "updated": "2026-12-01T09:24:19.674Z",
+  "updated": "2026-12-01T22:58:59.082Z",
   "items": [
    {
     "title": "SEC 8-K · 기타 중요사건",
@@ -375,8 +229,17 @@
   }
  },
  "STN": {
-  "updated": "2026-12-01T09:24:19.676Z",
+  "updated": "2026-12-01T22:59:00.778Z",
   "items": [
+   {
+    "title": "Stantec Acquires Triton",
+    "url": "https://www.nasdaq.com/articles/stantec-acquires-triton",
+    "date": "2026-12-01",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "North America Lithium and Gold Corp. Identifies Extensive 3/4 Mile by 2.5 Mile Pegmatite Swarm at Midnight Owl",
     "url": "https://finance.yahoo.com/markets/commodities/articles/north-america-lithium-gold-corp-140000319.html",
@@ -521,7 +384,7 @@
   }
  },
  "COR": {
-  "updated": "2026-12-01T09:24:19.679Z",
+  "updated": "2026-12-01T22:59:02.403Z",
   "items": [
    {
     "title": "JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25",
@@ -658,8 +521,35 @@
   }
  },
  "KO": {
-  "updated": "2026-12-01T09:24:19.681Z",
+  "updated": "2026-12-01T22:59:04.282Z",
   "items": [
+   {
+    "title": "Can PepsiCo's Cost-Cutting Drive Revive Stalled Profit Growth?",
+    "url": "https://www.nasdaq.com/articles/can-pepsicos-cost-cutting-drive-revive-stalled-profit-growth",
+    "date": "2026-12-01",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Coca-Cola's Price/Mix Growth Slows: Is Pricing Power Fading?",
+    "url": "https://www.nasdaq.com/articles/coca-colas-price-mix-growth-slows-pricing-power-fading",
+    "date": "2026-12-01",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Here’s How Many Shares of Coca-Cola You’d Need for $2,000 a Month in Dividends. (Spoiler: It’s a Lot.)",
+    "url": "https://www.nasdaq.com/articles/heres-how-many-shares-coca-cola-youd-need-2000-month-dividends-spoiler-its-lot",
+    "date": "2026-12-01",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "This 3 Stock Combination Pays Dividends Nearly Every Month",
     "url": "https://www.nasdaq.com/articles/3-stock-combination-pays-dividends-nearly-every-month",
@@ -742,15 +632,6 @@
     "isNew": false
    },
    {
-    "title": "Coca-Cola Company, GFI Complete Sale Of 75% Controlling Interest In CCBA",
-    "url": "https://www.nasdaq.com/articles/coca-cola-company-gfi-complete-sale-75-controlling-interest-ccba",
-    "date": "2026-11-27",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "These low-volatility stocks are shining in November as markets shudder",
     "url": "https://www.cnbc.com/2026/11/25/low-volatility-stocks-november-2026.html",
     "date": "2026-11-25",
@@ -805,6 +686,15 @@
     "isNew": false
    },
    {
+    "title": "Tuesday, October 27, 2026: Cramer wants to buy this shipping giant's stock",
+    "url": "https://www.cnbc.com/investingclub/video/2026/10/27/tuesday-october-27-2026-cramer-wants-to-buy-this-shipping-giants-stock.html",
+    "date": "2026-10-27",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
     "title": "Tuesday's stock stories: What’s likely to move the market in the next session",
     "url": "https://www.cnbc.com/2026/10/26/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
     "date": "2026-10-26",
@@ -824,14 +714,14 @@
    }
   ],
   "sources": {
-   "nasdaq": 9,
+   "nasdaq": 11,
    "cnbc": 8,
    "yahoo": 3,
    "sec": 8
   }
  },
  "GRVY": {
-  "updated": "2026-12-01T09:24:19.684Z",
+  "updated": "2026-12-01T22:59:05.457Z",
   "items": [
    {
     "title": "Gravity Q3 Earnings Climb 7.7%",
@@ -851,7 +741,7 @@
   }
  },
  "GHC": {
-  "updated": "2026-12-01T09:24:19.686Z",
+  "updated": "2026-12-01T22:59:07.230Z",
   "items": [
    {
     "title": "Kaplan Survey: Little Has Changed as Most Colleges Continue to Keep Applicants Guessing About GenAI Rules for Admissions Essays",
@@ -934,7 +824,7 @@
   }
  },
  "VIK": {
-  "updated": "2026-12-01T09:24:19.688Z",
+  "updated": "2026-12-01T22:59:08.762Z",
   "items": [
    {
     "title": "Viking Takes Delivery of Newest Ocean Ship",
@@ -1116,7 +1006,7 @@
   }
  },
  "JJSF": {
-  "updated": "2026-12-01T09:24:19.690Z",
+  "updated": "2026-12-01T22:59:10.806Z",
   "items": [
    {
     "title": "3 Top Dividend Stocks To Watch With Up To 4% Yield",
@@ -1244,7 +1134,7 @@
   }
  },
  "PDD": {
-  "updated": "2026-12-01T09:24:19.693Z",
+  "updated": "2026-12-01T22:59:12.903Z",
   "items": [
    {
     "title": "PDD: 3 Key Takeaways for Long-Term Investors",
@@ -1391,15 +1281,6 @@
     "isNew": false
    },
    {
-    "title": "PDD Holdings Inc. Sponsored ADR (PDD) Surpasses Q3 Earnings Estimates",
-    "url": "https://www.nasdaq.com/articles/pdd-holdings-inc-sponsored-adr-pdd-surpasses-q3-earnings-estimates",
-    "date": "2026-11-19",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "More long-only investors building positions in us despite strong AI spending",
     "url": "https://www.cnbc.com/video/2026/11/19/more-long-only-investors-building-positions-in-us-despite-ai-spending.html",
     "date": "2026-11-19",
@@ -1410,14 +1291,14 @@
    }
   ],
   "sources": {
-   "nasdaq": 12,
+   "nasdaq": 11,
    "cnbc": 1,
    "yahoo": 7,
    "sec": 0
   }
  },
  "KYMR": {
-  "updated": "2026-12-01T09:24:19.695Z",
+  "updated": "2026-12-01T22:59:14.526Z",
   "items": [
    {
     "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
@@ -1616,26 +1497,17 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Will Axsome Therapeutics (AXSM) Report Negative Earnings Next Week? What You Should Know",
-    "url": "https://www.nasdaq.com/articles/will-axsome-therapeutics-axsm-report-negative-earnings-next-week-what-you-should-know",
-    "date": "2026-10-26",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
-   "nasdaq": 12,
+   "nasdaq": 11,
    "cnbc": 1,
    "yahoo": 9,
    "sec": 8
   }
  },
  "MIRM": {
-  "updated": "2026-12-01T09:24:19.696Z",
+  "updated": "2026-12-01T22:59:14.535Z",
   "items": [
    {
     "title": "Mirum Pharmaceuticals (MIRM) Stock Gets Fair Value Bump After Phase 3 Wins And Target Hikes",
@@ -1772,7 +1644,7 @@
   }
  },
  "DNTH": {
-  "updated": "2026-12-01T09:24:19.697Z",
+  "updated": "2026-12-01T22:59:14.673Z",
   "items": [
    {
     "title": "Dianthus Therapeutics to Participate in Two Investor Conferences During December",
@@ -1882,16 +1754,16 @@
   }
  },
  "BIIB": {
-  "updated": "2026-12-01T09:24:19.699Z",
+  "updated": "2026-12-01T22:59:16.326Z",
   "items": [
    {
     "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-    "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
+    "url": "https://www.nasdaq.com/articles/biogen-awaits-key-lupus-trial-results-ceo-sees-potential-2028-launches",
     "date": "2026-11-30",
     "publisher": "MarketBeat",
-    "via": "Yahoo",
+    "via": "Nasdaq",
     "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
     "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
@@ -2011,15 +1883,6 @@
     "isNew": false
    },
    {
-    "title": "Eisai, Biogen Present Long-Term Leqembi Data Showing Sustained Alzheimer's Benefits",
-    "url": "https://www.nasdaq.com/articles/eisai-biogen-present-long-term-leqembi-data-showing-sustained-alzheimers-benefits",
-    "date": "2026-11-17",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm",
     "date": "2026-10-28",
@@ -2037,7 +1900,7 @@
   }
  },
  "A": {
-  "updated": "2026-12-01T09:24:19.702Z",
+  "updated": "2026-12-01T22:59:18.044Z",
   "items": [
    {
     "title": "Global Deoxyribonucleic Acid (DNA) Damage Repair Enzyme Mixes Market Report 2026 | Capitalize on 10% CAGR with Thermo Fisher, Merck, Agilent and QIAGEN Advancing AI-Driven Genomics",
@@ -2255,8 +2118,35 @@
   }
  },
  "ABBV": {
-  "updated": "2026-12-01T09:24:19.704Z",
+  "updated": "2026-12-01T22:59:20.242Z",
   "items": [
+   {
+    "title": "AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy",
+    "url": "https://www.nasdaq.com/articles/abbvie-stock-hits-new-all-time-high-heres-why-its-not-too-late-buy",
+    "date": "2026-12-01",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "AbbVie Plans To Take Bretisilocin To Phase 3 After Positive Phase 2",
+    "url": "https://www.nasdaq.com/articles/abbvie-plans-take-bretisilocin-phase-3-after-positive-phase-2",
+    "date": "2026-12-01",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "AbbVie Reports Positive Phase 3 Results For UBRELVY In Menstrual Migraine",
+    "url": "https://www.nasdaq.com/articles/abbvie-reports-positive-phase-3-results-ubrelvy-menstrual-migraine",
+    "date": "2026-12-01",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Investors Heavily Search AbbVie Inc. (ABBV): Here is What You Need to Know",
     "url": "https://www.nasdaq.com/articles/investors-heavily-search-abbvie-inc-abbv-here-what-you-need-know-0",
@@ -2330,15 +2220,6 @@
     "isNew": false
    },
    {
-    "title": "AbbVie's (ABBV) RINVOQ Becomes First FDA-Approved Systemic Treatment For Vitiligo",
-    "url": "https://www.nasdaq.com/articles/abbvies-abbv-rinvoq-becomes-first-fda-approved-systemic-treatment-vitiligo",
-    "date": "2026-11-24",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "AbbVie Gets FDA Approval for Rinvoq in Nonsegmental Vitiligo",
     "url": "https://www.nasdaq.com/articles/abbvie-gets-fda-approval-rinvoq-nonsegmental-vitiligo",
     "date": "2026-11-24",
@@ -2403,14 +2284,14 @@
    }
   ],
   "sources": {
-   "nasdaq": 6,
+   "nasdaq": 8,
    "cnbc": 8,
    "yahoo": 5,
    "sec": 8
   }
  },
  "KRYS": {
-  "updated": "2026-12-01T09:24:19.706Z",
+  "updated": "2026-12-01T22:59:21.483Z",
   "items": [
    {
     "title": "Krystal Biotech: 3 Key Takeaways for Long-Term Investors",
@@ -2520,7 +2401,7 @@
   }
  },
  "CHKP": {
-  "updated": "2026-12-01T09:24:19.708Z",
+  "updated": "2026-12-01T22:59:23.059Z",
   "items": [
    {
     "title": "Check Point Launches Cloud Firewall as a Service to Help Enterprises Scale Network Security Across Public Clouds",
@@ -2603,7 +2484,7 @@
   }
  },
  "COKE": {
-  "updated": "2026-12-01T09:24:19.709Z",
+  "updated": "2026-12-01T22:59:25.279Z",
   "items": [
    {
     "title": "Coca Cola Consolidated (COKE) Stock Looks Expensive As Its 269% Five Year Run Continues",
@@ -2632,7 +2513,7 @@
   }
  },
  "NPK": {
-  "updated": "2026-12-01T09:24:19.712Z",
+  "updated": "2026-12-01T22:59:26.596Z",
   "items": [
    {
     "title": "Learn Why The Bull Case For National Presto Industries Stock Could Change Following Strong Earnings Report",
@@ -2693,6 +2574,170 @@
    "nasdaq": 11,
    "cnbc": 0,
    "yahoo": 3,
+   "sec": 8
+  }
+ },
+ "PANW": {
+  "updated": "2026-12-01T22:59:28.438Z",
+  "items": [
+   {
+    "title": "Citi's Fatima Boolani makes her top cybersecurity picks",
+    "url": "https://www.cnbc.com/video/2026/12/01/citis-fatima-boolani-makes-her-top-cybersecurity-picks.html",
+    "date": "2026-12-01",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Could You Have Seen Palo Alto Networks' Run Coming?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/could-seen-palo-alto-networks-181625678.html",
+    "date": "2026-12-01",
+    "publisher": "Trefis",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-benefited-172218060.html",
+    "date": "2026-12-01",
+    "publisher": "Insider Monkey",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "CrowdStrike’s $44 Billion Zscaler Deal Could Mean 16% Dilution for CRWD Stock Investors. Here’s Why an Analyst Still Likes It.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-44-billion-zscaler-deal-160758072.html",
+    "date": "2026-12-01",
+    "publisher": "Barchart",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "The One Thing To Settle Before Buying PANW Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/one-thing-settle-buying-panw-160222467.html",
+    "date": "2026-12-01",
+    "publisher": "Trefis",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend rebound",
+    "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+    "date": "2026-11-30",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Final Trades: Amazon, Meta, Valero Energy and Roundhill Memory ETF",
+    "url": "https://www.cnbc.com/video/2026/11/30/final-trades-amazon-meta-valero-energy-roundhill-memory-etf.html",
+    "date": "2026-11-30",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
+    "url": "https://www.nasdaq.com/articles/should-you-buy-sentinelone-stock-dec-3-palo-alto-networks-just-gave-you-big-hint",
+    "date": "2026-11-29",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Okta Pushes for Large Enterprise Adoption: Will It Drive Growth?",
+    "url": "https://www.nasdaq.com/articles/okta-pushes-large-enterprise-adoption-will-it-drive-growth",
+    "date": "2026-11-25",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Intuit vs. Palo Alto Networks: Which Technology Stock Is a Better Buy for 2027?",
+    "url": "https://www.nasdaq.com/articles/intuit-vs-palo-alto-networks-which-technology-stock-better-buy-2027-0",
+    "date": "2026-11-24",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?",
+    "url": "https://www.nasdaq.com/articles/accenture-vs-palo-alto-networks-which-tech-stock-better-buy-2027",
+    "date": "2026-11-24",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "S&P 500 heads for 6th straight decline. Plus, J&J advances two key products",
+    "url": "https://www.cnbc.com/investingclub/2026/11/19/sp-500-heads-for-6th-straight-decline-plus-jj-advances-two-key-products.html",
+    "date": "2026-11-19",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Palo Alto stock jumps on earnings beat, company's bet on securing open-weight models",
+    "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
+    "date": "2026-11-19",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+    "url": "https://www.cnbc.com/investingclub/2026/11/19/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "date": "2026-11-19",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Intuit, Gap, Anthropic, Ross Stores & more",
+    "url": "https://www.cnbc.com/2026/11/19/stocks-moving-the-most-today-live-updates.html",
+    "date": "2026-11-19",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Cybersecurity stocks extend gains",
+    "url": "https://www.cnbc.com/video/2026/11/19/cybersecurity-stocks-extend-gains.html",
+    "date": "2026-11-19",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 3.02, Reg FD 공시, 기타 중요사건, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/panw-20261117.htm",
+    "date": "2026-11-18",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": false
+   }
+  ],
+  "sources": {
+   "nasdaq": 4,
+   "cnbc": 8,
+   "yahoo": 4,
    "sec": 8
   }
  }
