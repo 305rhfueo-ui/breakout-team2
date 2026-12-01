@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { req, ROOT } = require('./lib/shared');
+const { req, ROOT, BT } = require('./lib/shared');
 const { RULE, sizing, riskFor, isSA, smaAt, r2 } = require('./lib/core');
 const { newPos, step, perf, openRisk } = require('./lib/paper');
 const { rankCandidates } = require('./prepare');
@@ -148,7 +148,15 @@ async function main() {
       odds: odds ? { rule: x.rs2 ? odds.rs2 : odds.all, mine: (odds.byTicker[x.ticker] || []).slice(-5) } : null };
   });
   const kis = await require('./lib/kis-paper').check();
-  const data = { updated: new Date().toISOString(), session, regime: today.regime, rule: RULE, scan: today.scan, kis,
+  // 시장 뉴스(송대리) — 1팀 한별이 매일 아침 조사·검증한 결과를 그대로 받아 쓴다(AI 조사를 두 번 돌리지 않는다 · 2026-12-01)
+  let market = null;
+  try {
+    const sb = { window: {} }; require('vm').runInNewContext(fs.readFileSync(path.join(BT, 'dashboard', 'data', 'team1.js'), 'utf8'), sb);
+    const n = (sb.window.TEAM1_DATA || {}).news || {};
+    if (n.llm && (n.digest || []).length) market = { researchedOn: n.researchedOn || n.date || null, digest: n.digest.map((x) => ({ headline: x.headline, easy: x.easy, whyMatters: x.whyMatters, impact: x.impact, sources: (x.sources || []).map((q) => ({ publisher: q.publisher, url: q.url, date: q.date })) })),
+      narrative: n.marketNarrative || null, risks: (n.keyRisks || []).map((x) => (typeof x === 'string' ? x : x.ko || x.text || '')).filter(Boolean) };
+  } catch (e) { U.say('WARN', `시장 뉴스(1팀) 읽기 실패: ${e.message}`); }
+  const data = { updated: new Date().toISOString(), session, regime: today.regime, rule: RULE, scan: today.scan, kis, market,
     chief: { picks: chief.picks, skipped: chief.skipped, note: chief.note }, signals: sigs,
     track: track.items.slice(-120), paper: { ...books.main.total, rs: books.main.rs, cat: books.main.cat, star: books.main.star, openRisk: books.main.openRisk,
       positions: books.main.positions.map((p) => ({ ticker: p.ticker, agent: p.agent, star: p.star, signal: p.signal, entryDate: p.entryDate, entry: p.entry, weightPct: p.weightPct, riskPct: p.riskPct,
