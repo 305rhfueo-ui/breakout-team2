@@ -1,10 +1,10 @@
 {
- "session": "2026-11-30",
+ "session": "2026-12-01",
  "regime": {
   "green": false,
-  "ma10": 646.39,
-  "ma20": 661.9,
-  "ko": "🔴 10일선이 20일선 아래 29일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ma10": 647.22,
+  "ma20": 661.34,
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "verdict": "red"
  },
  "rule": {
@@ -18,5 +18,132 @@
   "riskRed": 0.5,
   "riskSum": 6
  },
- "candidates": []
+ "candidates": [
+  {
+   "codeRank": 1,
+   "ticker": "LYV",
+   "tier": "S/A 만",
+   "sector": "Communication Services",
+   "industry": "Entertainment",
+   "rsTop": {
+    "m1": 15.6,
+    "m3": 21.7,
+    "m6": 34.2
+   },
+   "ret": {
+    "m1": 6.74,
+    "m3": 8.99,
+    "m6": 12.89
+   },
+   "base": {
+    "days": 21,
+    "weeks": 4.2,
+    "depthPct": 8.9,
+    "priorPct": 14,
+    "pivot": 187.88,
+    "pivotDate": "2026-11-05",
+    "breakDate": "2026-12-01"
+   },
+   "volX": 1.6,
+   "bbw": "0.061→0.075",
+   "checklist": "4/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "장기 베뉴 AOI 목표 5.25억→8.5억달러 상향",
+   "minus": [
+    "2026년 9개월간 반독점 합의·판결 관련 세전 충당금 4.5억달러(LLYVK 자료 확인)",
+    "베뉴 파이프라인 수가 1년 전 48곳에서 38곳으로 줄었다 — 목표 상향은 곳당 수익성 전제",
+    "목표가 하향 3건(JP모건 200·웰스파고 221·Susquehanna 183, 입력 자료)",
+    "FY26 컨센서스 EPS는 -0.44달러로 여전히 적자(입력 자료)"
+   ],
+   "plus": [
+    "v3 S1 규정상 애널리스트 데이의 장기 목표 상향은 S1(DELL 2025-10-07 선례)",
+    "Q3 EPS가 컨센서스를 12.6% 상회(입력 자료), 근접 분기 수치 가이던스 미달 항목 없음",
+    "2027년 1차 티켓 GTV 두 자릿수 증가 — 다음 해 선행 지표",
+    "2026년 관객 1.8억명 전망, 베뉴네이션 7,500만명 +15%"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 17.1,
+    "capped": false,
+    "stopPct": 2.9,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2026-02-12",
+      "rs2": false,
+      "r20": 0.52,
+      "r60": 6.03,
+      "rule": 3.76
+     },
+     {
+      "d": "2026-05-06",
+      "rs2": false,
+      "r20": -5.29,
+      "r60": 8.69,
+      "rule": -4.84
+     },
+     {
+      "d": "2026-06-29",
+      "rs2": false,
+      "r20": 1.34,
+      "r60": -6.01,
+      "rule": -0.81
+     },
+     {
+      "d": "2026-11-04",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": -4.6
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-01 CNBC: Calls of the day: JPMorgan, Citi, Palantir, Bloom Energy and Live Nation",
+    "2026-11-13 MarketBeat: Live Nation Entertainment Targets $850 Million in Venue Profit by 2031",
+    "2026-11-07 MarketBeat: What Live Nation Entertainment (LYV) Said on Its Q3 Earnings Call",
+    "2026-11-06 The Motley Fool: Live Nation (LYV) Q3 2026 Earnings Call Transcript",
+    "2026-11-05 Zacks: Live Nation (LYV) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+    "2026-11-05 Zacks: Live Nation (LYV) Q3 Earnings and Revenues Surpass Estimates",
+    "2026-11-05 RTTNews: Live Nation Entertainment Inc. Reports Climb In Q3 Bottom Line",
+    "2026-11-05 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "2026-11-04 Zacks: TKO Group Holdings (TKO) Tops Q3 Earnings Estimates",
+    "2026-11-03 Zacks: Live Nation (LYV) Q3 Earnings on the Horizon: Analysts' Insights on Key Performance Measures"
+   ]
+  }
+ ]
 }

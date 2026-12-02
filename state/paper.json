@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T22:59:32.308Z",
- "session": "2026-11-30",
+ "updated": "2026-12-02T01:52:05.911Z",
+ "session": "2026-12-01",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 88.16000366210938,
-    "lastDate": "2026-11-30",
+    "last": 88.69499969482422,
+    "lastDate": "2026-12-01",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -63,10 +63,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 169.05999755859375,
-    "lastDate": "2026-11-30",
-    "retPct": 3.72,
-    "acctPct": 0.483
+    "last": 165.22000122070312,
+    "lastDate": "2026-12-01",
+    "retPct": 1.36,
+    "acctPct": 0.177
    },
    {
     "ticker": "NPK",
@@ -91,10 +91,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 160.22000122070312,
-    "lastDate": "2026-11-30",
-    "retPct": -2.04,
-    "acctPct": -0.283
+    "last": 159.91000366210938,
+    "lastDate": "2026-12-01",
+    "retPct": -2.23,
+    "acctPct": -0.309
    }
   ],
   "skipped": [
@@ -133,6 +133,15 @@
      "rs"
     ],
     "why": "시장 빨간불 · 관망"
+   },
+   {
+    "ticker": "LYV",
+    "session": "2026-12-01",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
    }
   ],
   "total": {
@@ -140,7 +149,7 @@
    "open": 2,
    "closed": 1,
    "win": 0,
-   "acctPct": 0.07,
+   "acctPct": -0.26,
    "stopRate": 100
   },
   "rs": {
@@ -156,7 +165,7 @@
    "open": 2,
    "closed": 1,
    "win": 0,
-   "acctPct": 0.07,
+   "acctPct": -0.26,
    "stopRate": 100
   },
   "star": {
@@ -172,10 +181,10 @@
  "cmp": {
   "adrIntraday": {
    "n": 3,
-   "open": 2,
-   "closed": 1,
+   "open": 1,
+   "closed": 2,
    "win": 0,
-   "acctPct": -0.3,
+   "acctPct": -0.82,
    "stopRate": 100
   },
   "lod": {
@@ -183,7 +192,7 @@
    "open": 3,
    "closed": 0,
    "win": null,
-   "acctPct": 0.43,
+   "acctPct": 0.21,
    "stopRate": null
   }
  },
@@ -192,7 +201,7 @@
   "open": 1,
   "closed": 0,
   "win": null,
-  "acctPct": -0.28,
+  "acctPct": -0.31,
   "stopRate": null
  }
 }

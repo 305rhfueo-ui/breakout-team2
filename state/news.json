@@ -1,10 +1,914 @@
 {
- "VRSN": {
-  "updated": "2026-12-01T22:58:56.490Z",
+ "WWD": {
+  "updated": "2026-12-02T01:38:26.055Z",
   "items": [
    {
-    "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
-    "url": "https://www.nasdaq.com/articles/warren-buffetts-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-another",
+    "title": "Woodward Ranks 74th Among 250 Leading US Manufacturers in 2027 TIME and Statista Ranking",
+    "url": "https://finance.yahoo.com/technology/articles/woodward-ranks-74th-among-250-153235021.html",
+    "date": "2026-11-30",
+    "publisher": "InvestorsHub",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward Named One of America’s Top Manufacturers in the 2027 TIME and Statista Ranking",
+    "url": "https://finance.yahoo.com/technology/articles/woodward-named-one-america-top-140000177.html",
+    "date": "2026-11-30",
+    "publisher": "GlobeNewswire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/woodward-3-key-takeaways-long-term-investors",
+    "date": "2026-11-26",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward Insider Sold Shares Worth $1,228,150, According to a Recent SEC Filing",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/woodward-insider-sold-shares-worth-185024652.html",
+    "date": "2026-11-25",
+    "publisher": "MT Newswires",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Wall Street Analysts Think Woodward (WWD) Could Surge 28.4%: Read This Before Placing a Bet",
+    "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-woodward-wwd-could-surge-284-read-placing-bet",
+    "date": "2026-11-23",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Are Aerospace Stocks Lagging  Howmet Aerospace (HWM) This Year?",
+    "url": "https://www.nasdaq.com/articles/are-aerospace-stocks-lagging-howmet-aerospace-hwm-year",
+    "date": "2026-11-23",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward (WWD) Q4 2026 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/woodward-wwd-q4-2026-earnings-call-transcript",
+    "date": "2026-11-19",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward, Inc. Reports Record Sales & Earnings for Fiscal Year 2026",
+    "url": "https://www.nasdaq.com/articles/woodward-inc-reports-record-sales-earnings-fiscal-year-2026",
+    "date": "2026-11-19",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward Q4 Earnings Call Highlights",
+    "url": "https://www.nasdaq.com/articles/woodward-q4-earnings-call-highlights",
+    "date": "2026-11-19",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward (WWD) Sets January 2027 Leadership Changes Tied To Its Transformation",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/woodward-wwd-sets-january-2027-201715701.html",
+    "date": "2026-11-19",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Here's What Key Metrics Tell Us About Woodward (WWD) Q4 Earnings",
+    "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-woodward-wwd-q4-earnings",
+    "date": "2026-11-18",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward (WWD) Beats Q4 Earnings and Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/woodward-wwd-beats-q4-earnings-and-revenue-estimates",
+    "date": "2026-11-18",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Axon's Software & Services Strength Seems Firm: More Upside Ahead?",
+    "url": "https://www.nasdaq.com/articles/axons-software-services-strength-seems-firm-more-upside-ahead",
+    "date": "2026-11-18",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/108312/000117184326007561/f8k_111826.htm",
+    "date": "2026-11-18",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward, Inc. Announces Executive Leadership Succession and Appointments Effective January 1, 2027",
+    "url": "https://www.nasdaq.com/articles/woodward-inc-announces-executive-leadership-succession-and-appointments-effective-january",
+    "date": "2026-11-17",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 임원 변동, Reg FD 공시, 재무제표·첨부",
+    "url": "https://www.sec.gov/Archives/edgar/data/108312/000117184326007462/f8k_111526.htm",
+    "date": "2026-11-16",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward (WWD) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates",
+    "url": "https://www.nasdaq.com/articles/woodward-wwd-q4-earnings-preview-what-you-should-know-beyond-headline-estimates",
+    "date": "2026-11-13",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Moog (MOG.A) Earnings Expected to Grow: What to Know Ahead of Q4 Release",
+    "url": "https://www.nasdaq.com/articles/moog-moga-earnings-expected-grow-what-know-ahead-q4-release",
+    "date": "2026-11-13",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Should You Buy, Hold or Sell AXON Stock Post Q3 Earnings Release?",
+    "url": "https://www.nasdaq.com/articles/should-you-buy-hold-or-sell-axon-stock-post-q3-earnings-release",
+    "date": "2026-11-13",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Woodward (WWD) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
+    "url": "https://www.nasdaq.com/articles/woodward-wwd-earnings-expected-grow-what-know-ahead-next-weeks-release",
+    "date": "2026-11-11",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "These 2 Aerospace Stocks Could Beat Earnings: Why They Should Be on Your Radar",
+    "url": "https://www.nasdaq.com/articles/these-2-aerospace-stocks-could-beat-earnings-why-they-should-be-your-radar-2",
+    "date": "2026-11-11",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 15,
+   "cnbc": 0,
+   "yahoo": 6,
+   "sec": 8
+  }
+ },
+ "R": {
+  "updated": "2026-12-02T01:38:29.105Z",
+  "items": [
+   {
+    "title": "Is Ryder System (R) Stock Undervalued Right Now?",
+    "url": "https://www.nasdaq.com/articles/ryder-system-r-stock-undervalued-right-now",
+    "date": "2026-11-27",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder EPS Estimates Northbound: Should Investors Buy the Stock?",
+    "url": "https://www.nasdaq.com/articles/ryder-eps-estimates-northbound-should-investors-buy-stock",
+    "date": "2026-11-26",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Herc Holdings (HRI) Down 17.8% Since Last Earnings Report: Can It Rebound?",
+    "url": "https://www.nasdaq.com/articles/herc-holdings-hri-down-178-last-earnings-report-can-it-rebound",
+    "date": "2026-11-26",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Zacks Industry Outlook Highlights AerCap, Ryder System and Wabtec",
+    "url": "https://www.nasdaq.com/articles/zacks-industry-outlook-highlights-aercap-ryder-system-and-wabtec",
+    "date": "2026-11-25",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "3 Stocks to Watch From the Transport Equipment & Leasing Industry",
+    "url": "https://www.nasdaq.com/articles/3-stocks-watch-transport-equipment-leasing-industry",
+    "date": "2026-11-24",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder System Sees $250 Million Recovery Opportunity as Rental Demand Revs Up",
+    "url": "https://www.nasdaq.com/articles/ryder-system-sees-250-million-recovery-opportunity-rental-demand-revs",
+    "date": "2026-11-24",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder Earns Top 10 3PL Recognition from Inbound Logistics for Fifth Consecutive Year",
+    "url": "https://finance.yahoo.com/technology/articles/ryder-earns-top-10-3pl-213000334.html",
+    "date": "2026-11-24",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder CEO John Diez to Address Goldman Sachs Industrials and Materials Conference",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ryder-ceo-john-diez-address-115500617.html",
+    "date": "2026-11-24",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder System Inc's Dividend Analysis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ryder-system-incs-dividend-analysis-100526967.html",
+    "date": "2026-11-23",
+    "publisher": "GuruFocus.com",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Is Ryder System (R) Stock Outpacing Its Transportation Peers This Year?",
+    "url": "https://www.nasdaq.com/articles/ryder-system-r-stock-outpacing-its-transportation-peers-year",
+    "date": "2026-11-20",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Why Ryder (R) is a Top Growth Stock for the Long-Term",
+    "url": "https://www.nasdaq.com/articles/why-ryder-r-top-growth-stock-long-term-0",
+    "date": "2026-11-13",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Is Ryder System (R) a Great Value Stock Right Now?",
+    "url": "https://www.nasdaq.com/articles/ryder-system-r-great-value-stock-right-now",
+    "date": "2026-11-11",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Is Ryder System (R) Outperforming Other Transportation Stocks This Year?",
+    "url": "https://www.nasdaq.com/articles/ryder-system-r-outperforming-other-transportation-stocks-year",
+    "date": "2026-11-04",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Ryder to Benefit From Efficiency Enterprises Buyout: Here's How",
+    "url": "https://www.nasdaq.com/articles/ryder-benefit-efficiency-enterprises-buyout-heres-how",
+    "date": "2026-11-04",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Are You Looking for a Top Momentum Pick? Why Ryder (R) is a Great Choice",
+    "url": "https://www.nasdaq.com/articles/are-you-looking-top-momentum-pick-why-ryder-r-great-choice",
+    "date": "2026-11-03",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Does Ryder Stock's Q3 Earnings Beat Justify a Buy Decision Today?",
+    "url": "https://www.nasdaq.com/articles/does-ryder-stocks-q3-earnings-beat-justify-buy-decision-today",
+    "date": "2026-10-30",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, Reg FD 공시, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000023/r-20261022.htm",
+    "date": "2026-10-22",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 13,
+   "cnbc": 1,
+   "yahoo": 9,
+   "sec": 8
+  }
+ },
+ "ITT": {
+  "updated": "2026-12-02T01:38:32.536Z",
+  "items": [
+   {
+    "title": "ITT's Svanehøj Supplies Critical Technologies to Europe’s Leading CO₂ Storage Projects",
+    "url": "https://finance.yahoo.com/energy/articles/itts-svaneh-j-supplies-critical-113000992.html",
+    "date": "2026-12-01",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "TD Cowen names industrial stock as a top pick beyond the AI trade for 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-industrial-stock-042255611.html",
+    "date": "2026-12-01",
+    "publisher": "Investing.com",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "HTHIY vs. ITT: Which Stock Should Value Investors Buy Now?",
+    "url": "https://www.nasdaq.com/articles/hthiy-vs-itt-which-stock-should-value-investors-buy-now",
+    "date": "2026-11-30",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Why ITT (ITT) is a Top Momentum Stock for the Long-Term",
+    "url": "https://www.nasdaq.com/articles/why-itt-itt-top-momentum-stock-long-term",
+    "date": "2026-11-30",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Here is Why Growth Investors Should Buy ITT (ITT) Now",
+    "url": "https://www.nasdaq.com/articles/here-why-growth-investors-should-buy-itt-itt-now",
+    "date": "2026-11-27",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Here's Why ITT (ITT) is a Strong Growth Stock",
+    "url": "https://www.nasdaq.com/articles/heres-why-itt-itt-strong-growth-stock",
+    "date": "2026-11-27",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "3M's Transportation and Electronics Unit Gains Momentum: What Lies Ahead?",
+    "url": "https://www.nasdaq.com/articles/3ms-transportation-and-electronics-unit-gains-momentum-what-lies-ahead",
+    "date": "2026-11-24",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Friday 11/20 Insider Buying Report: DDD, ITT",
+    "url": "https://www.nasdaq.com/articles/friday-11-20-insider-buying-report-ddd-itt",
+    "date": "2026-11-20",
+    "publisher": "BNK Invest",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "ITT Announces Participation at the Goldman Sachs Industrials and Materials Conference 2026 on Dec. 2",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/itt-announces-participation-goldman-sachs-113000988.html",
+    "date": "2026-11-19",
+    "publisher": "Business Wire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Wall Street Analysts Believe ITT (ITT) Could Rally 25.27%: Here's is How to Trade",
+    "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-itt-itt-could-rally-2527-heres-how-trade",
+    "date": "2026-11-18",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Are Conglomerates Stocks Lagging  ITT (ITT) This Year?",
+    "url": "https://www.nasdaq.com/articles/are-conglomerates-stocks-lagging-itt-itt-year-1",
+    "date": "2026-11-18",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "ITT Inc. Appoints Blaine Browers as Chief Financial Officer Effective January 1, 2027",
+    "url": "https://www.nasdaq.com/articles/itt-inc-appoints-blaine-browers-chief-financial-officer-effective-january-1-2027",
+    "date": "2026-11-17",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "ITT Names Blaine Browers CFO, Succeeding Michael Savinelli",
+    "url": "https://www.nasdaq.com/articles/itt-names-blaine-browers-cfo-succeeding-michael-savinelli",
+    "date": "2026-11-17",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 재무제표·첨부",
+    "url": "https://www.sec.gov/Archives/edgar/data/216228/000021622826000081/itt-20261117.htm",
+    "date": "2026-11-17",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SSUMY or ITT: Which Is the Better Value Stock Right Now?",
+    "url": "https://www.nasdaq.com/articles/ssumy-or-itt-which-better-value-stock-right-now",
+    "date": "2026-11-13",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Here's Why ITT (ITT) is a Strong Momentum Stock",
+    "url": "https://www.nasdaq.com/articles/heres-why-itt-itt-strong-momentum-stock",
+    "date": "2026-11-11",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "3 Reasons Why Growth Investors Shouldn't Overlook ITT (ITT)",
+    "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-itt-itt",
+    "date": "2026-11-11",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 13,
+   "cnbc": 0,
+   "yahoo": 6,
+   "sec": 8
+  }
+ },
+ "TECH": {
+  "updated": "2026-12-02T01:38:36.575Z",
+  "items": [
+   {
+    "title": "What Makes Bio-Techne (TECH) a Good Bet Following Its Buyout?",
+    "url": "https://finance.yahoo.com/healthcare/articles/makes-bio-techne-tech-good-150842671.html",
+    "date": "2026-11-23",
+    "publisher": "Insider Monkey",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Are Wall Street Analysts Predicting Bio-Techne Stock Will Climb or Sink?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predicting-bio-121549178.html",
+    "date": "2026-11-19",
+    "publisher": "Barchart",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "CorMedix (CRMD) Reports Q3 Loss, Tops Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/cormedix-crmd-reports-q3-loss-tops-revenue-estimates",
+    "date": "2026-11-12",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Humacyte, Inc. (HUMA) Reports Q3 Loss, Tops Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/humacyte-inc-huma-reports-q3-loss-tops-revenue-estimates",
+    "date": "2026-11-10",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Roivant Sciences Ltd. (ROIV) Reports Q2 Loss, Tops Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/roivant-sciences-ltd-roiv-reports-q2-loss-tops-revenue-estimates",
+    "date": "2026-11-09",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Bio-Techne Q1 Profit Down",
+    "url": "https://www.nasdaq.com/articles/bio-techne-q1-profit-down",
+    "date": "2026-11-09",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Bio-Techne Corporation Declares Quarterly Dividend of $0.08 Per Share",
+    "url": "https://www.nasdaq.com/articles/bio-techne-corporation-declares-quarterly-dividend-008-share",
+    "date": "2026-11-04",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 기타 중요사건, 재무제표·첨부",
+    "url": "https://www.sec.gov/Archives/edgar/data/842023/000110465926122283/tech-20261103x8k.htm",
+    "date": "2026-11-04",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Rhythm Pharmaceuticals, Inc. (RYTM) Reports Q3 Loss, Beats Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-rytm-reports-q3-loss-beats-revenue-estimates",
+    "date": "2026-11-03",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "CRISPR Therapeutics AG (CRSP) Reports Q3 Loss, Tops Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/crispr-therapeutics-ag-crsp-reports-q3-loss-tops-revenue-estimates",
+    "date": "2026-11-02",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Lennox International Moves Up In Market Cap Rank, Passing Bio-Techne",
+    "url": "https://www.nasdaq.com/articles/lennox-international-moves-market-cap-rank-passing-bio-techne",
+    "date": "2026-10-21",
+    "publisher": "BNK Invest",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 12,
+   "cnbc": 0,
+   "yahoo": 2,
+   "sec": 8
+  }
+ },
+ "LLYVK": {
+  "updated": "2026-12-02T01:38:39.677Z",
+  "items": [],
+  "sources": {
+   "nasdaq": 6,
+   "cnbc": 0,
+   "yahoo": 0,
+   "sec": 8
+  }
+ },
+ "BNTX": {
+  "updated": "2026-12-02T01:38:44.660Z",
+  "items": [
+   {
+    "title": "Did Leadership Reset Just Shift BioNTech (BNTX) Investment Narrative?",
+    "url": "https://finance.yahoo.com/healthcare/articles/did-leadership-reset-just-shift-070703293.html",
+    "date": "2026-12-01",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech (BNTX) Faces A Leadership Reset As Its Undervalued Narrative Gets A Fresh Test",
+    "url": "https://finance.yahoo.com/healthcare/articles/biontech-bntx-faces-leadership-reset-060825340.html",
+    "date": "2026-12-01",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech (BNTX) Stock Looks Pricey After a 67% Five Year Fall",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/biontech-bntx-stock-looks-pricey-051032563.html",
+    "date": "2026-12-01",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech (BNTX) Taps GSK Executive Hesham Abdullah For Top R&D And Medical Leadership Roles",
+    "url": "https://www.nasdaq.com/articles/biontech-bntx-taps-gsk-executive-hesham-abdullah-top-rd-and-medical-leadership-roles",
+    "date": "2026-11-30",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech SE Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
+    "url": "https://www.nasdaq.com/articles/biontech-se-announces-hesham-abdullah-md-join-chief-research-development-officer-and-chief",
+    "date": "2026-11-30",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech vs. Vertex Pharmaceuticals: Which Healthcare Stock Is a Better Buy for 2027?",
+    "url": "https://www.nasdaq.com/articles/biontech-vs-vertex-pharmaceuticals-which-healthcare-stock-better-buy-2027",
+    "date": "2026-11-11",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech vs. Moderna: The COVID Vaccine Giants Are Entering a New Era. One Stock Could Have the Edge for 2027",
+    "url": "https://www.nasdaq.com/articles/biontech-vs-moderna-covid-vaccine-giants-are-entering-new-era-one-stock-could-have-edge",
+    "date": "2026-11-09",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Axsome Therapeutics vs. BioNTech: Which Healthcare Stock Is a Better Buy for 2027?",
+    "url": "https://www.nasdaq.com/articles/axsome-therapeutics-vs-biontech-which-healthcare-stock-better-buy-2027",
+    "date": "2026-11-05",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech (BNTX) Q3 2026 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/biontech-bntx-q3-2026-earnings-call-transcript",
+    "date": "2026-11-03",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech Announces Third Quarter 2026 Financial Results and Corporate Update",
+    "url": "https://www.nasdaq.com/articles/biontech-announces-third-quarter-2026-financial-results-and-corporate-update",
+    "date": "2026-11-03",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech Q3 Earnings Call Highlights",
+    "url": "https://www.nasdaq.com/articles/biontech-q3-earnings-call-highlights",
+    "date": "2026-11-03",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech Reports Q3 Net Profit; Revenue Falls 15% On Lower COVID-19 Vaccine Demand",
+    "url": "https://www.nasdaq.com/articles/biontech-reports-q3-net-profit-revenue-falls-15-lower-covid-19-vaccine-demand",
+    "date": "2026-11-03",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BioNTech Q3 Results Show Return To Profitability; Oncology Programs Advance",
+    "url": "https://www.nasdaq.com/articles/biontech-q3-results-show-return-profitability-oncology-programs-advance",
+    "date": "2026-11-03",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "PFE Beats Q3 Earnings & Sales Estimates, Raises 2026 Guidance",
+    "url": "https://www.nasdaq.com/articles/pfe-beats-q3-earnings-sales-estimates-raises-2026-guidance",
+    "date": "2026-11-03",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "BMY Q3 Earnings Tops Estimates, Higher Charges Weigh on Outlook",
+    "url": "https://www.nasdaq.com/articles/bmy-q3-earnings-tops-estimates-higher-charges-weigh-outlook",
+    "date": "2026-10-29",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 12,
+   "cnbc": 0,
+   "yahoo": 3,
+   "sec": 0
+  }
+ },
+ "LYV": {
+  "updated": "2026-12-02T01:38:49.567Z",
+  "items": [
+   {
+    "title": "Calls of the day: JPMorgan, Citi, Palantir, Bloom Energy and Live Nation",
+    "url": "https://www.cnbc.com/video/2026/12/01/calls-of-the-day-jpmorgan-citi-palantir-bloom-energy-and-live-nation.html",
+    "date": "2026-12-01",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation Entertainment Targets $850 Million in Venue Profit by 2031",
+    "url": "https://www.nasdaq.com/articles/live-nation-entertainment-targets-850-million-venue-profit-2031",
+    "date": "2026-11-13",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "What Live Nation Entertainment (LYV) Said on Its Q3 Earnings Call",
+    "url": "https://www.nasdaq.com/articles/what-live-nation-entertainment-lyv-said-its-q3-earnings-call",
+    "date": "2026-11-07",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation (LYV) Q3 2026 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/live-nation-lyv-q3-2026-earnings-call-transcript",
+    "date": "2026-11-06",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation (LYV) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+    "url": "https://www.nasdaq.com/articles/live-nation-lyv-q3-earnings-how-key-metrics-compare-wall-street-estimates",
+    "date": "2026-11-05",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation (LYV) Q3 Earnings and Revenues Surpass Estimates",
+    "url": "https://www.nasdaq.com/articles/live-nation-lyv-q3-earnings-and-revenues-surpass-estimates",
+    "date": "2026-11-05",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation Entertainment Inc. Reports Climb In Q3 Bottom Line",
+    "url": "https://www.nasdaq.com/articles/live-nation-entertainment-inc-reports-climb-q3-bottom-line",
+    "date": "2026-11-05",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000052/lyv-20261105.htm",
+    "date": "2026-11-05",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "TKO Group Holdings (TKO) Tops Q3 Earnings Estimates",
+    "url": "https://www.nasdaq.com/articles/tko-group-holdings-tko-tops-q3-earnings-estimates",
+    "date": "2026-11-04",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation (LYV) Q3 Earnings on the Horizon: Analysts' Insights on Key Performance Measures",
+    "url": "https://www.nasdaq.com/articles/live-nation-lyv-q3-earnings-horizon-analysts-insights-key-performance-measures",
+    "date": "2026-11-03",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Live Nation (LYV) Reports Next Week: Wall Street Expects Earnings Growth",
+    "url": "https://www.nasdaq.com/articles/live-nation-lyv-reports-next-week-wall-street-expects-earnings-growth",
+    "date": "2026-10-29",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 10,
+   "cnbc": 2,
+   "yahoo": 0,
+   "sec": 8
+  }
+ },
+ "CSW": {
+  "updated": "2026-12-02T01:38:54.067Z",
+  "items": [
+   {
+    "title": "CSW: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/csw-3-key-takeaways-long-term-investors",
     "date": "2026-12-01",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
@@ -12,186 +916,316 @@
     "isNew": true
    },
    {
-    "title": "AI Is Boosting Domain Sales. Is Renaissance Right to Hold VeriSign (VRSN)?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boosting-domain-sales-renaissance-211128893.html",
-    "date": "2026-11-30",
-    "publisher": "Insider Monkey",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Why Is Tyler Technologies (TYL) Up 12.4% Since Last Earnings Report?",
-    "url": "https://www.nasdaq.com/articles/why-tyler-technologies-tyl-124-last-earnings-report",
-    "date": "2026-11-27",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Verisign Insider Sold Shares Worth $1,043,989, According to a Recent SEC Filing",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-insider-sold-shares-worth-215309289.html",
-    "date": "2026-11-25",
-    "publisher": "MT Newswires",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Is Wall Street Bullish or Bearish on VeriSign Stock?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-bearish-verisign-122838402.html",
-    "date": "2026-11-24",
-    "publisher": "Barchart",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/4-5-billion-fund-dumps-222513175.html",
-    "date": "2026-11-23",
-    "publisher": "TIKR",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Verisign Insider Sold Shares Worth $1,006,275, According to a Recent SEC Filing",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-insider-sold-shares-worth-083550330.html",
+    "title": "CSW Industrials (CSW) Stock Looks Fully Priced On Its 112% Run",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/csw-industrials-csw-stock-looks-101403314.html",
     "date": "2026-11-19",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "CSW Industrials Authorizes New $300 Million Share Repurchase Program",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/csw-industrials-authorizes-300-million-140136108.html",
+    "date": "2026-11-18",
     "publisher": "MT Newswires",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
-    "title": "Warren Buffett’s Berkshire Sold a Third of One Tech Stock Last Quarter. Those Shares Are Worth $81 Million More Today",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-berkshire-sold-third-111300092.html",
-    "date": "2026-11-17",
-    "publisher": "24/7 Wall St.",
+    "title": "CSW Industrials Renews and Increases Share Repurchase Program",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/csw-industrials-renews-increases-share-133000281.html",
+    "date": "2026-11-18",
+    "publisher": "GlobeNewswire",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
-    "title": "VeriSign Inc's Dividend Analysis",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-incs-dividend-analysis-100140613.html",
-    "date": "2026-11-17",
-    "publisher": "GuruFocus.com",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Reminder - Verisign (VRSN) Goes Ex-Dividend Soon",
-    "url": "https://www.nasdaq.com/articles/reminder-verisign-vrsn-goes-ex-dividend-soon",
-    "date": "2026-11-16",
-    "publisher": "BNK Invest",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Republic Services Moves Up In Analyst Rankings, Passing Verisign",
-    "url": "https://www.nasdaq.com/articles/republic-services-moves-analyst-rankings-passing-verisign",
-    "date": "2026-11-13",
-    "publisher": "BNK Invest",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "VeriSign: 3 Key Takeaways for Long-Term Investors",
-    "url": "https://www.nasdaq.com/articles/verisign-3-key-takeaways-long-term-investors",
-    "date": "2026-10-25",
+    "title": "CSW Industrials (CSW) Q2 2027 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/csw-industrials-csw-q2-2027-earnings-call-transcript",
+    "date": "2026-10-29",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
-    "title": "What VeriSign (VRSN) Said on Its Q3 Earnings Call",
-    "url": "https://www.nasdaq.com/articles/what-verisign-vrsn-said-its-q3-earnings-call",
-    "date": "2026-10-22",
-    "publisher": "MarketBeat",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "VeriSign (VRSN) Q3 2026 Earnings Call Transcript",
-    "url": "https://www.nasdaq.com/articles/verisign-vrsn-q3-2026-earnings-call-transcript",
-    "date": "2026-10-22",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "VeriSign (VRSN) Lags Q3 Earnings Estimates",
-    "url": "https://www.nasdaq.com/articles/verisign-vrsn-lags-q3-earnings-estimates",
-    "date": "2026-10-22",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Here's Why VeriSign (VRSN) is a Strong Momentum Stock",
-    "url": "https://www.nasdaq.com/articles/heres-why-verisign-vrsn-strong-momentum-stock-1",
-    "date": "2026-10-22",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "VeriSign, Inc. Reports Third Quarter 2026 Revenue of $443 million",
-    "url": "https://www.nasdaq.com/articles/verisign-inc-reports-third-quarter-2026-revenue-443-million",
-    "date": "2026-10-22",
+    "title": "CSW Industrials, Inc. Reports Fiscal 2027 Second Quarter Revenue of $361 million",
+    "url": "https://www.nasdaq.com/articles/csw-industrials-inc-reports-fiscal-2027-second-quarter-revenue-361-million",
+    "date": "2026-10-29",
     "publisher": "Fintel",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
-    "title": "Verisign Inc. Q3 Sales Increase",
-    "url": "https://www.nasdaq.com/articles/verisign-inc-q3-sales-increase",
-    "date": "2026-10-22",
-    "publisher": "RTTNews",
+    "title": "CSW Industrials (CSW) Q2 Earnings Lag Estimates",
+    "url": "https://www.nasdaq.com/articles/csw-industrials-csw-q2-earnings-lag-estimates",
+    "date": "2026-10-29",
+    "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Verisign Q3 26 Earnings Conference Call At 4:30 PM ET",
-    "url": "https://www.nasdaq.com/articles/verisign-q3-26-earnings-conference-call-4-30-pm-et",
-    "date": "2026-10-22",
-    "publisher": "RTTNews",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
+    "isNew": true
    },
    {
     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000038/vrsn-20261022.htm",
-    "date": "2026-10-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000059/cswi-20261029.htm",
+    "date": "2026-10-29",
     "publisher": "SEC",
     "via": "SEC",
     "paywall": false,
-    "isNew": false
+    "isNew": true
+   },
+   {
+    "title": "Reminder - CSW Industrials Goes Ex-Dividend Soon",
+    "url": "https://www.nasdaq.com/articles/reminder-csw-industrials-goes-ex-dividend-soon",
+    "date": "2026-10-28",
+    "publisher": "BNK Invest",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
    }
   ],
   "sources": {
-   "nasdaq": 12,
+   "nasdaq": 10,
    "cnbc": 0,
-   "yahoo": 7,
+   "yahoo": 4,
+   "sec": 8
+  }
+ },
+ "FELE": {
+  "updated": "2026-12-02T01:38:58.165Z",
+  "items": [
+   {
+    "title": "Franklin Electric (FELE) Stock Trades At A Discount Despite Its 15% Five Year Run",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/franklin-electric-fele-stock-trades-110741442.html",
+    "date": "2026-12-01",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Wall Street Analysts Believe Franklin Electric (FELE) Could Rally 29.57%: Here's is How to Trade",
+    "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-franklin-electric-fele-could-rally-2957-heres-how-trade",
+    "date": "2026-11-25",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Is Franklin Electric Co. (FELE) Stock Outpacing Its Industrial Products Peers This Year?",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-co-fele-stock-outpacing-its-industrial-products-peers-year",
+    "date": "2026-11-25",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Best Income Stocks to Buy for November 20th",
+    "url": "https://www.nasdaq.com/articles/best-income-stocks-buy-november-20th",
+    "date": "2026-11-20",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "New Strong Buy Stocks for November 20th",
+    "url": "https://www.nasdaq.com/articles/new-strong-buy-stocks-november-20th",
+    "date": "2026-11-20",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric (FELE) Upgraded to Strong Buy: Here's What You Should Know",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-fele-upgraded-strong-buy-heres-what-you-should-know",
+    "date": "2026-11-12",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-3-key-takeaways-long-term-investors",
+    "date": "2026-11-12",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Best Income Stocks to Buy for November 12th",
+    "url": "https://www.nasdaq.com/articles/best-income-stocks-buy-november-12th",
+    "date": "2026-11-12",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Does Franklin Electric (FELE) Have the Potential to Rally 27.12% as Wall Street Analysts Expect?",
+    "url": "https://www.nasdaq.com/articles/does-franklin-electric-fele-have-potential-rally-2712-wall-street-analysts-expect",
+    "date": "2026-11-03",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Monday's big analyst calls: Nvidia, SpaceX, Apple, Rivian, Amazon, CrowdStrike",
+    "url": "https://www.cnbc.com/2026/11/02/biggest-stocks-by-analyst-calls-on-wall-street.html",
+    "date": "2026-11-02",
+    "publisher": "CNBC",
+    "via": "CNBC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric Q3 Earnings Call Highlights",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-q3-earnings-call-highlights",
+    "date": "2026-10-29",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric (FELE) Q3 2026 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-fele-q3-2026-earnings-call-transcript",
+    "date": "2026-10-28",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric Co., Inc. Enters Agreement to Acquire Challenge Pumps for AUD $259 million",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-co-inc-enters-agreement-acquire-challenge-pumps-aud-259-million",
+    "date": "2026-10-28",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric Reports Third Quarter 2026 Results",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-reports-third-quarter-2026-results",
+    "date": "2026-10-28",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Franklin Electric Co Inc Reveals Increase In Q3 Bottom Line",
+    "url": "https://www.nasdaq.com/articles/franklin-electric-co-inc-reveals-increase-q3-bottom-line",
+    "date": "2026-10-28",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · Reg FD 공시, 재무제표·첨부",
+    "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872526000071/fele-20261028.htm",
+    "date": "2026-10-28",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872526000064/fele-20261028.htm",
+    "date": "2026-10-28",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Earnings Preview: A.O. Smith (AOS) Q3 Earnings Expected to Decline",
+    "url": "https://www.nasdaq.com/articles/earnings-preview-ao-smith-aos-q3-earnings-expected-decline",
+    "date": "2026-10-22",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 14,
+   "cnbc": 1,
+   "yahoo": 3,
+   "sec": 8
+  }
+ },
+ "SLAB": {
+  "updated": "2026-12-02T01:39:01.927Z",
+  "items": [
+   {
+    "title": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal",
+    "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+    "date": "2026-12-01",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Silicon Laboratories (SLAB) Surpasses Q3 Earnings and Revenue Estimates",
+    "url": "https://www.nasdaq.com/articles/silicon-laboratories-slab-surpasses-q3-earnings-and-revenue-estimates",
+    "date": "2026-11-10",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Silicon Labs Swings To Q3 Profit",
+    "url": "https://www.nasdaq.com/articles/silicon-labs-swings-q3-profit",
+    "date": "2026-11-10",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1038074/000103807426000033/slab-20261110.htm",
+    "date": "2026-11-10",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "POET Technologies Names Giovanni Pacelli CFO, Succeeding Thomas Mika",
+    "url": "https://www.nasdaq.com/articles/poet-technologies-names-giovanni-pacelli-cfo-succeeding-thomas-mika",
+    "date": "2026-11-02",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   }
+  ],
+  "sources": {
+   "nasdaq": 11,
+   "cnbc": 0,
+   "yahoo": 1,
    "sec": 8
   }
  },
  "LNTH": {
-  "updated": "2026-12-01T22:58:59.082Z",
+  "updated": "2026-12-02T01:39:05.226Z",
   "items": [
    {
     "title": "SEC 8-K · 기타 중요사건",
@@ -229,7 +1263,7 @@
   }
  },
  "STN": {
-  "updated": "2026-12-01T22:59:00.778Z",
+  "updated": "2026-12-02T01:39:05.232Z",
   "items": [
    {
     "title": "Stantec Acquires Triton",
@@ -238,7 +1272,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "North America Lithium and Gold Corp. Identifies Extensive 3/4 Mile by 2.5 Mile Pegmatite Swarm at Midnight Owl",
@@ -384,7 +1418,7 @@
   }
  },
  "COR": {
-  "updated": "2026-12-01T22:59:02.403Z",
+  "updated": "2026-12-02T01:39:05.236Z",
   "items": [
    {
     "title": "JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25",
@@ -521,7 +1555,7 @@
   }
  },
  "KO": {
-  "updated": "2026-12-01T22:59:04.282Z",
+  "updated": "2026-12-02T01:39:05.240Z",
   "items": [
    {
     "title": "Can PepsiCo's Cost-Cutting Drive Revive Stalled Profit Growth?",
@@ -530,7 +1564,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Coca-Cola's Price/Mix Growth Slows: Is Pricing Power Fading?",
@@ -539,7 +1573,7 @@
     "publisher": "Zacks",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Here’s How Many Shares of Coca-Cola You’d Need for $2,000 a Month in Dividends. (Spoiler: It’s a Lot.)",
@@ -548,7 +1582,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "This 3 Stock Combination Pays Dividends Nearly Every Month",
@@ -692,7 +1726,7 @@
     "publisher": "CNBC",
     "via": "CNBC",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Tuesday's stock stories: What’s likely to move the market in the next session",
@@ -721,7 +1755,7 @@
   }
  },
  "GRVY": {
-  "updated": "2026-12-01T22:59:05.457Z",
+  "updated": "2026-12-02T01:39:05.244Z",
   "items": [
    {
     "title": "Gravity Q3 Earnings Climb 7.7%",
@@ -741,7 +1775,7 @@
   }
  },
  "GHC": {
-  "updated": "2026-12-01T22:59:07.230Z",
+  "updated": "2026-12-02T01:39:05.247Z",
   "items": [
    {
     "title": "Kaplan Survey: Little Has Changed as Most Colleges Continue to Keep Applicants Guessing About GenAI Rules for Admissions Essays",
@@ -824,7 +1858,7 @@
   }
  },
  "VIK": {
-  "updated": "2026-12-01T22:59:08.762Z",
+  "updated": "2026-12-02T01:39:05.251Z",
   "items": [
    {
     "title": "Viking Takes Delivery of Newest Ocean Ship",
@@ -1006,7 +2040,7 @@
   }
  },
  "JJSF": {
-  "updated": "2026-12-01T22:59:10.806Z",
+  "updated": "2026-12-02T01:39:05.254Z",
   "items": [
    {
     "title": "3 Top Dividend Stocks To Watch With Up To 4% Yield",
@@ -1134,7 +2168,7 @@
   }
  },
  "PDD": {
-  "updated": "2026-12-01T22:59:12.903Z",
+  "updated": "2026-12-02T01:39:05.257Z",
   "items": [
    {
     "title": "PDD: 3 Key Takeaways for Long-Term Investors",
@@ -1298,7 +2332,7 @@
   }
  },
  "KYMR": {
-  "updated": "2026-12-01T22:59:14.526Z",
+  "updated": "2026-12-02T01:39:05.260Z",
   "items": [
    {
     "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
@@ -1507,7 +2541,7 @@
   }
  },
  "MIRM": {
-  "updated": "2026-12-01T22:59:14.535Z",
+  "updated": "2026-12-02T01:39:05.263Z",
   "items": [
    {
     "title": "Mirum Pharmaceuticals (MIRM) Stock Gets Fair Value Bump After Phase 3 Wins And Target Hikes",
@@ -1644,7 +2678,7 @@
   }
  },
  "DNTH": {
-  "updated": "2026-12-01T22:59:14.673Z",
+  "updated": "2026-12-02T01:39:05.266Z",
   "items": [
    {
     "title": "Dianthus Therapeutics to Participate in Two Investor Conferences During December",
@@ -1754,7 +2788,7 @@
   }
  },
  "BIIB": {
-  "updated": "2026-12-01T22:59:16.326Z",
+  "updated": "2026-12-02T01:39:05.269Z",
   "items": [
    {
     "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
@@ -1763,7 +2797,7 @@
     "publisher": "MarketBeat",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
@@ -1900,7 +2934,7 @@
   }
  },
  "A": {
-  "updated": "2026-12-01T22:59:18.044Z",
+  "updated": "2026-12-02T01:39:05.272Z",
   "items": [
    {
     "title": "Global Deoxyribonucleic Acid (DNA) Damage Repair Enzyme Mixes Market Report 2026 | Capitalize on 10% CAGR with Thermo Fisher, Merck, Agilent and QIAGEN Advancing AI-Driven Genomics",
@@ -2118,7 +3152,7 @@
   }
  },
  "ABBV": {
-  "updated": "2026-12-01T22:59:20.242Z",
+  "updated": "2026-12-02T01:39:05.275Z",
   "items": [
    {
     "title": "AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy",
@@ -2127,7 +3161,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "AbbVie Plans To Take Bretisilocin To Phase 3 After Positive Phase 2",
@@ -2136,7 +3170,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "AbbVie Reports Positive Phase 3 Results For UBRELVY In Menstrual Migraine",
@@ -2145,7 +3179,7 @@
     "publisher": "RTTNews",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Investors Heavily Search AbbVie Inc. (ABBV): Here is What You Need to Know",
@@ -2291,7 +3325,7 @@
   }
  },
  "KRYS": {
-  "updated": "2026-12-01T22:59:21.483Z",
+  "updated": "2026-12-02T01:39:05.277Z",
   "items": [
    {
     "title": "Krystal Biotech: 3 Key Takeaways for Long-Term Investors",
@@ -2401,7 +3435,7 @@
   }
  },
  "CHKP": {
-  "updated": "2026-12-01T22:59:23.059Z",
+  "updated": "2026-12-02T01:39:05.280Z",
   "items": [
    {
     "title": "Check Point Launches Cloud Firewall as a Service to Help Enterprises Scale Network Security Across Public Clouds",
@@ -2484,7 +3518,7 @@
   }
  },
  "COKE": {
-  "updated": "2026-12-01T22:59:25.279Z",
+  "updated": "2026-12-02T01:39:05.282Z",
   "items": [
    {
     "title": "Coca Cola Consolidated (COKE) Stock Looks Expensive As Its 269% Five Year Run Continues",
@@ -2513,7 +3547,7 @@
   }
  },
  "NPK": {
-  "updated": "2026-12-01T22:59:26.596Z",
+  "updated": "2026-12-02T01:39:05.284Z",
   "items": [
    {
     "title": "Learn Why The Bull Case For National Presto Industries Stock Could Change Following Strong Earnings Report",
@@ -2578,7 +3612,7 @@
   }
  },
  "PANW": {
-  "updated": "2026-12-01T22:59:28.438Z",
+  "updated": "2026-12-02T01:39:05.287Z",
   "items": [
    {
     "title": "Citi's Fatima Boolani makes her top cybersecurity picks",
@@ -2587,7 +3621,7 @@
     "publisher": "CNBC",
     "via": "CNBC",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Could You Have Seen Palo Alto Networks' Run Coming?",
@@ -2596,7 +3630,7 @@
     "publisher": "Trefis",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook",
@@ -2605,7 +3639,7 @@
     "publisher": "Insider Monkey",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "CrowdStrike’s $44 Billion Zscaler Deal Could Mean 16% Dilution for CRWD Stock Investors. Here’s Why an Analyst Still Likes It.",
@@ -2614,7 +3648,7 @@
     "publisher": "Barchart",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "The One Thing To Settle Before Buying PANW Stock",
@@ -2623,7 +3657,7 @@
     "publisher": "Trefis",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend rebound",
@@ -2738,6 +3772,197 @@
    "nasdaq": 4,
    "cnbc": 8,
    "yahoo": 4,
+   "sec": 8
+  }
+ },
+ "VRSN": {
+  "updated": "2026-12-02T01:39:05.290Z",
+  "items": [
+   {
+    "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
+    "url": "https://www.nasdaq.com/articles/warren-buffetts-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-another",
+    "date": "2026-12-01",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "AI Is Boosting Domain Sales. Is Renaissance Right to Hold VeriSign (VRSN)?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boosting-domain-sales-renaissance-211128893.html",
+    "date": "2026-11-30",
+    "publisher": "Insider Monkey",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Why Is Tyler Technologies (TYL) Up 12.4% Since Last Earnings Report?",
+    "url": "https://www.nasdaq.com/articles/why-tyler-technologies-tyl-124-last-earnings-report",
+    "date": "2026-11-27",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Verisign Insider Sold Shares Worth $1,043,989, According to a Recent SEC Filing",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-insider-sold-shares-worth-215309289.html",
+    "date": "2026-11-25",
+    "publisher": "MT Newswires",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Is Wall Street Bullish or Bearish on VeriSign Stock?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-bearish-verisign-122838402.html",
+    "date": "2026-11-24",
+    "publisher": "Barchart",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/4-5-billion-fund-dumps-222513175.html",
+    "date": "2026-11-23",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Verisign Insider Sold Shares Worth $1,006,275, According to a Recent SEC Filing",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-insider-sold-shares-worth-083550330.html",
+    "date": "2026-11-19",
+    "publisher": "MT Newswires",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Warren Buffett’s Berkshire Sold a Third of One Tech Stock Last Quarter. Those Shares Are Worth $81 Million More Today",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-berkshire-sold-third-111300092.html",
+    "date": "2026-11-17",
+    "publisher": "24/7 Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "VeriSign Inc's Dividend Analysis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/verisign-incs-dividend-analysis-100140613.html",
+    "date": "2026-11-17",
+    "publisher": "GuruFocus.com",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Reminder - Verisign (VRSN) Goes Ex-Dividend Soon",
+    "url": "https://www.nasdaq.com/articles/reminder-verisign-vrsn-goes-ex-dividend-soon",
+    "date": "2026-11-16",
+    "publisher": "BNK Invest",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Republic Services Moves Up In Analyst Rankings, Passing Verisign",
+    "url": "https://www.nasdaq.com/articles/republic-services-moves-analyst-rankings-passing-verisign",
+    "date": "2026-11-13",
+    "publisher": "BNK Invest",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "VeriSign: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/verisign-3-key-takeaways-long-term-investors",
+    "date": "2026-10-25",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "What VeriSign (VRSN) Said on Its Q3 Earnings Call",
+    "url": "https://www.nasdaq.com/articles/what-verisign-vrsn-said-its-q3-earnings-call",
+    "date": "2026-10-22",
+    "publisher": "MarketBeat",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "VeriSign (VRSN) Q3 2026 Earnings Call Transcript",
+    "url": "https://www.nasdaq.com/articles/verisign-vrsn-q3-2026-earnings-call-transcript",
+    "date": "2026-10-22",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "VeriSign (VRSN) Lags Q3 Earnings Estimates",
+    "url": "https://www.nasdaq.com/articles/verisign-vrsn-lags-q3-earnings-estimates",
+    "date": "2026-10-22",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Here's Why VeriSign (VRSN) is a Strong Momentum Stock",
+    "url": "https://www.nasdaq.com/articles/heres-why-verisign-vrsn-strong-momentum-stock-1",
+    "date": "2026-10-22",
+    "publisher": "Zacks",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "VeriSign, Inc. Reports Third Quarter 2026 Revenue of $443 million",
+    "url": "https://www.nasdaq.com/articles/verisign-inc-reports-third-quarter-2026-revenue-443-million",
+    "date": "2026-10-22",
+    "publisher": "Fintel",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Verisign Inc. Q3 Sales Increase",
+    "url": "https://www.nasdaq.com/articles/verisign-inc-q3-sales-increase",
+    "date": "2026-10-22",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Verisign Q3 26 Earnings Conference Call At 4:30 PM ET",
+    "url": "https://www.nasdaq.com/articles/verisign-q3-26-earnings-conference-call-4-30-pm-et",
+    "date": "2026-10-22",
+    "publisher": "RTTNews",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000038/vrsn-20261022.htm",
+    "date": "2026-10-22",
+    "publisher": "SEC",
+    "via": "SEC",
+    "paywall": false,
+    "isNew": false
+   }
+  ],
+  "sources": {
+   "nasdaq": 12,
+   "cnbc": 0,
+   "yahoo": 7,
    "sec": 8
   }
  }

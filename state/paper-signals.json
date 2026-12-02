@@ -55,6 +55,14 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "LYV",
+   "session": "2026-12-01",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }
