@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T01:52:05.911Z",
- "session": "2026-12-01",
+ "updated": "2026-12-02T23:11:21.252Z",
+ "session": "2026-12-02",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 88.69499969482422,
-    "lastDate": "2026-12-01",
+    "last": 86.87999725341797,
+    "lastDate": "2026-12-02",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -63,10 +63,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 165.22000122070312,
-    "lastDate": "2026-12-01",
-    "retPct": 1.36,
-    "acctPct": 0.177
+    "last": 162.77000427246094,
+    "lastDate": "2026-12-02",
+    "retPct": -0.14,
+    "acctPct": -0.018
    },
    {
     "ticker": "NPK",
@@ -91,10 +91,38 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 159.91000366210938,
-    "lastDate": "2026-12-01",
-    "retPct": -2.23,
-    "acctPct": -0.309
+    "last": 162.72999572753906,
+    "lastDate": "2026-12-02",
+    "retPct": -0.5,
+    "acctPct": -0.07
+   },
+   {
+    "ticker": "LYV",
+    "signal": "2026-12-01",
+    "entryDate": "2026-12-02",
+    "entry": 189.59,
+    "weightPct": 17.1,
+    "adr": 2.916228662772975,
+    "stop": 184.06,
+    "hi": 192.92999267578125,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 0.5,
+    "last": 190.50999450683594,
+    "lastDate": "2026-12-02",
+    "retPct": 0.49,
+    "acctPct": 0.083
    }
   ],
   "skipped": [
@@ -135,8 +163,44 @@
     "why": "시장 빨간불 · 관망"
    },
    {
-    "ticker": "LYV",
-    "session": "2026-12-01",
+    "ticker": "SN",
+    "session": "2026-12-02",
+    "star": false,
+    "agent": [
+     "rs"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "ARGX",
+    "session": "2026-12-02",
+    "star": false,
+    "agent": [
+     "rs"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "EXPD",
+    "session": "2026-12-02",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "SO",
+    "session": "2026-12-02",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "PWR",
+    "session": "2026-12-02",
     "star": false,
     "agent": [
      "cat"
@@ -145,11 +209,11 @@
    }
   ],
   "total": {
-   "n": 3,
-   "open": 2,
+   "n": 4,
+   "open": 3,
    "closed": 1,
    "win": 0,
-   "acctPct": -0.26,
+   "acctPct": -0.14,
    "stopRate": 100
   },
   "rs": {
@@ -161,11 +225,11 @@
    "stopRate": null
   },
   "cat": {
-   "n": 3,
-   "open": 2,
+   "n": 4,
+   "open": 3,
    "closed": 1,
    "win": 0,
-   "acctPct": -0.26,
+   "acctPct": -0.14,
    "stopRate": 100
   },
   "star": {
@@ -176,23 +240,23 @@
    "acctPct": 0,
    "stopRate": null
   },
-  "openRisk": 1
+  "openRisk": 1.5
  },
  "cmp": {
   "adrIntraday": {
-   "n": 3,
-   "open": 1,
+   "n": 4,
+   "open": 2,
    "closed": 2,
    "win": 0,
-   "acctPct": -0.82,
+   "acctPct": -0.93,
    "stopRate": 100
   },
   "lod": {
-   "n": 3,
-   "open": 3,
+   "n": 4,
+   "open": 4,
    "closed": 0,
    "win": null,
-   "acctPct": 0.21,
+   "acctPct": -0.05,
    "stopRate": null
   }
  },
@@ -201,7 +265,7 @@
   "open": 1,
   "closed": 0,
   "win": null,
-  "acctPct": -0.31,
+  "acctPct": -0.07,
   "stopRate": null
  }
 }

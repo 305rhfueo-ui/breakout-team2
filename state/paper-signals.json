@@ -63,6 +63,46 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "SN",
+   "session": "2026-12-02",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "ARGX",
+   "session": "2026-12-02",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "EXPD",
+   "session": "2026-12-02",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "SO",
+   "session": "2026-12-02",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "PWR",
+   "session": "2026-12-02",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "session": "2026-12-01",
+ "session": "2026-12-02",
  "regime": {
   "green": false,
-  "ma10": 647.22,
-  "ma20": 661.34,
-  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ma10": 648.15,
+  "ma20": 660.39,
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "verdict": "red"
  },
  "rule": {
@@ -21,54 +21,275 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "LYV",
-   "tier": "S/A 만",
-   "sector": "Communication Services",
-   "industry": "Entertainment",
+   "ticker": "SN",
+   "tier": "RS 2%",
+   "sector": "Consumer Cyclical",
+   "industry": "Furnishings, Fixtures & Appliances",
    "rsTop": {
-    "m1": 15.6,
-    "m3": 21.7,
-    "m6": 34.2
+    "m1": 2.8,
+    "m3": 0.7,
+    "m6": 1.4
    },
    "ret": {
-    "m1": 6.74,
-    "m3": 8.99,
-    "m6": 12.89
+    "m1": 21.59,
+    "m3": 46.21,
+    "m6": 88.84
    },
-   "base": {
-    "days": 21,
-    "weeks": 4.2,
-    "depthPct": 8.9,
-    "priorPct": 14,
-    "pivot": 187.88,
-    "pivotDate": "2026-11-05",
-    "breakDate": "2026-12-01"
-   },
-   "volX": 1.6,
-   "bbw": "0.061→0.075",
-   "checklist": "4/9",
+   "base": null,
+   "volX": 1.73,
+   "bbw": "0.141→0.173",
+   "checklist": "3/9",
    "grades": [
-    "S1"
+    "C",
+    "D1"
    ],
-   "gradeSummary": "장기 베뉴 AOI 목표 5.25억→8.5억달러 상향",
+   "gradeSummary": "S&P500 편입(12/2 시행) 수급 재료, 펀더멘털은 확인됨",
    "minus": [
-    "2026년 9개월간 반독점 합의·판결 관련 세전 충당금 4.5억달러(LLYVK 자료 확인)",
-    "베뉴 파이프라인 수가 1년 전 48곳에서 38곳으로 줄었다 — 목표 상향은 곳당 수익성 전제",
-    "목표가 하향 3건(JP모건 200·웰스파고 221·Susquehanna 183, 입력 자료)",
-    "FY26 컨센서스 EPS는 -0.44달러로 여전히 적자(입력 자료)"
+    "4분기 EPS 컨센서스 30일간 -13.4%(하향 8건·상향 0건)",
+    "지수 편입은 시행일 이후 되돌림 사례가 많다(v3 C 유형)"
    ],
    "plus": [
-    "v3 S1 규정상 애널리스트 데이의 장기 목표 상향은 S1(DELL 2025-10-07 선례)",
-    "Q3 EPS가 컨센서스를 12.6% 상회(입력 자료), 근접 분기 수치 가이던스 미달 항목 없음",
-    "2027년 1차 티켓 GTV 두 자릿수 증가 — 다음 해 선행 지표",
-    "2026년 관객 1.8억명 전망, 베뉴네이션 7,500만명 +15%"
+    "14분기 연속 두 자릿수 매출 성장(회사 발표)",
+    "최근 증권사 조치 7건 중 목표가 상향 6건·하향 0건"
+   ],
+   "nextEarnings": null,
+   "plan": null,
+   "watchOnly": true,
+   "odds": {
+    "sameRule": {
+     "n": 68,
+     "d5": {
+      "n": 67,
+      "win": 51,
+      "med": 0,
+      "avg": 0.7
+     },
+     "d20": {
+      "n": 59,
+      "win": 53,
+      "med": 1.4,
+      "avg": 4
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 10.5,
+      "avg": 13.9
+     },
+     "rule": {
+      "n": 63,
+      "win": 37,
+      "med": -3.7,
+      "avg": 0.5
+     },
+     "stopRate": 35
+    },
+    "ticker": [
+     {
+      "d": "2025-12-03",
+      "rs2": false,
+      "r20": 3.47,
+      "r60": 7.11,
+      "rule": 4.57
+     },
+     {
+      "d": "2026-01-12",
+      "rs2": false,
+      "r20": 0.69,
+      "r60": -7.54,
+      "rule": -3.58
+     },
+     {
+      "d": "2026-02-13",
+      "rs2": false,
+      "r20": -20.17,
+      "r60": -21.93,
+      "rule": -6.01
+     },
+     {
+      "d": "2026-08-04",
+      "rs2": false,
+      "r20": 3.51,
+      "r60": 23.52,
+      "rule": 6.29
+     },
+     {
+      "d": "2026-10-29",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": 4.64
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-02 GlobeNewswire: Smith+Nephew advances spatial surgery with first US procedures using its TESSA™ Spatial Surgery System",
+    "2026-12-02 Trefis: Why Is Everybody Paying A Premium For SharkNinja Stock?",
+    "2026-12-01 Business Wire: Shark Beauty Launches Shark Jet™",
+    "2026-11-24 RTTNews: SharkNinja To Join S&P 500 Index",
+    "2026-11-24 CNBC: Josh Brown's best stocks in the market: SharkNinja, Target and eBay",
+    "2026-11-23 CNBC: These three retail stocks on Josh Brown’s list are bucking the market volatility",
+    "2026-11-19 Zacks: ACCO vs. SN: Which Stock Is the Better Value Option?",
+    "2026-11-11 Zacks: Brokers Suggest Investing in SharkNinja, Inc. (SN): Read This Before Placing a Bet",
+    "2026-11-10 CNBC: Lightning Round: Buy some SharkNinja here, says Jim Cramer",
+    "2026-11-09 Fintel: SharkNinja Consensus Price Target Increased 13.17% to $247.39"
+   ]
+  },
+  {
+   "codeRank": 2,
+   "ticker": "ARGX",
+   "tier": "RS 2%",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "rsTop": {
+    "m1": 1.5,
+    "m3": 17.8,
+    "m6": 16
+   },
+   "ret": {
+    "m1": 27.14,
+    "m3": 13.76,
+    "m6": 27.45
+   },
+   "base": null,
+   "volX": 2.78,
+   "bbw": "0.125→0.206",
+   "checklist": "2/9",
+   "grades": [],
+   "gradeSummary": "근거 없음 (열리는 원문 없음)",
+   "minus": [
+    "4분기 EPS 컨센서스 90일간 -16.5%, 2027년 1분기 -26.6%",
+    "최근 증권사 조치 15건 중 목표가 하향 9건 > 상향 5건",
+    "허가 신청·승인 일정은 미제시"
+   ],
+   "plus": [
+    "주요 2차 지표도 IVIg 대비 우월(악력 20.75 kPa, MMN-RODS +10.56점, 각 p<0.0001)",
+    "회사가 규제기관 협의 착수를 발표"
+   ],
+   "nextEarnings": null,
+   "plan": null,
+   "watchOnly": true,
+   "odds": {
+    "sameRule": {
+     "n": 68,
+     "d5": {
+      "n": 67,
+      "win": 51,
+      "med": 0,
+      "avg": 0.7
+     },
+     "d20": {
+      "n": 59,
+      "win": 53,
+      "med": 1.4,
+      "avg": 4
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 10.5,
+      "avg": 13.9
+     },
+     "rule": {
+      "n": 63,
+      "win": 37,
+      "med": -3.7,
+      "avg": 0.5
+     },
+     "stopRate": 35
+    },
+    "ticker": [
+     {
+      "d": "2025-09-05",
+      "rs2": false,
+      "r20": 4.02,
+      "r60": 20.84,
+      "rule": -1.27
+     },
+     {
+      "d": "2025-11-14",
+      "rs2": false,
+      "r20": -6.59,
+      "r60": -9.83,
+      "rule": 0.65
+     },
+     {
+      "d": "2026-01-27",
+      "rs2": false,
+      "r20": -10.28,
+      "r60": -9.27,
+      "rule": -2.54
+     },
+     {
+      "d": "2026-06-05",
+      "rs2": false,
+      "r20": 3.19,
+      "r60": 18.98,
+      "rule": -1.94
+     },
+     {
+      "d": "2026-08-17",
+      "rs2": false,
+      "r20": -0.38,
+      "r60": -1.1,
+      "rule": 1.36
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-02 RTTNews: Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+    "2026-12-02 Fintel: argenx SE Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+    "2026-12-02 RTTNews: Argenx's Empasiprubart Phase 3 Study Meets Primary Endpoint In Multifocal Motor Neuropathy; Stock Up",
+    "2026-12-02 TIKR: argenx Soars 17% on Positive Phase 3 Nerve Disease Trial Results: “Truly Transformational”",
+    "2026-12-02 Investor's Business Daily: Argenx Blasts Higher, Eyeing A Record High. Its Next Big Act Is Here.",
+    "2026-12-02 MT Newswires: Sector Update: Healthcare",
+    "2026-12-02 Stocktwits: ARGX Stock On Track To Hit Record High – Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
+    "2026-12-02 MT Newswires: Argenx's Multifocal Motor Neuropathy Therapy Meets Primary Endpoint in Late-Stage Trial; Shares Rise 13% Premarket",
+    "2026-12-02 Investing.com: Argenx hits record high after study meets main goal in neuromuscular disease",
+    "2026-12-02 GlobeNewswire: argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy"
+   ]
+  },
+  {
+   "codeRank": 3,
+   "ticker": "EXPD",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Integrated Freight & Logistics",
+   "rsTop": {
+    "m1": 36.5,
+    "m3": 20.6,
+    "m6": 17.5
+   },
+   "ret": {
+    "m1": 1.93,
+    "m3": 11.98,
+    "m6": 25.12
+   },
+   "base": null,
+   "volX": 1.05,
+   "bbw": "0.105→0.112",
+   "checklist": "1/9",
+   "grades": [
+    "S1",
+    "D1"
+   ],
+   "gradeSummary": "투자자 데이에서 장기 EPS 성장 12~15% 목표 제시",
+   "minus": [
+    "장기 EPS 성장의 상당 부분이 마진·세금·자사주 매입 효과로 영업 성장과 다르다고 회사가 설명",
+    "2027년 EPS 컨센서스 성장률은 +5.5%로 둔화",
+    "모건스탠리 Underweight·바클레이즈 Underweight 유지"
+   ],
+   "plus": [
+    "4분기 EPS 컨센서스 30일간 +38.6%, 하향 0건",
+    "11/19~20 등급 상향 2건, 최근 17건 중 목표가 상향 15건·하향 0건",
+    "3분기 매출 +41.9% YoY"
    ],
    "nextEarnings": null,
    "plan": {
     "riskPct": 0.5,
-    "weightPct": 17.1,
+    "weightPct": 16.1,
     "capped": false,
-    "stopPct": 2.9,
+    "stopPct": 3.1,
     "realRiskPct": 0.5
    },
    "watchOnly": false,
@@ -103,46 +324,301 @@
     },
     "ticker": [
      {
-      "d": "2026-02-12",
+      "d": "2025-11-04",
       "rs2": false,
-      "r20": 0.52,
-      "r60": 6.03,
-      "rule": 3.76
+      "r20": 12.17,
+      "r60": 20.91,
+      "rule": 9.39
      },
      {
-      "d": "2026-05-06",
+      "d": "2026-05-05",
       "rs2": false,
-      "r20": -5.29,
-      "r60": 8.69,
-      "rule": -4.84
+      "r20": 4.02,
+      "r60": 10.82,
+      "rule": 6.35
      },
      {
-      "d": "2026-06-29",
+      "d": "2026-06-08",
       "rs2": false,
-      "r20": 1.34,
-      "r60": -6.01,
-      "rule": -0.81
+      "r20": 3.41,
+      "r60": 13.41,
+      "rule": -0.78
      },
      {
-      "d": "2026-11-04",
+      "d": "2026-07-09",
+      "rs2": false,
+      "r20": 4.44,
+      "r60": 13.44,
+      "rule": 2.19
+     },
+     {
+      "d": "2026-11-03",
       "rs2": false,
       "r20": null,
       "r60": null,
-      "rule": -4.6
+      "rule": -3.44
      }
     ]
    },
    "headlines": [
-    "2026-12-01 CNBC: Calls of the day: JPMorgan, Citi, Palantir, Bloom Energy and Live Nation",
-    "2026-11-13 MarketBeat: Live Nation Entertainment Targets $850 Million in Venue Profit by 2031",
-    "2026-11-07 MarketBeat: What Live Nation Entertainment (LYV) Said on Its Q3 Earnings Call",
-    "2026-11-06 The Motley Fool: Live Nation (LYV) Q3 2026 Earnings Call Transcript",
-    "2026-11-05 Zacks: Live Nation (LYV) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
-    "2026-11-05 Zacks: Live Nation (LYV) Q3 Earnings and Revenues Surpass Estimates",
-    "2026-11-05 RTTNews: Live Nation Entertainment Inc. Reports Climb In Q3 Bottom Line",
-    "2026-11-05 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-    "2026-11-04 Zacks: TKO Group Holdings (TKO) Tops Q3 Earnings Estimates",
-    "2026-11-03 Zacks: Live Nation (LYV) Q3 Earnings on the Horizon: Analysts' Insights on Key Performance Measures"
+    "2026-12-02 Zacks: Ryanair's Traffic Numbers for November 2026 Remain Flat Year Over Year",
+    "2026-12-02 Zacks: ALGT Partners With Amazon Leo to Offer Free High-Speed Wi-Fi in 2028",
+    "2026-12-02 PR Newswire: Dane Technologies Launches Dane AiR™ DC 2.0, a Next-generation Autonomous Inventory Robot Powered by NVIDIA, Improving Inventory Efficiency by 25x",
+    "2026-12-01 Zacks: Allegiant Launches Cyber Monday Sale With Up to 25% Off Flights",
+    "2026-12-01 Zacks: American Airlines and Israir Partner to Expand US-Israel Connectivity",
+    "2026-11-30 BNK Invest: Expeditors International of Washington About To Put More Money In Your Pocket (EXPD)",
+    "2026-11-30 Zacks: Here's Why Investors Should Give Hertz Global Stock a Miss Now",
+    "2026-11-30 Zacks: LUV Offers Promotional Companion Pass Through Black Friday Deal",
+    "2026-11-30 Zacks: Has A.P. Moller-Maersk (AMKBY) Outpaced Other Transportation Stocks This Year?",
+    "2026-11-27 Zacks: Here's Why Investors Should Give SkyWest Stock a Miss Now"
+   ]
+  },
+  {
+   "codeRank": 4,
+   "ticker": "SO",
+   "tier": "S/A 만",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric",
+   "rsTop": {
+    "m1": 31.2,
+    "m3": 28,
+    "m6": 46.8
+   },
+   "ret": {
+    "m1": 3.12,
+    "m3": 8.64,
+    "m6": 4.51
+   },
+   "base": {
+    "days": 27,
+    "weeks": 5.4,
+    "depthPct": 5.6,
+    "priorPct": 17.2,
+    "pivot": 95.72,
+    "pivotDate": "2026-11-05",
+    "breakDate": "2026-12-02"
+   },
+   "volX": 1.02,
+   "bbw": "0.032→0.038",
+   "checklist": "5/9",
+   "grades": [
+    "A1"
+   ],
+   "gradeSummary": "데이터센터 사용량 +59%, 대형 수요 계약 21GW 확인",
+   "minus": [
+    "4분기 EPS 컨센서스 30일간 -15.4%(하향 3건·상향 0건)",
+    "11월 17.5억 달러 주식연계증권(Corporate Units) 발행 — 희석",
+    "최근 증권사 조치 12건 중 목표가 하향 8건"
+   ],
+   "plus": [
+    "33개 중 31개 프로젝트 착공, 7GW 추가 협상 단계",
+    "요금 동결 연장으로 규제 리스크 완화"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 1.9,
+    "realRiskPct": 0.48
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-09-26",
+      "rs2": false,
+      "r20": 0.95,
+      "r60": -8.58,
+      "rule": 2
+     },
+     {
+      "d": "2026-02-12",
+      "rs2": false,
+      "r20": 7.22,
+      "r60": 1.11,
+      "rule": 4.45
+     },
+     {
+      "d": "2026-06-26",
+      "rs2": false,
+      "r20": -0.24,
+      "r60": -13.96,
+      "rule": -1.31
+     },
+     {
+      "d": "2026-10-22",
+      "rs2": false,
+      "r20": -0.59,
+      "r60": null,
+      "rule": -0.95
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-02 Motley Fool: 3 Utility Dividend Stocks to Hold Through Market Volatility",
+    "2026-12-02 Trefis: Can Southern Copper Stock Hit $220?",
+    "2026-12-01 BNK Invest: Applovin Moves Up In Market Cap Rank, Passing Southern",
+    "2026-12-01 MT Newswires: Southern's Alabama Power to Lower Rates in January as Regulators Extend Charge Freeze",
+    "2026-12-01 PR Newswire: Alabama Power rates fall in January as PSC extends freeze on other charges through 2028",
+    "2026-12-01 Trefis: Own Duke Energy For Income? Debt Now Funds It",
+    "2026-12-01 MT Newswires: Barclays Adjusts Price Target on Southern to $93 From $92",
+    "2026-11-22 The Motley Fool: 2 Utility Stocks With Reliable Dividends to Hold for the Next 5 Years",
+    "2026-11-20 Zacks: NextEra Energy's YTD Rally Beats the Industry: Is the Stock a Buy?",
+    "2026-11-17 Fintel: The Southern Company Completes Offering of 40,000,000 Corporate Units"
+   ]
+  },
+  {
+   "codeRank": 5,
+   "ticker": "PWR",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "rsTop": {
+    "m1": 29.4,
+    "m3": 32.7,
+    "m6": 56.9
+   },
+   "ret": {
+    "m1": 3.46,
+    "m3": 6.39,
+    "m6": -0.49
+   },
+   "base": {
+    "days": 39,
+    "weeks": 7.8,
+    "depthPct": 29.5,
+    "priorPct": 28.5,
+    "pivot": 711.85,
+    "pivotDate": "2026-10-12",
+    "breakDate": null
+   },
+   "volX": 1.32,
+   "bbw": "0.223→0.241",
+   "checklist": "3/9",
+   "grades": [
+    "A1",
+    "D1"
+   ],
+   "gradeSummary": "매출 +57%, 수주잔고 사상 최대 637억 달러",
+   "minus": [
+    "2026년 가이던스 중간값 18.10달러가 컨센서스 18.18달러와 같은 수준 — S등급 불가",
+    "11월 초 목표가 하향 2건(파이퍼 샌들러·오펜하이머)",
+    "2027년 두 자릿수 EPS 성장은 CEO 발언으로만 제시"
+   ],
+   "plus": [
+    "2026년 EPS 컨센서스 30일간 +8.6%, 하향 0건",
+    "지하·인프라 수주잔고 사상 최대 118억 달러",
+    "11/25 웨드부시 Outperform 커버리지 개시(목표가 676달러)"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 9.2,
+    "capped": false,
+    "stopPct": 5.5,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-09-24",
+      "rs2": false,
+      "r20": 7.63,
+      "r60": 7.45,
+      "rule": 4.8
+     },
+     {
+      "d": "2026-01-16",
+      "rs2": false,
+      "r20": 12.63,
+      "r60": 27.41,
+      "rule": 10.8
+     },
+     {
+      "d": "2026-02-19",
+      "rs2": false,
+      "r20": 0.19,
+      "r60": 30.43,
+      "rule": -2.93
+     },
+     {
+      "d": "2026-04-30",
+      "rs2": false,
+      "r20": -6.66,
+      "r60": -23.82,
+      "rule": -1
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-02 Zacks: Why Quanta Services (PWR) is a Top Stock for the Long-Term",
+    "2026-12-02 Zacks: Where to Invest in 2027? 3 Stocks to Buy on AI and Power Demand",
+    "2026-12-02 Zacks: Will Acquisitions Strengthen Quanta's Integrated Model Through 2027?",
+    "2026-12-02 CNBC: Globalt Investments’ Thomas Martin on whether to buy the dip or wait on the AI trade",
+    "2026-12-02 Trefis: What Sent Quanta Services Stock Higher?",
+    "2026-12-02 Simply Wall St.: Missed Quanta Services' Run? Here's The Bet Holders Made",
+    "2026-12-01 Zacks: Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?",
+    "2026-11-30 Zacks: Here is Why Growth Investors Should Buy Quanta Services (PWR) Now",
+    "2026-11-30 Zacks: Has Quanta Services (PWR) Outpaced Other Construction Stocks This Year?",
+    "2026-11-30 Zacks: MasTec vs. Quanta: Which Infrastructure Stock Is the Better Buy Now?"
    ]
   }
  ]

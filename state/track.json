@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:38:24.985Z",
+ "updated": "2026-12-02T22:55:28.430Z",
  "items": [
   {
    "ticker": "LNTH",
@@ -7,12 +7,12 @@
    "close": 101.62,
    "rs2": false,
    "status": "active",
-   "days": 14,
+   "days": 15,
    "volUpDays": 1,
-   "retPct": 0.1,
+   "retPct": 0.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -21,12 +21,12 @@
    "close": 85.69,
    "rs2": false,
    "status": "active",
-   "days": 11,
-   "volUpDays": 3,
-   "retPct": 2,
+   "days": 12,
+   "volUpDays": 4,
+   "retPct": 6,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -35,12 +35,12 @@
    "close": 359.03,
    "rs2": false,
    "status": "active",
-   "days": 11,
-   "volUpDays": 2,
-   "retPct": -4.1,
+   "days": 12,
+   "volUpDays": 3,
+   "retPct": -2.8,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -49,12 +49,12 @@
    "close": 99.25,
    "rs2": false,
    "status": "active",
-   "days": 11,
-   "volUpDays": 3,
-   "retPct": -5.3,
+   "days": 12,
+   "volUpDays": 4,
+   "retPct": -4.7,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -63,12 +63,12 @@
    "close": 70.8,
    "rs2": false,
    "status": "active",
-   "days": 11,
+   "days": 12,
    "volUpDays": 4,
-   "retPct": -0.6,
+   "retPct": -0.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -77,12 +77,12 @@
    "close": 1288.78,
    "rs2": false,
    "status": "active",
-   "days": 10,
+   "days": 11,
    "volUpDays": 2,
    "retPct": -2.7,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -91,12 +91,12 @@
    "close": 94.28,
    "rs2": false,
    "status": "active",
-   "days": 9,
+   "days": 10,
    "volUpDays": 3,
-   "retPct": 7.2,
+   "retPct": 6.9,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -107,12 +107,12 @@
    "close": 99.23,
    "rs2": false,
    "status": "active",
-   "days": 8,
+   "days": 9,
    "volUpDays": 1,
-   "retPct": -6,
+   "retPct": -7.4,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -121,12 +121,12 @@
    "close": 86,
    "rs2": false,
    "status": "active",
-   "days": 7,
+   "days": 8,
    "volUpDays": 4,
-   "retPct": 3.1,
+   "retPct": 1,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B2",
     "D1"
@@ -138,12 +138,12 @@
    "close": 150.37,
    "rs2": true,
    "status": "active",
-   "days": 5,
-   "volUpDays": 2,
-   "retPct": 15.6,
+   "days": 6,
+   "volUpDays": 3,
+   "retPct": 18.5,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1",
     "D1"
@@ -155,12 +155,12 @@
    "close": 109.71,
    "rs2": true,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 0,
-   "retPct": -0.9,
+   "retPct": -2.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1"
    ]
@@ -171,12 +171,12 @@
    "close": 101.14,
    "rs2": true,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 0,
-   "retPct": -2.8,
+   "retPct": -12,
    "above50": true,
-   "above150": true,
-   "lastSession": "2026-12-01",
+   "above150": false,
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -187,12 +187,12 @@
    "close": 269.11,
    "rs2": false,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 0,
-   "retPct": -5,
+   "retPct": -3.5,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1",
     "D1"
@@ -204,12 +204,12 @@
    "close": 183.52,
    "rs2": false,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 1,
-   "retPct": -2,
+   "retPct": 0.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -220,12 +220,12 @@
    "close": 300.28,
    "rs2": false,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 0,
-   "retPct": -5.1,
+   "retPct": -4.7,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1"
    ]
@@ -236,12 +236,12 @@
    "close": 344.42,
    "rs2": false,
    "status": "active",
-   "days": 4,
+   "days": 5,
    "volUpDays": 0,
-   "retPct": 0.1,
+   "retPct": 2.5,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1",
     "D1"
@@ -253,12 +253,12 @@
    "close": 163.77,
    "rs2": false,
    "status": "active",
-   "days": 3,
+   "days": 4,
    "volUpDays": 1,
-   "retPct": 0.9,
+   "retPct": -0.6,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "A2",
     "B1"
@@ -270,12 +270,12 @@
    "close": 218.64,
    "rs2": false,
    "status": "active",
-   "days": 3,
+   "days": 4,
    "volUpDays": 0,
-   "retPct": -2,
+   "retPct": 0.8,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -284,12 +284,12 @@
    "close": 161,
    "rs2": false,
    "status": "active",
-   "days": 3,
+   "days": 4,
    "volUpDays": 1,
-   "retPct": -0.7,
+   "retPct": 1.1,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "S2"
    ]
@@ -300,12 +300,12 @@
    "close": 403.96,
    "rs2": false,
    "status": "active",
-   "days": 1,
+   "days": 2,
    "volUpDays": 0,
-   "retPct": -1.6,
+   "retPct": 0.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "A1",
     "D2"
@@ -317,12 +317,12 @@
    "close": 323.26,
    "rs2": false,
    "status": "active",
-   "days": 1,
+   "days": 2,
    "volUpDays": 1,
-   "retPct": 1.4,
+   "retPct": 3.3,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1"
    ]
@@ -333,12 +333,12 @@
    "close": 366.65,
    "rs2": false,
    "status": "active",
-   "days": 0,
+   "days": 1,
    "volUpDays": 0,
-   "retPct": 0,
+   "retPct": -0.4,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -349,12 +349,12 @@
    "close": 296.14,
    "rs2": false,
    "status": "active",
-   "days": 0,
-   "volUpDays": 0,
-   "retPct": 0,
+   "days": 1,
+   "volUpDays": 1,
+   "retPct": 2.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -365,12 +365,12 @@
    "close": 228.6,
    "rs2": false,
    "status": "active",
-   "days": 0,
+   "days": 1,
    "volUpDays": 0,
-   "retPct": 0,
+   "retPct": 0.4,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1",
     "D1"
@@ -383,11 +383,11 @@
    "rs2": false,
    "status": "active",
    "days": 0,
-   "volUpDays": 0,
+   "volUpDays": 1,
    "retPct": 0,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "C"
    ]
@@ -398,12 +398,12 @@
    "close": 112.26,
    "rs2": false,
    "status": "active",
-   "days": 0,
-   "volUpDays": 0,
-   "retPct": 0,
+   "days": 1,
+   "volUpDays": 1,
+   "retPct": 0.9,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -412,12 +412,12 @@
    "close": 93.93,
    "rs2": false,
    "status": "active",
-   "days": 0,
-   "volUpDays": 0,
-   "retPct": 0,
+   "days": 1,
+   "volUpDays": 1,
+   "retPct": 1.4,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "B1"
    ]
@@ -428,12 +428,12 @@
    "close": 189.09,
    "rs2": false,
    "status": "active",
-   "days": 0,
-   "volUpDays": 0,
-   "retPct": 0,
+   "days": 1,
+   "volUpDays": 1,
+   "retPct": 0.8,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "S1"
    ]
@@ -444,12 +444,12 @@
    "close": 304.35,
    "rs2": false,
    "status": "active",
-   "days": 0,
+   "days": 1,
    "volUpDays": 0,
-   "retPct": 0,
+   "retPct": -1,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": []
   },
   {
@@ -458,12 +458,12 @@
    "close": 101.99,
    "rs2": false,
    "status": "active",
-   "days": 0,
+   "days": 1,
    "volUpDays": 0,
-   "retPct": 0,
+   "retPct": -0.2,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
     "D1"
    ]
@@ -474,15 +474,216 @@
    "close": 223.08,
    "rs2": false,
    "status": "active",
+   "days": 1,
+   "volUpDays": 0,
+   "retPct": -0.3,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "C"
+   ]
+  },
+  {
+   "ticker": "SN",
+   "session": "2026-12-02",
+   "close": 256.05,
+   "rs2": true,
+   "status": "active",
    "days": 0,
    "volUpDays": 0,
    "retPct": 0,
    "above50": true,
    "above150": true,
-   "lastSession": "2026-12-01",
+   "lastSession": "2026-12-02",
    "grades": [
-    "C"
+    "C",
+    "D1"
    ]
+  },
+  {
+   "ticker": "ARGX",
+   "session": "2026-12-02",
+   "close": 1145.67,
+   "rs2": true,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
+  },
+  {
+   "ticker": "PI",
+   "session": "2026-12-02",
+   "close": 190.49,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "B1",
+    "D1"
+   ]
+  },
+  {
+   "ticker": "WEX",
+   "session": "2026-12-02",
+   "close": 191.74,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "B1"
+   ]
+  },
+  {
+   "ticker": "LNG",
+   "session": "2026-12-02",
+   "close": 326.09,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
+  },
+  {
+   "ticker": "UPS",
+   "session": "2026-12-02",
+   "close": 117.76,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "B1",
+    "D1"
+   ]
+  },
+  {
+   "ticker": "MSA",
+   "session": "2026-12-02",
+   "close": 186.19,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
+  },
+  {
+   "ticker": "OGS",
+   "session": "2026-12-02",
+   "close": 85.63,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
+  },
+  {
+   "ticker": "EXPD",
+   "session": "2026-12-02",
+   "close": 207.4,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "S1",
+    "D1"
+   ]
+  },
+  {
+   "ticker": "DCI",
+   "session": "2026-12-02",
+   "close": 90.87,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
+  },
+  {
+   "ticker": "SO",
+   "session": "2026-12-02",
+   "close": 95.89,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "A1"
+   ]
+  },
+  {
+   "ticker": "PWR",
+   "session": "2026-12-02",
+   "close": 679.75,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": [
+    "A1",
+    "D1"
+   ]
+  },
+  {
+   "ticker": "TRGP",
+   "session": "2026-12-02",
+   "close": 307.45,
+   "rs2": false,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-02",
+   "grades": []
   },
   {
    "ticker": "NRP",
