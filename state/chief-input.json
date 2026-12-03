@@ -1,10 +1,10 @@
 {
- "session": "2026-12-02",
+ "session": "2026-12-03",
  "regime": {
   "green": false,
-  "ma10": 648.15,
-  "ma20": 660.39,
-  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ma10": 649.41,
+  "ma20": 659.4,
+  "ko": "🔴 10일선이 20일선 아래 32일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "verdict": "red"
  },
  "rule": {
@@ -21,36 +21,47 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "SN",
+   "ticker": "BIIB",
    "tier": "RS 2%",
-   "sector": "Consumer Cyclical",
-   "industry": "Furnishings, Fixtures & Appliances",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - General",
    "rsTop": {
-    "m1": 2.8,
-    "m3": 0.7,
-    "m6": 1.4
+    "m1": 3.4,
+    "m3": 0.9,
+    "m6": 4
    },
    "ret": {
-    "m1": 21.59,
-    "m3": 46.21,
-    "m6": 88.84
+    "m1": 21.14,
+    "m3": 46.28,
+    "m6": 54.09
    },
-   "base": null,
-   "volX": 1.73,
-   "bbw": "0.141→0.173",
-   "checklist": "3/9",
+   "base": {
+    "days": 24,
+    "weeks": 4.8,
+    "depthPct": 9.6,
+    "priorPct": 30.9,
+    "pivot": 261,
+    "pivotDate": "2026-11-09",
+    "breakDate": "2026-11-24"
+   },
+   "volX": 4.45,
+   "bbw": "0.096→0.21",
+   "checklist": "5/9",
    "grades": [
-    "C",
-    "D1"
+    "B1"
    ],
-   "gradeSummary": "S&P500 편입(12/2 시행) 수급 재료, 펀더멘털은 확인됨",
+   "gradeSummary": "피부루푸스 3상 성공·전신루푸스 2건 실패 — 재료 혼재",
    "minus": [
-    "4분기 EPS 컨센서스 30일간 -13.4%(하향 8건·상향 0건)",
-    "지수 편입은 시행일 이후 되돌림 사례가 많다(v3 C 유형)"
+    "전신루푸스 3상 2건 모두 1차 평가변수 미달 — 가장 큰 적응증이 빠짐",
+    "비GAAP EPS 전년비 감소(2.62 vs 4.81달러)",
+    "2026년 연간 EPS 컨센서스 전년비 -18%",
+    "당기 분기 EPS 컨센서스 90일간 -15.6%, 30일간 하향 23건"
    ],
    "plus": [
-    "14분기 연속 두 자릿수 매출 성장(회사 발표)",
-    "최근 증권사 조치 7건 중 목표가 상향 6건·하향 0건"
+    "4분기 연속 EPS 서프라이즈(+31.5%·+77.4%·+20.9%·+23.2%)",
+    "레켐비 전년비 +67%, 주르주베 +53% — 신제품 매출이 두 자릿수 성장",
+    "3개월 RS 상위 0.9%",
+    "최근 목표가 상향 20건·하향 2건"
    ],
    "nextEarnings": null,
    "plan": null,
@@ -86,539 +97,839 @@
     },
     "ticker": [
      {
-      "d": "2025-12-03",
+      "d": "2026-04-29",
       "rs2": false,
-      "r20": 3.47,
-      "r60": 7.11,
-      "rule": 4.57
+      "r20": 1.02,
+      "r60": 5.97,
+      "rule": -3.99
      },
      {
-      "d": "2026-01-12",
+      "d": "2026-06-26",
       "rs2": false,
-      "r20": 0.69,
-      "r60": -7.54,
-      "rule": -3.58
+      "r20": -4.7,
+      "r60": 5.46,
+      "rule": -1.8
      },
      {
-      "d": "2026-02-13",
+      "d": "2026-09-23",
       "rs2": false,
-      "r20": -20.17,
-      "r60": -21.93,
-      "rule": -6.01
+      "r20": 11.92,
+      "r60": null,
+      "rule": -2
      },
      {
-      "d": "2026-08-04",
+      "d": "2026-10-22",
       "rs2": false,
-      "r20": 3.51,
-      "r60": 23.52,
-      "rule": 6.29
+      "r20": -0.83,
+      "r60": null,
+      "rule": -0.61
+     },
+     {
+      "d": "2026-11-24",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": null
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-03 Zacks: Denali Therapeutics (DNLI) Up 3.7% Since Last Earnings Report: Can It Continue?",
+    "2026-12-03 RTTNews: Biogen Reports Mixed Late-Stage Results For Litifilimab In Lupus Studies",
+    "2026-12-02 Zacks: Why Is Recursion Pharmaceuticals (RXRX) Down 9.5% Since Last Earnings Report?",
+    "2026-12-01 MT Newswires: BofA Securities Adjusts Biogen Price Target to $265 From $257",
+    "2026-11-30 MarketBeat: Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+    "2026-11-27 Zacks: Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
+    "2026-11-26 GlobeNewswire: Neurology Clinical Trials - Global Strategic Business Report 2026: Capitalize on the Surge to $7.9 Billion by 2032 as IQVIA, ICON, Biogen, AbbVie, and Eisai Vie for Share",
+    "2026-11-25 Business Wire: Michael Kreppel-Friedbichler Appointed New COO of AOP Health",
+    "2026-11-25 Simply Wall St.: Stoke Therapeutics (STOK) Stock Looks Pricey Following Fresh Dravet Data",
+    "2026-11-23 Business Wire: Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting"
+   ]
+  },
+  {
+   "codeRank": 2,
+   "ticker": "PVH",
+   "tier": "RS 2%",
+   "sector": "Consumer Cyclical",
+   "industry": "Apparel Manufacturing",
+   "rsTop": {
+    "m1": 28.1,
+    "m3": 1,
+    "m6": 19.6
+   },
+   "ret": {
+    "m1": 2.93,
+    "m3": 46.18,
+    "m6": 22.26
+   },
+   "base": {
+    "days": 18,
+    "weeks": 3.6,
+    "depthPct": 9.2,
+    "priorPct": 45.2,
+    "pivot": 98.16,
+    "pivotDate": "2026-11-05",
+    "breakDate": "2026-11-27"
+   },
+   "volX": 1.53,
+   "bbw": "0.109→0.119",
+   "checklist": "6/9",
+   "grades": [
+    "B2"
+   ],
+   "gradeSummary": "원가절감으로 EPS 하단만 상향, 매출 가이던스는 하향",
+   "minus": [
+    "연간 매출 가이던스 하향(보합 → -1~2%)",
+    "4분기 비GAAP EPS 가이던스 3.40~3.55달러로 컨센서스 3.75달러 하회 — v3 기준 S등급 불가",
+    "비GAAP 영업이익률 8.8%→8.1% 하락",
+    "분기 매출 전년비 -1%, 직전 분기 영업손실 -1.909억달러"
+   ],
+   "plus": [
+    "매출총이익률 130bp 개선",
+    "4분기 연속 EPS 서프라이즈(+9.6%·+20.3%·+10.5%·+15.7%)",
+    "3개월 RS 상위 1%"
+   ],
+   "nextEarnings": null,
+   "plan": null,
+   "watchOnly": true,
+   "odds": {
+    "sameRule": {
+     "n": 68,
+     "d5": {
+      "n": 67,
+      "win": 51,
+      "med": 0,
+      "avg": 0.7
+     },
+     "d20": {
+      "n": 59,
+      "win": 53,
+      "med": 1.4,
+      "avg": 4
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 10.5,
+      "avg": 13.9
+     },
+     "rule": {
+      "n": 63,
+      "win": 37,
+      "med": -3.7,
+      "avg": 0.5
+     },
+     "stopRate": 35
+    },
+    "ticker": [
+     {
+      "d": "2025-09-04",
+      "rs2": false,
+      "r20": -5.92,
+      "r60": -3.98,
+      "rule": -4.43
+     },
+     {
+      "d": "2026-11-04",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": -8.6
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-03 The Motley Fool: PVH (PVH) Q3 2026 Earnings Call Transcript",
+    "2026-12-03 Fintel: PVH Corp. Reports 2026 Third Quarter Results",
+    "2026-12-03 Zacks: PVH (PVH) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+    "2026-12-03 RTTNews: PVH Corp. Raises Low End Of Prior FY26 Adj. EPS Outlook",
+    "2026-12-03 RTTNews: PVH Corp. Profit Climbs In Q3",
+    "2026-12-03 Zacks: PVH (PVH) Q3 Earnings and Revenues Beat Estimates",
+    "2026-12-03 Moby: PVH Corp. Q3 2026 Earnings Call Summary",
+    "2026-12-03 MarketBeat: PVH Q3 Earnings Call Highlights",
+    "2026-12-03 Simply Wall St.: How Profit Rebound At PVH (PVH) Has Changed Its Investment Story",
+    "2026-12-03 GuruFocus.com: PVH Corp (PVH) (Q3 2026) Earnings Call Highlights: EPS Beat and Cost Cuts Offset Revenue Softness"
+   ]
+  },
+  {
+   "codeRank": 3,
+   "ticker": "CRWD",
+   "tier": "S/A 만",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "rsTop": {
+    "m1": 8,
+    "m3": 3.6,
+    "m6": 3.3
+   },
+   "ret": {
+    "m1": 12.71,
+    "m3": 30.71,
+    "m6": 59.12
+   },
+   "base": null,
+   "volX": 2.22,
+   "bbw": "0.186→0.252",
+   "checklist": "2/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "ARR 순증 가이던스 1,060bp 상향 · 분기 매출 +28%",
+   "minus": [
+    "439억달러 전액 주식 인수 — 희석. v3 기준 인수 재료는 피인수 측에만 강하게 작동",
+    "11/24 미즈호·웰스파고·번스타인 등 목표가 하향 다수(최근 하향 7건)",
+    "12/3 급등에는 양자 암호 우려에 따른 사이버보안 섹터 동반 성격이 섞여 있음"
+   ],
+   "plus": [
+    "비GAAP 영업이익률 21%→26%",
+    "GAAP 순이익 흑자 전환",
+    "FCF 전년비 +60%",
+    "6개월 RS 상위 3.3%, 6개월 수익률 +59%"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 7.6,
+    "capped": false,
+    "stopPct": 6.6,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-09-18",
+      "rs2": false,
+      "r20": -2.88,
+      "r60": -2.31,
+      "rule": -4.43
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-03 The Motley Fool: 3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
+    "2026-12-03 CNBC: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike, Palo Alto",
+    "2026-12-03 CNBC: Bitcoin drops 12% as quantum security worries grow",
+    "2026-12-03 CNBC: Thursday, December 3, 2026: The Club examines how Jensen Huang's Senate hearing will affect AI stocks",
+    "2026-12-02 Zacks: Here's Why Investors Must Add ADP Stock to Their Portfolios Now",
+    "2026-12-02 Zacks: CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
+    "2026-12-02 Zacks: Will CrowdStrike's AI Security Push Strengthen Its Cloud Business?",
+    "2026-12-02 CNBC: Thursday's stock stories: What’s likely to move the market in the next session",
+    "2026-12-02 CNBC: It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+    "2026-12-02 CNBC: Crowdstrike CEO George Kurtz goes one-on-one with Jim Cramer"
+   ]
+  },
+  {
+   "codeRank": 4,
+   "ticker": "NOC",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "rsTop": {
+    "m1": 8.5,
+    "m3": 19.5,
+    "m6": 40.3
+   },
+   "ret": {
+    "m1": 12,
+    "m3": 14.12,
+    "m6": 7.4
+   },
+   "base": {
+    "days": 29,
+    "weeks": 5.8,
+    "depthPct": 11.3,
+    "priorPct": 22.4,
+    "pivot": 575.55,
+    "pivotDate": "2026-10-30",
+    "breakDate": "2026-12-03"
+   },
+   "volX": 1.02,
+   "bbw": "0.086→0.1",
+   "checklist": "4/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "연간 EPS 가이던스 상향 · 수주 1.5배 · 수주잔고 1,096억달러",
+   "minus": [
+    "세그먼트 영업이익률 전년비 20bp 하락",
+    "2027년 EPS 성장 컨센서스 +0.6%에 불과",
+    "3개월 RS 상위 19.5%, 6개월 40.3% — RS 2% 기준 미달",
+    "11/4 선거 결과로 국방예산 축소 우려(섹터 리스크)"
+   ],
+   "plus": [
+    "수주잔고 +15%, book-to-bill 1.5배",
+    "EPS 서프라이즈 +9.9%(직전 분기 +12.7%)",
+    "9개월 조정 FCF가 전년 0.72억달러에서 18.1억달러로 급증",
+    "1개월 RS 상위 8.5%"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 19.2,
+    "capped": false,
+    "stopPct": 2.6,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-10-08",
+      "rs2": false,
+      "r20": -10.35,
+      "r60": -4.29,
+      "rule": -4.53
+     },
+     {
+      "d": "2026-01-05",
+      "rs2": false,
+      "r20": 12.23,
+      "r60": 14.31,
+      "rule": 0.54
+     },
+     {
+      "d": "2026-03-02",
+      "rs2": false,
+      "r20": -11.26,
+      "r60": -27.26,
+      "rule": -3.86
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-03 BNK Invest: Bullish Two Hundred Day Moving Average Cross - NOC",
+    "2026-12-03 Zacks: Can Advanced Packaging Strengthen Northrop Grumman's Growth?",
+    "2026-12-03 Simply Wall St.: 3 Autonomous Vehicle Stocks With Revenue Growth Up To 6%",
+    "2026-12-03 24/7 Wall St.: 3 Defense Stocks That Pay Reliable Dividends",
+    "2026-12-03 Business Wire: Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Transporter-18",
+    "2026-12-02 GlobeNewswire: Unmanned Combat Systems Market - Global Forecast 2026-2032: Growth from $15.88 Billion (2026) to $33.18 Billion by 2032, Profiling General Atomics, Lockheed Martin, Northrop Grumman, Baykar & Other Key Players",
+    "2026-12-01 Zacks: Can Strategic Communications Modernization Drive NOC's Growth?",
+    "2026-12-01 24/7 Wall St.: Lockheed Martin Has Gained 37% While Northrop Grumman Has Barely Moved. Here’s How Their Dividends Compare",
+    "2026-12-01 24/7 Wall St.: The Fed Isn’t Done Raising Rates—These 3 Dividend Stocks Actually Win When They Do",
+    "2026-11-30 Zacks: Here's Why Northrop Grumman (NOC) is a Strong Momentum Stock"
+   ]
+  },
+  {
+   "codeRank": 5,
+   "ticker": "CR",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery",
+   "rsTop": {
+    "m1": 9.1,
+    "m3": 19.7,
+    "m6": 34.1
+   },
+   "ret": {
+    "m1": 11.35,
+    "m3": 14.03,
+    "m6": 11.38
+   },
+   "base": null,
+   "volX": 1.04,
+   "bbw": "0.115→0.138",
+   "checklist": "1/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "연간 조정 EPS 가이던스 6% 상향 · 분기 사상 최대",
+   "minus": [
+    "매출 증가 28.1%p 중 21.1%p가 인수 효과 — 유기 성장은 7.7%",
+    "2027년 매출 성장 컨센서스 +6.1%로 급감(2026년 +26.4%)",
+    "3개월 RS 상위 19.7% — RS 2% 기준 미달",
+    "증권사 커버리지 얇음(최근 90일 목표가 상향 1건)"
+   ],
+   "plus": [
+    "연간 가이던스 중간값 약 6.2% 상향",
+    "4분기 연속 EPS 서프라이즈(+12.8%·+6.8%·+14%·+8.2%)",
+    "두 부문 동반 핵심 성장, 수주잔고 +9%",
+    "2026년 EPS 컨센서스 전년비 +21.5%"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 14.7,
+    "capped": false,
+    "stopPct": 3.4,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-10-20",
+      "rs2": false,
+      "r20": -3.75,
+      "r60": 11.23,
+      "rule": 0.69
+     },
+     {
+      "d": "2026-01-05",
+      "rs2": false,
+      "r20": -1.93,
+      "r60": -13.2,
+      "rule": -0.78
+     },
+     {
+      "d": "2026-06-09",
+      "rs2": false,
+      "r20": 10.47,
+      "r60": 3.22,
+      "rule": 10.45
+     },
+     {
+      "d": "2026-07-24",
+      "rs2": false,
+      "r20": -9.62,
+      "r60": -11.84,
+      "rule": -7.44
+     }
+    ]
+   },
+   "headlines": [
+    "2026-11-17 Zacks: Best Growth Stocks to Buy for November 17th",
+    "2026-11-03 CNBC: Cramer's lightning round: Buy FedEx Freight",
+    "2026-10-27 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)"
+   ]
+  },
+  {
+   "codeRank": 6,
+   "ticker": "TDY",
+   "tier": "S/A 만",
+   "sector": "Technology",
+   "industry": "Scientific & Technical Instruments",
+   "rsTop": {
+    "m1": 12.9,
+    "m3": 18.3,
+    "m6": 36.9
+   },
+   "ret": {
+    "m1": 8.22,
+    "m3": 14.91,
+    "m6": 9.26
+   },
+   "base": {
+    "days": 27,
+    "weeks": 5.4,
+    "depthPct": 13.2,
+    "priorPct": 15.1,
+    "pivot": 679.01,
+    "pivotDate": "2026-10-29",
+    "breakDate": "2026-12-03"
+   },
+   "volX": 1.16,
+   "bbw": "0.123→0.141",
+   "checklist": "4/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "분기 사상 최대 실적 · 연간 EPS 가이던스 상향",
+   "minus": [
+    "계측 부문 +1.9%로 둔화",
+    "3개월 RS 상위 18.3%, 6개월 36.9% — RS 2% 기준 미달",
+    "2027년 EPS 성장 컨센서스 +8.6%로 감속"
+   ],
+   "plus": [
+    "사상 최대 분기 매출·영업이익·비GAAP EPS",
+    "4분기 연속 EPS 서프라이즈(+9%·+8.4%·+6%·+8.1%)",
+    "GAAP 영업이익률 220bp 개선",
+    "최근 90일 목표가 상향 5건·하향 0건",
+    "11/9 차세대 요격체(NGI) 지원장비 하도급 수주"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 16.4,
+    "capped": false,
+    "stopPct": 3,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-09-11",
+      "rs2": false,
+      "r20": 0.38,
+      "r60": -9.12,
+      "rule": -1.82
+     },
+     {
+      "d": "2026-01-08",
+      "rs2": false,
+      "r20": 19.58,
+      "r60": 20.29,
+      "rule": 17.5
+     },
+     {
+      "d": "2026-06-29",
+      "rs2": false,
+      "r20": -2.18,
+      "r60": -5.18,
+      "rule": -2.44
+     },
+     {
+      "d": "2026-10-20",
+      "rs2": false,
+      "r20": -1.44,
+      "r60": null,
+      "rule": -2.53
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-02 Zacks: BWX (BWXT) Down 6.6% Since Last Earnings Report: Can It Rebound?",
+    "2026-12-01 Zacks: CPI Aero Climbs 71% in a Year: Should You Buy the Stock?",
+    "2026-11-30 Business Wire: Teledyne to Participate in the UBS and Goldman Sachs Industrials Conferences",
+    "2026-11-27 Barchart: Teledyne Technologies Stock: Analyst Estimates & Ratings",
+    "2026-11-26 Zacks: Can Axon's Expanding Dedrone Platform Sustain Its Growth Momentum?",
+    "2026-11-25 Fintel: Mizuho Initiates Coverage of Teledyne Technologies at Outperform",
+    "2026-11-23 Zacks: Axon Enterprise Faces Rising Costs: Will Margins Remain Resilient?",
+    "2026-11-23 MT Newswires: Update: Varex Imaging Fiscal Q4 Adjusted Earnings, Revenue Fall",
+    "2026-11-20 Zacks: Teledyne (TDY) Up 0.2% Since Last Earnings Report: Can It Continue?",
+    "2026-11-18 Zacks: Axon's Software & Services Strength Seems Firm: More Upside Ahead?"
+   ]
+  },
+  {
+   "codeRank": 7,
+   "ticker": "BDC",
+   "tier": "S/A 만",
+   "sector": "Technology",
+   "industry": "Communication Equipment",
+   "rsTop": {
+    "m1": 13.5,
+    "m3": 58.1,
+    "m6": 56.1
+   },
+   "ret": {
+    "m1": 8.06,
+    "m3": -3.49,
+    "m6": -1.15
+   },
+   "base": {
+    "days": 39,
+    "weeks": 7.8,
+    "depthPct": 17.8,
+    "priorPct": 13,
+    "pivot": 110.73,
+    "pivotDate": "2026-10-07",
+    "breakDate": "2026-12-03"
+   },
+   "volX": 1.29,
+   "bbw": "0.149→0.18",
+   "checklist": "4/9",
+   "grades": [
+    "A1"
+   ],
+   "gradeSummary": "데이터센터 신사업 첫 대형 계약 · 수주 +46%",
+   "minus": [
+    "Q3 조정 EPS가 컨센서스에 부합(서프라이즈 -0.1%)",
+    "4분기 조정 EPS 가이던스 중간값 2.275달러로 컨센서스 2.30달러 소폭 하회 — v3 기준 S등급 불가",
+    "GAAP 영업이익률 1.7%로 급락(Ruckus 인수 비현금 비용)",
+    "3개월 수익률 -3.5%, 3개월 RS 상위 58.1% — RS 2% 기준 크게 미달"
+   ],
+   "plus": [
+    "수주 +46%(유기 +16%), book-to-bill 1.05배",
+    "2027년 데이터센터 1억달러 계약 확보, 해당 사업 +50% 이상 성장 전망",
+    "조정 EBITDA +44%",
+    "2027년 매출 컨센서스 +18.9%"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 10.2,
+    "capped": false,
+    "stopPct": 4.9,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-10-30",
+      "rs2": false,
+      "r20": -7.71,
+      "r60": -2.1,
+      "rule": -5.09
+     }
+    ]
+   },
+   "headlines": [
+    "2026-11-30 Zacks: Amphenol's IT Datacom Surge: Can AI Demand Help Sales Climb Higher?",
+    "2026-11-29 The Motley Fool: Belden: 3 Key Takeaways for Long-Term Investors",
+    "2026-11-25 Zacks: Amphenol's 65% Sales Surge: Can the Momentum Continue in 2027 & Beyond?",
+    "2026-11-23 Business Wire: Belden to Participate in the Upcoming Goldman Sachs Industrials and Materials Conference",
+    "2026-10-30 MarketBeat: What Belden (BDC) Said on Its Q3 Earnings Call",
+    "2026-10-29 The Motley Fool: Belden (BDC) Q3 2026 Earnings Call Transcript",
+    "2026-10-29 Fintel: CDT Equity Inc. Reports Third Quarter 2026 Results and Announces $100 Million Data Center Agreement for 2027",
+    "2026-10-29 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)"
+   ]
+  },
+  {
+   "codeRank": 8,
+   "ticker": "GATX",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Rental & Leasing Services",
+   "rsTop": {
+    "m1": 30.4,
+    "m3": 26.3,
+    "m6": 31.7
+   },
+   "ret": {
+    "m1": 2.39,
+    "m3": 10.69,
+    "m6": 12.71
+   },
+   "base": null,
+   "volX": 1.15,
+   "bbw": "0.07→0.079",
+   "checklist": "0/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "연간 EPS 가이던스 상단 초과 전망 — 성장은 인수 효과",
+   "minus": [
+    "LPI +12.4%로 전년 +22.8% 대비 둔화 — 가격 모멘텀 약화",
+    "매출 +36%는 대부분 웰스파고 레일 자산 인수 효과",
+    "2027년 매출 성장 컨센서스 +2.1%로 급감(2026년 +34.9%)",
+    "엔진리싱 부문 이익 전년비 감소",
+    "1개월 RS 상위 30.4%, 3개월 26.3% — RS 2% 기준 크게 미달"
+   ],
+   "plus": [
+    "EPS 서프라이즈 +18.7%(직전 분기 +15.5%)",
+    "북미 가동률 98.4%, 인도 100%",
+    "2026년 EPS 컨센서스 전년비 +19.2%",
+    "1919년부터 분기 배당 중단 없음"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 19.5,
+    "capped": false,
+    "stopPct": 2.6,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3514,
+     "d5": {
+      "n": 3499,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3300,
+      "win": 55,
+      "med": 1,
+      "avg": 1.9
+     },
+     "d60": {
+      "n": 2901,
+      "win": 59,
+      "med": 3.2,
+      "avg": 6.6
+     },
+     "rule": {
+      "n": 3437,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2026-01-21",
+      "rs2": false,
+      "r20": 7.86,
+      "r60": 9.08,
+      "rule": -1.91
+     },
+     {
+      "d": "2026-02-20",
+      "rs2": false,
+      "r20": -14.88,
+      "r60": -14.48,
+      "rule": -4.1
+     },
+     {
+      "d": "2026-04-08",
+      "rs2": false,
+      "r20": -1.37,
+      "r60": -6.14,
+      "rule": 5.14
+     },
+     {
+      "d": "2026-09-22",
+      "rs2": false,
+      "r20": -9.37,
+      "r60": null,
+      "rule": -2.58
      },
      {
       "d": "2026-10-29",
       "rs2": false,
       "r20": null,
       "r60": null,
-      "rule": 4.64
+      "rule": null
      }
     ]
    },
    "headlines": [
-    "2026-12-02 GlobeNewswire: Smith+Nephew advances spatial surgery with first US procedures using its TESSA™ Spatial Surgery System",
-    "2026-12-02 Trefis: Why Is Everybody Paying A Premium For SharkNinja Stock?",
-    "2026-12-01 Business Wire: Shark Beauty Launches Shark Jet™",
-    "2026-11-24 RTTNews: SharkNinja To Join S&P 500 Index",
-    "2026-11-24 CNBC: Josh Brown's best stocks in the market: SharkNinja, Target and eBay",
-    "2026-11-23 CNBC: These three retail stocks on Josh Brown’s list are bucking the market volatility",
-    "2026-11-19 Zacks: ACCO vs. SN: Which Stock Is the Better Value Option?",
-    "2026-11-11 Zacks: Brokers Suggest Investing in SharkNinja, Inc. (SN): Read This Before Placing a Bet",
-    "2026-11-10 CNBC: Lightning Round: Buy some SharkNinja here, says Jim Cramer",
-    "2026-11-09 Fintel: SharkNinja Consensus Price Target Increased 13.17% to $247.39"
-   ]
-  },
-  {
-   "codeRank": 2,
-   "ticker": "ARGX",
-   "tier": "RS 2%",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "rsTop": {
-    "m1": 1.5,
-    "m3": 17.8,
-    "m6": 16
-   },
-   "ret": {
-    "m1": 27.14,
-    "m3": 13.76,
-    "m6": 27.45
-   },
-   "base": null,
-   "volX": 2.78,
-   "bbw": "0.125→0.206",
-   "checklist": "2/9",
-   "grades": [],
-   "gradeSummary": "근거 없음 (열리는 원문 없음)",
-   "minus": [
-    "4분기 EPS 컨센서스 90일간 -16.5%, 2027년 1분기 -26.6%",
-    "최근 증권사 조치 15건 중 목표가 하향 9건 > 상향 5건",
-    "허가 신청·승인 일정은 미제시"
-   ],
-   "plus": [
-    "주요 2차 지표도 IVIg 대비 우월(악력 20.75 kPa, MMN-RODS +10.56점, 각 p<0.0001)",
-    "회사가 규제기관 협의 착수를 발표"
-   ],
-   "nextEarnings": null,
-   "plan": null,
-   "watchOnly": true,
-   "odds": {
-    "sameRule": {
-     "n": 68,
-     "d5": {
-      "n": 67,
-      "win": 51,
-      "med": 0,
-      "avg": 0.7
-     },
-     "d20": {
-      "n": 59,
-      "win": 53,
-      "med": 1.4,
-      "avg": 4
-     },
-     "d60": {
-      "n": 50,
-      "win": 64,
-      "med": 10.5,
-      "avg": 13.9
-     },
-     "rule": {
-      "n": 63,
-      "win": 37,
-      "med": -3.7,
-      "avg": 0.5
-     },
-     "stopRate": 35
-    },
-    "ticker": [
-     {
-      "d": "2025-09-05",
-      "rs2": false,
-      "r20": 4.02,
-      "r60": 20.84,
-      "rule": -1.27
-     },
-     {
-      "d": "2025-11-14",
-      "rs2": false,
-      "r20": -6.59,
-      "r60": -9.83,
-      "rule": 0.65
-     },
-     {
-      "d": "2026-01-27",
-      "rs2": false,
-      "r20": -10.28,
-      "r60": -9.27,
-      "rule": -2.54
-     },
-     {
-      "d": "2026-06-05",
-      "rs2": false,
-      "r20": 3.19,
-      "r60": 18.98,
-      "rule": -1.94
-     },
-     {
-      "d": "2026-08-17",
-      "rs2": false,
-      "r20": -0.38,
-      "r60": -1.1,
-      "rule": 1.36
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-02 RTTNews: Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
-    "2026-12-02 Fintel: argenx SE Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
-    "2026-12-02 RTTNews: Argenx's Empasiprubart Phase 3 Study Meets Primary Endpoint In Multifocal Motor Neuropathy; Stock Up",
-    "2026-12-02 TIKR: argenx Soars 17% on Positive Phase 3 Nerve Disease Trial Results: “Truly Transformational”",
-    "2026-12-02 Investor's Business Daily: Argenx Blasts Higher, Eyeing A Record High. Its Next Big Act Is Here.",
-    "2026-12-02 MT Newswires: Sector Update: Healthcare",
-    "2026-12-02 Stocktwits: ARGX Stock On Track To Hit Record High – Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
-    "2026-12-02 MT Newswires: Argenx's Multifocal Motor Neuropathy Therapy Meets Primary Endpoint in Late-Stage Trial; Shares Rise 13% Premarket",
-    "2026-12-02 Investing.com: Argenx hits record high after study meets main goal in neuromuscular disease",
-    "2026-12-02 GlobeNewswire: argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy"
-   ]
-  },
-  {
-   "codeRank": 3,
-   "ticker": "EXPD",
-   "tier": "S/A 만",
-   "sector": "Industrials",
-   "industry": "Integrated Freight & Logistics",
-   "rsTop": {
-    "m1": 36.5,
-    "m3": 20.6,
-    "m6": 17.5
-   },
-   "ret": {
-    "m1": 1.93,
-    "m3": 11.98,
-    "m6": 25.12
-   },
-   "base": null,
-   "volX": 1.05,
-   "bbw": "0.105→0.112",
-   "checklist": "1/9",
-   "grades": [
-    "S1",
-    "D1"
-   ],
-   "gradeSummary": "투자자 데이에서 장기 EPS 성장 12~15% 목표 제시",
-   "minus": [
-    "장기 EPS 성장의 상당 부분이 마진·세금·자사주 매입 효과로 영업 성장과 다르다고 회사가 설명",
-    "2027년 EPS 컨센서스 성장률은 +5.5%로 둔화",
-    "모건스탠리 Underweight·바클레이즈 Underweight 유지"
-   ],
-   "plus": [
-    "4분기 EPS 컨센서스 30일간 +38.6%, 하향 0건",
-    "11/19~20 등급 상향 2건, 최근 17건 중 목표가 상향 15건·하향 0건",
-    "3분기 매출 +41.9% YoY"
-   ],
-   "nextEarnings": null,
-   "plan": {
-    "riskPct": 0.5,
-    "weightPct": 16.1,
-    "capped": false,
-    "stopPct": 3.1,
-    "realRiskPct": 0.5
-   },
-   "watchOnly": false,
-   "odds": {
-    "sameRule": {
-     "n": 3514,
-     "d5": {
-      "n": 3499,
-      "win": 54,
-      "med": 0.4,
-      "avg": 0.6
-     },
-     "d20": {
-      "n": 3300,
-      "win": 55,
-      "med": 1,
-      "avg": 1.9
-     },
-     "d60": {
-      "n": 2901,
-      "win": 59,
-      "med": 3.2,
-      "avg": 6.6
-     },
-     "rule": {
-      "n": 3437,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.7
-     },
-     "stopRate": 44
-    },
-    "ticker": [
-     {
-      "d": "2025-11-04",
-      "rs2": false,
-      "r20": 12.17,
-      "r60": 20.91,
-      "rule": 9.39
-     },
-     {
-      "d": "2026-05-05",
-      "rs2": false,
-      "r20": 4.02,
-      "r60": 10.82,
-      "rule": 6.35
-     },
-     {
-      "d": "2026-06-08",
-      "rs2": false,
-      "r20": 3.41,
-      "r60": 13.41,
-      "rule": -0.78
-     },
-     {
-      "d": "2026-07-09",
-      "rs2": false,
-      "r20": 4.44,
-      "r60": 13.44,
-      "rule": 2.19
-     },
-     {
-      "d": "2026-11-03",
-      "rs2": false,
-      "r20": null,
-      "r60": null,
-      "rule": -3.44
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-02 Zacks: Ryanair's Traffic Numbers for November 2026 Remain Flat Year Over Year",
-    "2026-12-02 Zacks: ALGT Partners With Amazon Leo to Offer Free High-Speed Wi-Fi in 2028",
-    "2026-12-02 PR Newswire: Dane Technologies Launches Dane AiR™ DC 2.0, a Next-generation Autonomous Inventory Robot Powered by NVIDIA, Improving Inventory Efficiency by 25x",
-    "2026-12-01 Zacks: Allegiant Launches Cyber Monday Sale With Up to 25% Off Flights",
-    "2026-12-01 Zacks: American Airlines and Israir Partner to Expand US-Israel Connectivity",
-    "2026-11-30 BNK Invest: Expeditors International of Washington About To Put More Money In Your Pocket (EXPD)",
-    "2026-11-30 Zacks: Here's Why Investors Should Give Hertz Global Stock a Miss Now",
-    "2026-11-30 Zacks: LUV Offers Promotional Companion Pass Through Black Friday Deal",
-    "2026-11-30 Zacks: Has A.P. Moller-Maersk (AMKBY) Outpaced Other Transportation Stocks This Year?",
-    "2026-11-27 Zacks: Here's Why Investors Should Give SkyWest Stock a Miss Now"
-   ]
-  },
-  {
-   "codeRank": 4,
-   "ticker": "SO",
-   "tier": "S/A 만",
-   "sector": "Utilities",
-   "industry": "Utilities - Regulated Electric",
-   "rsTop": {
-    "m1": 31.2,
-    "m3": 28,
-    "m6": 46.8
-   },
-   "ret": {
-    "m1": 3.12,
-    "m3": 8.64,
-    "m6": 4.51
-   },
-   "base": {
-    "days": 27,
-    "weeks": 5.4,
-    "depthPct": 5.6,
-    "priorPct": 17.2,
-    "pivot": 95.72,
-    "pivotDate": "2026-11-05",
-    "breakDate": "2026-12-02"
-   },
-   "volX": 1.02,
-   "bbw": "0.032→0.038",
-   "checklist": "5/9",
-   "grades": [
-    "A1"
-   ],
-   "gradeSummary": "데이터센터 사용량 +59%, 대형 수요 계약 21GW 확인",
-   "minus": [
-    "4분기 EPS 컨센서스 30일간 -15.4%(하향 3건·상향 0건)",
-    "11월 17.5억 달러 주식연계증권(Corporate Units) 발행 — 희석",
-    "최근 증권사 조치 12건 중 목표가 하향 8건"
-   ],
-   "plus": [
-    "33개 중 31개 프로젝트 착공, 7GW 추가 협상 단계",
-    "요금 동결 연장으로 규제 리스크 완화"
-   ],
-   "nextEarnings": null,
-   "plan": {
-    "riskPct": 0.5,
-    "weightPct": 25,
-    "capped": true,
-    "stopPct": 1.9,
-    "realRiskPct": 0.48
-   },
-   "watchOnly": false,
-   "odds": {
-    "sameRule": {
-     "n": 3514,
-     "d5": {
-      "n": 3499,
-      "win": 54,
-      "med": 0.4,
-      "avg": 0.6
-     },
-     "d20": {
-      "n": 3300,
-      "win": 55,
-      "med": 1,
-      "avg": 1.9
-     },
-     "d60": {
-      "n": 2901,
-      "win": 59,
-      "med": 3.2,
-      "avg": 6.6
-     },
-     "rule": {
-      "n": 3437,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.7
-     },
-     "stopRate": 44
-    },
-    "ticker": [
-     {
-      "d": "2025-09-26",
-      "rs2": false,
-      "r20": 0.95,
-      "r60": -8.58,
-      "rule": 2
-     },
-     {
-      "d": "2026-02-12",
-      "rs2": false,
-      "r20": 7.22,
-      "r60": 1.11,
-      "rule": 4.45
-     },
-     {
-      "d": "2026-06-26",
-      "rs2": false,
-      "r20": -0.24,
-      "r60": -13.96,
-      "rule": -1.31
-     },
-     {
-      "d": "2026-10-22",
-      "rs2": false,
-      "r20": -0.59,
-      "r60": null,
-      "rule": -0.95
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-02 Motley Fool: 3 Utility Dividend Stocks to Hold Through Market Volatility",
-    "2026-12-02 Trefis: Can Southern Copper Stock Hit $220?",
-    "2026-12-01 BNK Invest: Applovin Moves Up In Market Cap Rank, Passing Southern",
-    "2026-12-01 MT Newswires: Southern's Alabama Power to Lower Rates in January as Regulators Extend Charge Freeze",
-    "2026-12-01 PR Newswire: Alabama Power rates fall in January as PSC extends freeze on other charges through 2028",
-    "2026-12-01 Trefis: Own Duke Energy For Income? Debt Now Funds It",
-    "2026-12-01 MT Newswires: Barclays Adjusts Price Target on Southern to $93 From $92",
-    "2026-11-22 The Motley Fool: 2 Utility Stocks With Reliable Dividends to Hold for the Next 5 Years",
-    "2026-11-20 Zacks: NextEra Energy's YTD Rally Beats the Industry: Is the Stock a Buy?",
-    "2026-11-17 Fintel: The Southern Company Completes Offering of 40,000,000 Corporate Units"
-   ]
-  },
-  {
-   "codeRank": 5,
-   "ticker": "PWR",
-   "tier": "S/A 만",
-   "sector": "Industrials",
-   "industry": "Engineering & Construction",
-   "rsTop": {
-    "m1": 29.4,
-    "m3": 32.7,
-    "m6": 56.9
-   },
-   "ret": {
-    "m1": 3.46,
-    "m3": 6.39,
-    "m6": -0.49
-   },
-   "base": {
-    "days": 39,
-    "weeks": 7.8,
-    "depthPct": 29.5,
-    "priorPct": 28.5,
-    "pivot": 711.85,
-    "pivotDate": "2026-10-12",
-    "breakDate": null
-   },
-   "volX": 1.32,
-   "bbw": "0.223→0.241",
-   "checklist": "3/9",
-   "grades": [
-    "A1",
-    "D1"
-   ],
-   "gradeSummary": "매출 +57%, 수주잔고 사상 최대 637억 달러",
-   "minus": [
-    "2026년 가이던스 중간값 18.10달러가 컨센서스 18.18달러와 같은 수준 — S등급 불가",
-    "11월 초 목표가 하향 2건(파이퍼 샌들러·오펜하이머)",
-    "2027년 두 자릿수 EPS 성장은 CEO 발언으로만 제시"
-   ],
-   "plus": [
-    "2026년 EPS 컨센서스 30일간 +8.6%, 하향 0건",
-    "지하·인프라 수주잔고 사상 최대 118억 달러",
-    "11/25 웨드부시 Outperform 커버리지 개시(목표가 676달러)"
-   ],
-   "nextEarnings": null,
-   "plan": {
-    "riskPct": 0.5,
-    "weightPct": 9.2,
-    "capped": false,
-    "stopPct": 5.5,
-    "realRiskPct": 0.5
-   },
-   "watchOnly": false,
-   "odds": {
-    "sameRule": {
-     "n": 3514,
-     "d5": {
-      "n": 3499,
-      "win": 54,
-      "med": 0.4,
-      "avg": 0.6
-     },
-     "d20": {
-      "n": 3300,
-      "win": 55,
-      "med": 1,
-      "avg": 1.9
-     },
-     "d60": {
-      "n": 2901,
-      "win": 59,
-      "med": 3.2,
-      "avg": 6.6
-     },
-     "rule": {
-      "n": 3437,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.7
-     },
-     "stopRate": 44
-    },
-    "ticker": [
-     {
-      "d": "2025-09-24",
-      "rs2": false,
-      "r20": 7.63,
-      "r60": 7.45,
-      "rule": 4.8
-     },
-     {
-      "d": "2026-01-16",
-      "rs2": false,
-      "r20": 12.63,
-      "r60": 27.41,
-      "rule": 10.8
-     },
-     {
-      "d": "2026-02-19",
-      "rs2": false,
-      "r20": 0.19,
-      "r60": 30.43,
-      "rule": -2.93
-     },
-     {
-      "d": "2026-04-30",
-      "rs2": false,
-      "r20": -6.66,
-      "r60": -23.82,
-      "rule": -1
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-02 Zacks: Why Quanta Services (PWR) is a Top Stock for the Long-Term",
-    "2026-12-02 Zacks: Where to Invest in 2027? 3 Stocks to Buy on AI and Power Demand",
-    "2026-12-02 Zacks: Will Acquisitions Strengthen Quanta's Integrated Model Through 2027?",
-    "2026-12-02 CNBC: Globalt Investments’ Thomas Martin on whether to buy the dip or wait on the AI trade",
-    "2026-12-02 Trefis: What Sent Quanta Services Stock Higher?",
-    "2026-12-02 Simply Wall St.: Missed Quanta Services' Run? Here's The Bet Holders Made",
-    "2026-12-01 Zacks: Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?",
-    "2026-11-30 Zacks: Here is Why Growth Investors Should Buy Quanta Services (PWR) Now",
-    "2026-11-30 Zacks: Has Quanta Services (PWR) Outpaced Other Construction Stocks This Year?",
-    "2026-11-30 Zacks: MasTec vs. Quanta: Which Infrastructure Stock Is the Better Buy Now?"
+    "2026-11-25 Business Wire: GATX Corporation to Present at 2026 Goldman Sachs Industrials & Materials Conference",
+    "2026-11-20 Simply Wall St.: Is GATX (GATX) Fairly Priced After Its 94% Five Year Run?",
+    "2026-11-19 Fintel: GATX Corporation Guarantees GABX Leasing LLC's $500,000,000 Senior Notes Offering",
+    "2026-11-18 SEC: SEC 8-K · 중요 계약 체결, 2.03, 재무제표·첨부",
+    "2026-11-06 Fintel: GATX Corporation Enters Underwriting Agreement for $300,000,000 of 5.950% Senior Notes due 2036",
+    "2026-10-30 MarketBeat: What GATX (GATX) Said on Its Q3 Earnings Call",
+    "2026-10-29 Fintel: GATX Corporation Reports 2026 Third-Quarter Net Income of $105.2 million",
+    "2026-10-29 The Motley Fool: GATX (GATX) Q3 2026 Earnings Call Transcript",
+    "2026-10-29 RTTNews: GATX CORP Q3 Income Advances",
+    "2026-10-29 SEC: SEC 8-K · 실적 발표, Reg FD 공시, 재무제표·첨부 (실적 발표)"
    ]
   }
  ]

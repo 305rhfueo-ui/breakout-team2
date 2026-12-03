@@ -103,6 +103,70 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "BIIB",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "PVH",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "NOC",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "CR",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "TDY",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "BDC",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "GATX",
+   "session": "2026-12-03",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }
