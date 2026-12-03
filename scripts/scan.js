@@ -14,22 +14,7 @@ const HIST = 'https://305rhfueo-ui.github.io/RS_Investment/static/history/result
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const writeJ = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n'); };
 
-// 전날 장의 BBWTHD — 사이트 라벨은 UTC 완료일이라 라벨 L 은 'L 전 마지막 거래일' 장을 담는다.
-// 그래서 장 S 의 전날 장은 라벨 ≤ S 중 가장 늦은 것. (주말 라벨 11-21·11-22 는 둘 다 11-20 장 — 'label−1' 로 찾으면 당일 폭이 나온다, 2026-11-22 실측)
-// 하율과 같은 캐시 이름을 써서 하루 한 번만 받는다.
-async function prevBbw(session) {
-  const { fetchText, parseLooseJson } = req('fetch-rs-data');
-  const cache = req('lib/cache');
-  for (let k = 0; k <= 6; k++) {
-    const d = new Date(`${session}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - k);
-    const key = d.toISOString().slice(0, 10);
-    const map = await cache.through('rsHistoryBbw', key, async () => {
-      try { const j = parseLooseJson(await fetchText(`${HIST}${key}.json`, 40000)); const m = {}; for (const r of (Array.isArray(j) ? j : j.data || [])) if (r.Ticker && r.BBWTHD != null) m[r.Ticker] = r.BBWTHD; return m; } catch (e) { return null; }
-    }, cache.DAY * 30);
-    if (map && Object.keys(map).length) return { date: key, map };
-  }
-  return null;
-}
+const SS = req('lib/site-session');   // 장 날짜·전날 폭 (하율과 공용, 2026-12-02)
 
 // 사이트 행 → RS 상위 %(작을수록 강함) · 같은 업종 강한 종목 (라온 체크리스트 입력 모양)
 function ranksOf(rows) {
@@ -69,16 +54,18 @@ async function main() {
   if (argLabel) {
     const { fetchText, parseLooseJson, normalize } = req('fetch-rs-data');
     const j = parseLooseJson(await fetchText(`${HIST}${argLabel}.json`, 40000));
-    rows = normalize(j); meta = { last_updated: argLabel };
+    rows = normalize(j); meta = { last_updated: j.last_updated || argLabel };
   } else ({ rows, meta } = await fetchRsData());
   const label = String(meta.last_updated || U.today()).slice(0, 10);
+  const cut = SS.sessionOf(meta) || req('lib/market-calendar').prevTradingDay(label);   // 사이트 자료의 장 (last_updated 시각 기준)
   rankPercentiles(rows);
+  SS.remember(cut, rows);
   const ranks = ranksOf(rows), byT = new Map(rows.map((r) => [r.Ticker, r]));
   const q0 = (await fetchMany(['QQQ'], { range: '2y', label: '팀2 QQQ' })).results.get('QQQ');
-  const qb = q0 && q0.ok ? q0.bars.filter((b) => barDateET(b.t) < label) : [];
+  const qb = q0 && q0.ok ? q0.bars.filter((b) => barDateET(b.t) <= cut) : [];
   if (!qb.length) { U.say('WARN', '팀2: QQQ 봉 없음 — 건너뜀'); return { ok: false }; }
   const session = barDateET(qb[qb.length - 1].t);
-  const prev = await prevBbw(session);
+  const prev = await SS.prevBbw(session);
   if (!prev) { U.say('WARN', '팀2: 전날 볼린저 폭을 못 구해 건너뜀'); return { ok: false }; }
   const n = (x) => (x == null || x === '' ? null : Number(x));
   const pre150 = rows.filter((r) => r.Ticker && !U.isEtf(r) && r.Above_150_SMA === 'O' && n(r.Ret_1D_Pct) > 0
@@ -88,7 +75,7 @@ async function main() {
   const want = [...new Set([...pre150.map((r) => r.Ticker), ...active, 'QQQ'])];
   U.say('SYSTEM', `팀2: ${session} 장 (사이트 ${label}) · 1차 거름 ${pre150.length}종목 (전날 폭 ${prev.date}) · 추적 ${active.length} → 봉 ${want.length}`);
   const { results } = await fetchMany(want, { range: '2y', label: '팀2 봉', budgetMs: 240000 });
-  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) < label).map((b) => ({ ...b, __d: barDateET(b.t) })) : null; };
+  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) <= cut).map((b) => ({ ...b, __d: barDateET(b.t) })) : null; };
   const qqq = barsOf('QQQ');
   const reg = qullamaggieRegime(qqq);
   const regime = { green: !!reg.ma10AboveMa20, ma10: reg.ma10, ma20: reg.ma20, ko: reg.ko || '', verdict: reg.verdict };
@@ -140,5 +127,5 @@ async function main() {
   return { ok: true, session, items, byT };
 }
 
-module.exports = { trackStep, ranksOf, prevBbw };
+module.exports = { trackStep, ranksOf };
 if (require.main === module) main().then((r) => process.exit(r.ok ? 0 : 1)).catch((e) => { console.error(e); process.exit(1); });

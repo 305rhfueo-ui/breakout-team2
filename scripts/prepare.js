@@ -54,8 +54,13 @@ async function main() {
         estimates: est && est.ok !== false ? est : null,
         news: ((news[T] && news[T].items) || []).slice(0, 30).map((n) => ({ date: n.date, via: n.via, publisher: n.publisher, title: n.title, url: n.url, paywall: n.paywall })) });
     }
-    writeJ(S('grade-input.json'), { session: today.session, rubric: 'docs/catalysts-v3.md', items });
-    console.log(items.length); return;
+    const has = new Set(items.map((x) => x.ticker));
+    // 등급은 그대로 두고 글만 고칠 종목 — 회사 설명이 없거나, 쉬운 말로 다시 쓰기 전 기록(2026-12-04 사용자: "등급 설명을 이해할 수 없다")
+    const companyOnly = [...new Set([...today.items.map((x) => x.ticker), ...track.items.filter((t) => t.status === 'active').map((t) => t.ticker)])]
+      .filter((T) => !has.has(T) && grades[T] && (!grades[T].company || !grades[T].plain))
+      .map((T) => { const g = grades[T]; return { ticker: T, company: g.company || null, grades: g.grades, summary: g.summary, evidence: (g.evidence || []).map((e) => ({ claim: e.claim, url: e.url, date: e.date })), plus: g.plus, minus: g.minus, next: g.next }; });
+    writeJ(S('grade-input.json'), { session: today.session, rubric: 'docs/catalysts-v3.md', items, companyOnly });
+    console.log(items.length + companyOnly.length); return;
   }
   if (mode === 'chief') {
     const odds = readJ(S('odds.json'), null);

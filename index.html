@@ -40,7 +40,9 @@ header h1{font-size:18px;margin:0;font-weight:800;letter-spacing:-.3px}
 .ag .d{font-size:11.5px;color:var(--dim);line-height:1.35;margin-top:1px}.ag .v{font-size:20px;font-weight:800;margin-top:2px}.ag .v small{font-size:12px;color:var(--dim);font-weight:600}
 .ag .hd{display:flex;gap:8px;align-items:center;margin-bottom:3px}.ag .hd img{width:40px;height:40px;border-radius:50%;flex:0 0 40px;background:var(--card2)}.ag .hd b{font-size:15px}.ag .hd .rl{display:block;font-size:11.5px;color:var(--dim);line-height:1.3}
 .crew{margin:8px 0 4px}.crew summary{cursor:pointer;font-weight:700;font-size:14px}.crew .m{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--bd)}.crew .m img{width:48px;height:48px;border-radius:50%;flex:0 0 48px}.crew .m p{margin:2px 0;font-size:13.5px;line-height:1.6}
-.mk{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}.mk h4{margin:0 0 6px;font-size:15px}.mk .e{font-size:14px;line-height:1.65;margin:4px 0}.mk .w{font-size:13px;color:var(--dim);margin-top:6px}.mk a{font-size:12px}
+.mk{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}.mk h4{margin:0 0 6px;font-size:15px}
+.gl{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:13.5px}.gl .chip{flex:none}.sum{margin:8px 0 4px;font-weight:600}details.more{margin-top:8px}details.more summary{cursor:pointer;color:var(--acc);font-size:13px}details.more .box{margin-top:8px}
+.mk .e{font-size:14px;line-height:1.65;margin:4px 0}.mk .w{font-size:13px;color:var(--dim);margin-top:6px}.mk a{font-size:12px}
 .ag .tks{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}.ag .t .chip{font-size:10.5px;padding:0 6px}.ag .tks>span{font-size:12px;font-weight:700;padding:1px 6px;border-radius:6px;background:var(--card2);border:1px solid var(--bd)}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .links a,.links button{flex:1 1 auto;text-align:center;text-decoration:none;color:var(--tx);background:var(--card2);border:1px solid var(--bd);border-radius:10px;padding:9px 10px;font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer}
@@ -297,26 +299,50 @@ function closeModal(){$('modal').classList.remove('on');document.body.style.over
 $('close').onclick=closeModal;$('modal').onclick=e=>{if(e.target===$('modal'))closeModal();};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
 $('calcBtn').onclick=()=>{openModal(`<div class="hd"><h2>🧮 투자비중계산기</h2></div>${calcHtml(null)}`);bindCalc();};
 
-// 팝업
+// 팝업 — 핵심만: 회사 · 차트 · 촉매 등급 · 매수 계획 · 뉴스 · 증권사 리포트 (2026-12-03 사용자 요청)
+// 등급 뜻은 docs/catalysts-v3.md 2장 등급표 그대로
+// 등급 뜻 — docs/catalysts-v3.md 등급표를 쉬운 말로 (2026-12-04 사용자: "도저히 이해할 수 없다")
+// [이름, 무슨 일, 투자자에게 뜻]
+const GRADE_INFO={S1:['회사가 앞으로 벌 돈 전망을 크게 올렸다','회사가 직접 낸 "다음 분기·올해 이만큼 벌겠다" 숫자가 증권가 예상보다 15% 넘게 높다','가장 강한 재료. 주가가 몇 달씩 오르는 출발점이 되는 경우가 많다'],
+ S2:['적자에서 흑자로, 또는 남는 돈이 확 늘었다','손해 보던 회사가 이익을 내기 시작했거나, 100원 팔아 남기는 돈이 크게 늘었다','가장 강한 재료. 회사의 급이 바뀐다'],
+ A1:['새 사업이 숫자로 터지기 시작했다','새로 키우는 사업이 1년에 50% 넘게 큰다는 게 실적에 처음 찍혔다','강한 재료. 시장이 회사를 다시 보기 시작한다'],
+ A2:['물건이 모자라 값을 올린다','사려는 사람이 더 많아 매진·가격 인상·공장 증설','업황이 좋은 동안은 강하다. 업황이 꺾이면 같이 꺾인다'],
+ A3:['업계 1등이 손을 잡았다','업계 최강 회사가 이 회사 지분을 사거나 함께 개발한다','중간 이상. 실제 매출로 이어지는지 지켜봐야 한다'],
+ B1:['신제품·양산 소식 (숫자는 아직)','신제품을 내거나 생산을 시작했지만 실적에는 아직 안 찍혔다','기대 단계. 다음 실적에서 숫자가 나와야 진짜다'],
+ B2:['경영진이 회사를 바꾸는 중','구조조정·사업 정리·전략 전환','효과는 길게 봐야 안다. 단기 재료로는 약하다'],
+ C:['주식 거래 이벤트','액면분할·지수 편입·인수 소문 — 회사가 버는 돈과 상관없다','약하다. 며칠~몇 주면 식는 경우가 많다'],
+ D1:['증권사 의견뿐','목표주가 상향·유명 투자자 매수 — 회사 실적은 그대로다','약하다. 참고만 한다'],
+ D2:['업종이 다 같이 올랐을 뿐','이 회사만의 재료 없이 같은 업종이 함께 올랐다','업종 분위기가 식으면 같이 내린다']};
+const gLine=c=>{const i=GRADE_INFO[c];return i?`<div class="gl"><span class="chip ${/^S/.test(c)?'s':/^A/.test(c)?'a':'c'}">${c}</span><div><b>${i[0]}</b><div class="sm">${i[1]}</div><div class="sm dim">➜ ${i[2]}</div></div></div>`:'';};
+const gTable=()=>`<details class="more"><summary>등급표 전체 보기 (S가 가장 강하고 D가 가장 약함)</summary>${Object.keys(GRADE_INFO).map(gLine).join('')}<div class="note">S·A는 회사가 버는 돈이 실제로 바뀐 재료라 오래갈 수 있습니다. B는 아직 기대 단계, C·D는 금방 식는 재료입니다.</div></details>`;
 function openTicker(T){
   const S=(D.signals||[]).filter(x=>x.ticker===T).sort((a,b)=>b.session.localeCompare(a.session)),x=S[0]||null;
   const tr=(D.track||[]).filter(t=>t.ticker===T).pop()||null,pos=((D.paper||{}).positions||[]).filter(p=>p.ticker===T).pop()||null;
-  const pick=((D.chief||{}).picks||[]).find(p=>p.ticker===T),g=x&&x.grade,N=(NEWS[T]&&NEWS[T].items)||[],p=x?planOf(x):null;
-  let h=`<div class="hd">${x&&x.star?'<span class="chip star">★</span>':''}<h2>${esc(T)}</h2>${x?`<span class="num">$${x.price}</span>`:''} ${x&&x.rs2?'<span class="chip a">① RS 돌파</span>':''} ${x&&x.sa?'<span class="chip s">② 촉매 돌파</span>':''} <span class="pill ${G?'g':'r'}" style="font-size:12px">${G?'🟢 투자 가능':'🔴 관망'}</span></div>
-   ${x?`<div class="dim sm">${esc(x.sector)} · ${esc(x.industry)} · 돌파 ${esc(x.session)}</div>`:''}
-   <div class="box" style="margin-top:10px">${gradeChips(g)} ${g&&g.summary?esc(g.summary):''}<div class="sm dim num" style="margin-top:4px">${x?`${baseTxt(x)} · 거래량 ${x.volX}배 · 폭 ${x.bbwPrev}→${x.bbw}`:''}</div>${pick?`<div style="margin-top:6px">🧑‍💼 <b>실장 추천</b> — ${esc((pick.reasons||[]).join(' / '))}${pick.whyNot?`<br><span class="dim sm">사지 말 이유: ${esc(pick.whyNot)}</span>`:''}${(pick.risks||[]).length?`<br><span class="dim sm">위험: ${esc(pick.risks.join(' · '))}</span>`:''}</div>`:''}</div>
-   <div class="box chart" id="chart"><div class="dim">차트 불러오는 중…</div></div>`;
-  if(x)h+=`<div class="box"><h4>📋 매수 계획 <span class="chip c">오늘 시장 기준</span></h4><div class="kv num"><div>손실 허용</div><div>${p?p.riskPct+'%':'관망'}</div><div>투자 비중</div><div>${p?p.weightPct+'%'+(p.capped?' (25% 상한)':''):'—'}</div><div>손절</div><div>종가가 매수가 −${x.adr}% 아래면 다음 날 매도 (ADR 1배 종가)</div><div>매도 규칙</div><div>${x.sa?'촉매 있음 → 신고가·상단 아래 1/3 · 20일선 2/3 · 50일선 2/3 · 200일선 전부':'촉매 없음 → 신고가·상단 아래 1/3 · 20일선 이탈 전부'}</div></div></div>`+calcHtml(x)
-   +`<div class="box"><h4>🔎 돌파 조건 · 체크리스트</h4><ul class="pl">${(x.rows||[]).map(r=>`<li>${r.ok?'✅':'❌'} ${esc(r.item)} <span class="dim sm">${esc(r.detail)}</span></li>`).join('')}</ul>
-     <h4 style="margin-top:10px">라온 체크리스트(참고)</h4><ul class="pl">${((x.checklist||{}).rows||[]).filter(r=>r.status!=='info').map(r=>`<li>${r.icon||''} ${esc(r.item)} <span class="dim sm">${esc(r.detail)}</span></li>`).join('')}</ul>
-     <div class="note">RS 상위 % ${rsTxt(x)} · 등락 ${retTxt(x)}${x.peers&&x.peers.length?` · 같은 업종 강한 종목 ${x.peers.map(esc).join(', ')}`:''}</div></div>`;
-  if(g)h+=`<div class="box"><h4>🏷 촉매 등급 근거 <span class="chip c">AI · v3 기준 · 원문 확인</span></h4>${(g.evidence||[]).length?`<ul class="pl">${g.evidence.map(e=>`<li>${esc(e.claim)} <span class="dim sm">${esc(e.date||'')}</span> ${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">원문${e.linkOk===false?' (안 열림)':''}</a>`:''}</li>`).join('')}</ul>`:'<div class="dim">근거 없음</div>'}
-    ${(g.plus||[]).length?`<div class="sm" style="margin-top:6px"><span class="up">＋</span> ${g.plus.map(esc).join(' · ')}</div>`:''}${(g.minus||[]).length?`<div class="sm"><span class="dn">－</span> ${g.minus.map(esc).join(' · ')}</div>`:''}${(g.next||[]).length?`<div class="sm dim">다음 확인: ${g.next.map(esc).join(' · ')}</div>`:''}</div>`;
-  if(x&&x.odds&&x.odds.rule){const o=x.odds.rule,c=k=>o[k]?`이긴 ${o[k].win}% · 중앙 ${pct(o[k].med,1)}`:'—';h+=`<div class="box"><h4>⏳ 과거 같은 셋업 <span class="chip c">지난 2년 · ${x.rs2?'RS 2% 돌파':'전체 돌파'} ${o.n}건</span></h4><div class="kv num"><div>5일 뒤</div><div>${c('d5')}</div><div>20일 뒤</div><div>${c('d20')}</div><div>60일 뒤</div><div>${c('d60')}</div><div>매도 규칙대로</div><div>${o.rule?`이긴 ${o.rule.win}% · 중앙 ${pct(o.rule.med,1)} · 손절 ${o.stopRate}%`:'—'}</div></div>${(x.odds.mine||[]).length?`<div class="note">이 종목의 지난 신호: ${x.odds.mine.map(m=>`${esc(m.d)} 60일 ${pct(m.r60,0)}`).join(' · ')}</div>`:''}<div class="note">${esc((D.odds||{}).note||'')}</div></div>`;}
-  if(tr)h+=`<div class="box"><h4>📍 추적 상태</h4><div class="kv num"><div>상태</div><div>${tr.status==='active'?`추적 ${tr.days}일째 / 60`:`종료 · ${esc(tr.endReason||'')}`}</div><div>돌파 뒤</div><div>${pct(tr.retPct,1)}</div><div>50일선</div><div>${tr.above50===false?'❌ 아래':'✅ 위'}</div><div>거래량 동반 상승</div><div>${tr.volUpDays||0}일</div><div>다음 실적</div><div>${x&&x.nextEarnings?esc(x.nextEarnings):'10거래일 안 없음'}</div></div></div>`;
-  if(pos)h+=`<div class="box"><h4>💼 모의투자</h4><div class="sm num">매수 ${esc(pos.entryDate)} @ ${pos.entry} · 비중 ${pos.weightPct}% · 손절 ${pos.stop} · ${pos.open?'보유':'청산'} · 수익 ${pct(pos.retPct,1)}</div>${(pos.steps||[]).map(t=>`<div class="sm dim">· ${esc(t.date)} ${esc(t.why)} @ ${t.px}</div>`).join('')}</div>`;
-  h+=`<div class="box news"><h4>📰 뉴스 ${N.length}건</h4>${N.length?N.map(n=>`<a href="${esc(n.url)}" target="_blank" rel="noopener">${n.isNew?'<span class="chip a">새</span> ':''}${esc(n.title)}<div class="m">${esc(n.date||'')} · ${esc(n.publisher||n.via)}${n.paywall?' · 유료일 수 있음':''}</div></a>`).join(''):'<div class="dim">모은 기사가 없습니다.</div>'}</div>
-   <div class="note">판단 보조이며 최종 결정은 본인입니다. 금액·수량은 계산기에서만 이 브라우저 안에서 계산합니다.</div>`;
+  const pick=((D.chief||{}).picks||[]).find(p=>p.ticker===T),g=x&&x.grade,NW=NEWS[T]||{},N=NW.items||[],K=NW.kr,p=x?planOf(x):null;
+  const gr=(g&&g.grades)||[];
+  let h=`<div class="hd">${x&&x.star?'<span class="chip star">★</span>':''}<h2>${esc(T)}</h2>${NW.nameKo?`<span class="dim">${esc(NW.nameKo)}</span>`:''}${x?`<span class="num">$${x.price}</span>`:''}${x&&x.rs2?'<span class="chip a">① RS</span>':''}${x&&x.sa?'<span class="chip s">② 촉매</span>':''}</div>
+   ${x?`<div class="dim sm">${esc(x.sector)} · ${esc(x.industry)} · 돌파 ${esc(x.session)}${x.nextEarnings?` · 실적 ${esc(x.nextEarnings)}`:''}</div>`:''}`;
+  h+=`<div class="box"><h4>이 회사는</h4>${g&&g.company?`<div>${esc(g.company)}</div>`:'<div class="dim">설명 준비 중 — 다음 아침 작업에서 채웁니다.</div>'}</div>`;
+  if(pick)h+=`<div class="box"><h4>🧑‍💼 실장 추천</h4><ul class="pl">${(pick.reasons||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul>${(pick.risks||[]).length||pick.whyNot?`<details class="more"><summary>위험 ${(pick.risks||[]).length}건 · 사지 말 이유</summary><ul class="pl">${(pick.risks||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul>${pick.whyNot?`<div class="sm dim">${esc(pick.whyNot)}</div>`:''}</details>`:''}</div>`;
+  h+=`<div class="box chart" id="chart"><div class="dim">차트 불러오는 중…</div></div>`;
+  const li=(a)=>`<ul class="pl">${a.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+  h+=`<div class="box"><h4>🏷 왜 올랐나 · 촉매 등급</h4>${gr.length?gr.map(gLine).join(''):`<div class="dim">${g?'오른 이유가 될 만한 회사 재료를 찾지 못했습니다':'아직 판정 전'}</div>`}
+   ${g&&g.summary?`<div class="sum">${esc(g.summary)}</div>`:''}
+   ${(g&&g.evidence||[]).length?`<ul class="pl">${g.evidence.map(e=>`<li>${esc(e.claim)} ${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">원문</a>`:''} <span class="dim sm">${esc(e.date||'')}</span></li>`).join('')}</ul>`:''}
+   ${(g&&g.plus||[]).length?`<div class="sm"><b>👍 좋은 점</b>${li(g.plus)}</div>`:''}${(g&&g.minus||[]).length?`<div class="sm"><b>👎 걱정되는 점</b>${li(g.minus)}</div>`:''}${(g&&g.next||[]).length?`<div class="sm dim">🔎 다음에 볼 것: ${g.next.map(esc).join(' · ')}</div>`:''}
+   ${gTable()}</div>`;
+  if(x){const o=x.odds&&x.odds.rule;h+=`<div class="box"><h4>📋 매수 계획 <span class="chip c">${G?'🟢 투자 가능':'🔴 관망'}</span></h4><div class="kv num">
+    <div>손실 허용</div><div>${p?p.riskPct+'%':'관망'}</div><div>비중</div><div>${p?p.weightPct+'%'+(p.capped?' (25% 상한)':''):'—'}</div>
+    <div>손절</div><div>종가가 매수가 −${x.adr}% 아래면 다음 날 매도</div><div>매도</div><div>${x.sa?'신고가·상단 아래 1/3 → 20일선 2/3 → 50일선 2/3 → 200일선 전부':'신고가·상단 아래 1/3 → 20일선 이탈 전부'}</div>
+    <div>숫자</div><div>RS 상위 ${rsTxt(x)} · ${baseTxt(x)} · 거래량 ${x.volX}배 · 폭 ${x.bbwPrev}→${x.bbw}</div>
+    ${o&&o.d60?`<div>과거 같은 셋업</div><div>60일 뒤 이긴 ${o.d60.win}% · 중앙 ${pct(o.d60.med,1)} (${o.n}건)</div>`:''}</div>
+    <details class="more"><summary>🧮 계산기 · 돌파 조건</summary>${calcHtml(x)}<ul class="pl">${(x.rows||[]).map(r=>`<li>${r.ok?'✅':'❌'} ${esc(r.item)} <span class="dim sm">${esc(r.detail)}</span></li>`).join('')}${((x.checklist||{}).rows||[]).filter(r=>r.status!=='info').map(r=>`<li>${r.icon||''} ${esc(r.item)} <span class="dim sm">${esc(r.detail)}</span></li>`).join('')}</ul></details></div>`;}
+  if(tr||pos)h+=`<div class="box sm num">${tr?`📍 ${tr.status==='active'?`추적 ${tr.days}/60일`:`추적 종료 · ${esc(tr.endReason||'')}`} · 돌파 뒤 ${pct(tr.retPct,1)} · 50일선 ${tr.above50===false?'아래':'위'}`:''}${pos?`<div>💼 모의투자 ${esc(pos.entryDate)} 매수 · ${pos.open?'보유':'청산'} · ${pct(pos.retPct,1)}</div>`:''}</div>`;
+  const nl=n=>`<a href="${esc(n.url)}" target="_blank" rel="noopener">${n.isNew?'<span class="chip a">새</span> ':''}${esc(n.title)}<div class="m">${esc(n.date||'')} · ${esc(n.publisher||n.via)}${n.paywall?' · 유료':''}</div></a>`;
+  h+=`<div class="box news"><h4>📰 뉴스 ${N.length}</h4>${N.length?N.slice(0,6).map(nl).join('')+(N.length>6?`<details class="more"><summary>${N.length-6}건 더</summary>${N.slice(6).map(nl).join('')}</details>`:''):'<div class="dim">모은 기사 없음</div>'}</div>`;
+  const R=(K&&K.reports)||[];
+  h+=`<div class="box news"><h4>📑 국내 증권사 리포트 ${K?`${K.total}건 · 12개월`:''}</h4>${R.length?R.map(r=>`<a href="${esc(r.pdfUrl||'#')}" target="_blank" rel="noopener">${esc(r.title)}<div class="m">${esc(r.date)} · ${esc(r.broker||'')}${r.pdfUrl?' · PDF':''}</div>${r.summary?`<div class="m">${esc(r.summary)}</div>`:''}</a>`).join(''):`<div class="dim">${K?'최근 12개월 리포트 없음':'아직 수집 전'}</div>`}${K?'<div class="note">연합인포맥스 피드 · 미래에셋·한국투자·삼성·NH 리포트는 없음</div>':''}</div>
+   <div class="note">판단 보조이며 최종 결정은 본인입니다.</div>`;
   openModal(h);if(x)bindCalc();
   loadOhlc(T,rows=>{const el=$('chart');if(el)el.innerHTML=rows&&rows.length>60?chart(rows,x):'<div class="dim">차트 자료가 없습니다.</div>';});
 }

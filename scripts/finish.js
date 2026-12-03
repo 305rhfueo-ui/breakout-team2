@@ -23,8 +23,21 @@ async function linkOk(url) {
 // AI 등급 검사 — 입력에 없던 종목·이상한 등급 코드는 버리고, 근거 링크가 안 열리면 표시한다
 async function mergeGrades(session) {
   const inp = readJ(S('grade-input.json'), { items: [] }), neu = readJ(S('grades-new.json'), null), grades = readJ(S('grades.json'), {});
-  const allowed = new Set(inp.items.map((x) => x.ticker)), changes = [];
+  const allowed = new Set(inp.items.map((x) => x.ticker)), only = new Set((inp.companyOnly || []).map((x) => x.ticker || x)), changes = [];
+  const co = (g) => String((g && g.company) || '').trim().slice(0, 160) || null;
+  const list = (a, n, len) => (Array.isArray(a) ? a : []).map((x) => String(x).trim().slice(0, len)).filter(Boolean).slice(0, n);
   if (neu && neu.items) for (const [T, g] of Object.entries(neu.items)) {
+    // 글만 고치기 — 등급·원문 주소·날짜는 건드리지 않는다
+    if (only.has(T)) {
+      const r = grades[T]; if (!r) continue;
+      if (co(g)) r.company = co(g);
+      if (g.summary) {
+        r.summary = String(g.summary).slice(0, 120);
+        (g.evidence || []).forEach((e, i) => { if (r.evidence[i] && e && e.claim) r.evidence[i].claim = String(e.claim).slice(0, 200); });
+        r.plus = list(g.plus, 4, 80); r.minus = list(g.minus, 4, 80); r.next = list(g.next, 3, 80); r.plain = true;
+      }
+      continue;
+    }
     if (!allowed.has(T)) continue;
     const gr = (g.grades || []).map((x) => String(x).toUpperCase()).filter((x) => CODES.has(x));
     const ev = [];
@@ -32,7 +45,7 @@ async function mergeGrades(session) {
     const noEvidence = !ev.some((e) => e.linkOk);
     const prev = grades[T];
     const rec = { session, date: session, grades: noEvidence ? [] : gr, summary: noEvidence ? '근거 없음 (열리는 원문 없음)' : String(g.summary || '').slice(0, 120),
-      evidence: ev, plus: (g.plus || []).slice(0, 5), minus: (g.minus || []).slice(0, 5), next: (g.next || []).slice(0, 4), eventDate: g.eventDate || null,
+      evidence: ev, plus: list(g.plus, 4, 80), minus: list(g.minus, 4, 80), next: list(g.next, 3, 80), plain: true, eventDate: g.eventDate || null, company: co(g) || (prev && prev.company) || null,
       history: [...((prev && prev.history) || []), { date: session, grades: noEvidence ? [] : gr }].slice(-12) };
     if (!isSA(prev && prev.grades) && isSA(rec.grades)) changes.push(T);
     grades[T] = rec;
@@ -45,6 +58,9 @@ async function mergeGrades(session) {
 // 실장 결과 검사 — 후보 안·관망 아님·최대 3
 function mergeChief(session, cands) {
   const neu = readJ(S('chief-new.json'), null), ok = new Map(cands.map((c) => [c.ticker, c]));
+  // 실장 결과는 합친 뒤 지운다 → 마무리를 다시 돌리면 같은 장의 지난 결과를 그대로 쓴다 (2026-12-03: 재실행이 SO 추천을 지웠다)
+  const last = readJ(S('chief-last.json'), null);
+  if (!(neu && neu.session === session) && last && last.session === session) return { picks: last.picks.filter((p) => ok.has(p.ticker)).map((p) => ({ ...p, ...ok.get(p.ticker) })), skipped: last.skipped || [], note: last.note || '' };
   let picks = [], note = cands.length ? '' : '오늘은 후보가 없습니다.', skipped = [];
   if (neu && neu.session === session) {
     picks = (neu.picks || []).filter((p) => ok.has(p.ticker) && !ok.get(p.ticker).watchOnly).slice(0, 3);
@@ -54,6 +70,7 @@ function mergeChief(session, cands) {
   const book = readJ(S('chief-picks.json'), { items: [] });
   book.items = book.items.filter((x) => x.session !== session).concat(picks.map((p) => ({ session, ticker: p.ticker, codeRank: p.codeRank, changed: !!p.changed, plan: ok.get(p.ticker).plan })));
   writeJ(S('chief-picks.json'), book);
+  if (neu && neu.session === session) writeJ(S('chief-last.json'), { session, picks, skipped, note });
   return { picks: picks.map((p) => ({ ...p, ...ok.get(p.ticker) })), skipped, note };
 }
 
@@ -135,7 +152,7 @@ async function main() {
   const { fetchMany, barDateET } = req('lib/bars');
   const want = [...new Set([...PS.items.map((x) => x.ticker), ...readJ(S('chief-picks.json'), { items: [] }).items.map((x) => x.ticker), 'QQQ'])];
   const { results } = await fetchMany(want, { range: '2y', label: '팀2 장부' });
-  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) < today.label).map((b) => ({ ...b, __d: barDateET(b.t) })) : null; };
+  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) <= today.session).map((b) => ({ ...b, __d: barDateET(b.t) })) : null; };
   const books = runBooks(PS.items, barsOf, grades, barsOf('QQQ') || [], readJ(S('chief-picks.json'), { items: [] }).items);
   writeJ(S('paper.json'), { updated: new Date().toISOString(), session, ...books });
 
@@ -143,7 +160,7 @@ async function main() {
   const sigs = readJ(S('signals.json'), { items: [] }).items.map((x) => {
     const g = grades[x.ticker] && grades[x.ticker].session <= x.session ? grades[x.ticker] : grades[x.ticker] || null;
     const sa = isSA(g && g.grades) || trackSA.has(x.ticker);
-    return { ...x, sa, star: x.rs2 && sa, grade: g ? { grades: g.grades, summary: g.summary, evidence: g.evidence, plus: g.plus, minus: g.minus, next: g.next } : null,
+    return { ...x, sa, star: x.rs2 && sa, grade: g ? { company: g.company || null, grades: g.grades, summary: g.summary, evidence: g.evidence, plus: g.plus, minus: g.minus, next: g.next } : null,
       newsN: news[x.ticker] ? news[x.ticker].items.length : null, newsNew: news[x.ticker] ? news[x.ticker].items.filter((n) => n.isNew).length : null,
       odds: odds ? { rule: x.rs2 ? odds.rs2 : odds.all, mine: (odds.byTicker[x.ticker] || []).slice(-5) } : null };
   });

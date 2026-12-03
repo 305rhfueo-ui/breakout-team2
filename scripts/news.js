@@ -35,7 +35,16 @@ async function newsFor(T, seen) {
   await tryIt('yahoo', async () => (await req('data/yahoo-estimates').getNews(T)) || []);
   await tryIt('sec', async () => ((await req('data/sec-edgar').getFilings(T, { forms: ['8-K'], limit: 8 })).filings || [])
     .map((f) => ({ title: `SEC 8-K · ${(f.itemsKo || f.items || []).join(', ')}${f.isEarnings ? ' (실적 발표)' : ''}`, url: f.url, date: f.filingDate, publisher: 'SEC', via: 'SEC' })));
-  return { items: merge(lists, seen), sources: src };
+  let kr = null, nameKo = null;   // 국내 증권사 리포트 (연합인포맥스 피드 · 1팀 모듈 · 캐시 7일)
+  try {
+    const rp = await req('data/kr-reports').getReports(T, { months: 12 });
+    if (rp.ok) {
+      nameKo = rp.info && rp.info.ok ? rp.info.nameKo || null : null;
+      kr = { total: rp.total, note: rp.note, reports: rp.reports.slice(0, 5).map((r) => ({ date: r.date, broker: r.broker, title: r.title, summary: r.summary ? r.summary.replace(/\s+/g, ' ').slice(0, 160) : null, pdfUrl: r.pdfUrl })) };
+    }
+    src.kr = kr ? kr.total : 'fail';
+  } catch (e) { src.kr = 'fail'; }
+  return { items: merge(lists, seen), sources: src, kr, nameKo };
 }
 
 async function main() {
