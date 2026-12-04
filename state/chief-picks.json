@@ -25,6 +25,19 @@
     "stopPct": 1.9,
     "realRiskPct": 0.48
    }
+  },
+  {
+   "session": "2026-12-04",
+   "ticker": "DOCU",
+   "codeRank": 1,
+   "changed": false,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 12,
+    "capped": false,
+    "stopPct": 4.2,
+    "realRiskPct": 0.5
+   }
   }
  ]
 }
