@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:12:11.359Z",
+ "updated": "2026-12-05T22:28:41.144Z",
  "session": "2026-12-04",
  "main": {
   "positions": [
@@ -452,6 +452,16 @@
    },
    {
     "ticker": "DOCU",
+    "session": "2026-12-04",
+    "star": true,
+    "agent": [
+     "rs",
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "PAYC",
     "session": "2026-12-04",
     "star": true,
     "agent": [

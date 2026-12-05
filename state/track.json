@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:57:41.853Z",
+ "updated": "2026-12-05T22:21:20.600Z",
  "items": [
   {
    "ticker": "LNTH",
@@ -1022,6 +1022,22 @@
    "grades": [
     "B1",
     "B2"
+   ]
+  },
+  {
+   "ticker": "PAYC",
+   "session": "2026-12-04",
+   "close": 256.66,
+   "rs2": true,
+   "status": "active",
+   "days": 0,
+   "volUpDays": 0,
+   "retPct": 0,
+   "above50": true,
+   "above150": true,
+   "lastSession": "2026-12-04",
+   "grades": [
+    "S2"
    ]
   },
   {

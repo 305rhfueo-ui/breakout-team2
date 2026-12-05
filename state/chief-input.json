@@ -26,7 +26,7 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "rsTop": {
-    "m1": 15,
+    "m1": 15.2,
     "m3": 3.1,
     "m6": 0.9
    },
@@ -44,7 +44,7 @@
     "pivotDate": "2026-10-26",
     "breakDate": "2026-12-04"
    },
-   "volX": 3.74,
+   "volX": 3.75,
    "bbw": "0.103→0.153",
    "checklist": "7/9",
    "grades": [
@@ -129,21 +129,116 @@
     "2026-12-04 The Motley Fool: DocuSign: 3 Key Takeaways for Long-Term Investors",
     "2026-12-04 The Motley Fool: Why Docusign Stock Popped on Friday",
     "2026-12-04 Fintel: Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
+    "2026-12-04 MarketBeat: Docusign Q3 Earnings Call Highlights",
     "2026-12-04 CNBC: Allan Thygesen, Docusign CEO: Fortt Knox Earnings",
     "2026-12-04 Yahoo Finance: DocuSign stock soars 15% to highest level in 18 months. Why one analyst thinks it's a buy.",
     "2026-12-04 24/7 Wall St.: Docusign Stock Has Nearly Doubled From Its Low. Time to Take Profits?",
-    "2026-12-04 Investing.com: DocuSign earnings analysis: questions answered and next catalysts",
-    "2026-12-04 Proactive: DocuSign’s agreement management tools gain traction, but Yorkville Ives sticks with neutral stance"
+    "2026-12-04 Investing.com: DocuSign earnings analysis: questions answered and next catalysts"
    ]
   },
   {
    "codeRank": 2,
+   "ticker": "PAYC",
+   "tier": "★ RS 2% + S/A",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "rsTop": {
+    "m1": 42.4,
+    "m3": 13.9,
+    "m6": 1.4
+   },
+   "ret": {
+    "m1": 2.82,
+    "m3": 18.99,
+    "m6": 91.17
+   },
+   "base": {
+    "days": 33,
+    "weeks": 6.6,
+    "depthPct": 16.1,
+    "priorPct": 95.6,
+    "pivot": 275.22,
+    "pivotDate": "2026-10-23",
+    "breakDate": null
+   },
+   "volX": 1.01,
+   "bbw": "0.083→0.093",
+   "checklist": "4/9",
+   "grades": [
+    "S2"
+   ],
+   "gradeSummary": "100원 팔아 남기는 돈이 크게 늘었다",
+   "minus": [
+    "매출이 늘어나는 속도는 그대로다. 4분기 전망은 3분기보다 느리다",
+    "남는 돈이 늘어난 이유의 상당 부분이 연구개발비 삭감이다",
+    "최고경영자가 12월 2일 자기 주식을 팔았다"
+   ],
+   "plus": [
+    "올해 벌 돈 목표를 두 분기 연속 올렸다",
+    "이익이 증권가 예상보다 17% 많았다",
+    "자기 주식을 사들여 주주 1인당 몫이 늘었다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 14.2,
+    "capped": false,
+    "stopPct": 3.5,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 68,
+     "d5": {
+      "n": 67,
+      "win": 51,
+      "med": 0,
+      "avg": 0.7
+     },
+     "d20": {
+      "n": 59,
+      "win": 53,
+      "med": 1.4,
+      "avg": 4
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 10.5,
+      "avg": 13.9
+     },
+     "rule": {
+      "n": 63,
+      "win": 37,
+      "med": -3.7,
+      "avg": 0.5
+     },
+     "stopRate": 35
+    },
+    "ticker": []
+   },
+   "headlines": [
+    "2026-12-04 Zacks: Why Is Paycom (PAYC) Down 0.4% Since Last Earnings Report?",
+    "2026-12-04 Zacks: BILL Expands BILL Travel With New Booking & Spending Control Features",
+    "2026-12-04 MT Newswires: Paycom Software Insider Sold Shares Worth $9,854,639, According to a Recent SEC Filing",
+    "2026-12-04 Investing.com: Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
+    "2026-12-02 Business Wire: Paycom to Present at the Barclays Global Technology Conference",
+    "2026-12-01 Business Wire: Paycom Earns Dozens of No. 1 Rankings in G2’s Winter 2027 Grid Reports, Including Top Payroll Software",
+    "2026-11-27 MT Newswires: Paycom Software Insider Sold Shares Worth $721,382, According to a Recent SEC Filing",
+    "2026-11-18 Zacks: Best Momentum Stocks to Buy for November 18th",
+    "2026-11-17 Zacks: Here's Why Paycom Software (PAYC) is a Strong Momentum Stock",
+    "2026-11-13 Zacks: PAYC or NET: Which Is the Better Value Stock Right Now?"
+   ]
+  },
+  {
+   "codeRank": 3,
    "ticker": "RBRK",
    "tier": "RS 2%",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "rsTop": {
-    "m1": 9.6,
+    "m1": 9.7,
     "m3": 2.2,
     "m6": 2
    },
@@ -161,7 +256,7 @@
     "pivotDate": "2026-10-28",
     "breakDate": null
    },
-   "volX": 1.49,
+   "volX": 1.57,
    "bbw": "0.179→0.206",
    "checklist": "4/9",
    "grades": [

@@ -178,6 +178,15 @@
    ]
   },
   {
+   "ticker": "PAYC",
+   "session": "2026-12-04",
+   "star": true,
+   "agent": [
+    "rs",
+    "cat"
+   ]
+  },
+  {
    "ticker": "RBRK",
    "session": "2026-12-04",
    "star": false,
