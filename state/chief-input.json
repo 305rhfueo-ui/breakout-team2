@@ -72,30 +72,30 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 68,
+     "n": 72,
      "d5": {
-      "n": 67,
-      "win": 51,
+      "n": 70,
+      "win": 50,
       "med": 0,
       "avg": 0.7
      },
      "d20": {
-      "n": 59,
-      "win": 53,
-      "med": 1.4,
-      "avg": 4
+      "n": 66,
+      "win": 55,
+      "med": 1.9,
+      "avg": 4.6
      },
      "d60": {
-      "n": 50,
-      "win": 64,
-      "med": 10.5,
-      "avg": 13.9
+      "n": 54,
+      "win": 59,
+      "med": 8.4,
+      "avg": 12.1
      },
      "rule": {
-      "n": 63,
+      "n": 65,
       "win": 37,
       "med": -3.7,
-      "avg": 0.5
+      "avg": 0.7
      },
      "stopRate": 35
     },
@@ -111,7 +111,7 @@
       "d": "2026-09-04",
       "rs2": false,
       "r20": 1.74,
-      "r60": null,
+      "r60": 20.95,
       "rule": -1.16
      },
      {
@@ -189,30 +189,30 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 68,
+     "n": 72,
      "d5": {
-      "n": 67,
-      "win": 51,
+      "n": 70,
+      "win": 50,
       "med": 0,
       "avg": 0.7
      },
      "d20": {
-      "n": 59,
-      "win": 53,
-      "med": 1.4,
-      "avg": 4
+      "n": 66,
+      "win": 55,
+      "med": 1.9,
+      "avg": 4.6
      },
      "d60": {
-      "n": 50,
-      "win": 64,
-      "med": 10.5,
-      "avg": 13.9
+      "n": 54,
+      "win": 59,
+      "med": 8.4,
+      "avg": 12.1
      },
      "rule": {
-      "n": 63,
+      "n": 65,
       "win": 37,
       "med": -3.7,
-      "avg": 0.5
+      "avg": 0.7
      },
      "stopRate": 35
     },
@@ -277,30 +277,30 @@
    "watchOnly": true,
    "odds": {
     "sameRule": {
-     "n": 68,
+     "n": 72,
      "d5": {
-      "n": 67,
-      "win": 51,
+      "n": 70,
+      "win": 50,
       "med": 0,
       "avg": 0.7
      },
      "d20": {
-      "n": 59,
-      "win": 53,
-      "med": 1.4,
-      "avg": 4
+      "n": 66,
+      "win": 55,
+      "med": 1.9,
+      "avg": 4.6
      },
      "d60": {
-      "n": 50,
-      "win": 64,
-      "med": 10.5,
-      "avg": 13.9
+      "n": 54,
+      "win": 59,
+      "med": 8.4,
+      "avg": 12.1
      },
      "rule": {
-      "n": 63,
+      "n": 65,
       "win": 37,
       "med": -3.7,
-      "avg": 0.5
+      "avg": 0.7
      },
      "stopRate": 35
     },
@@ -322,16 +322,16 @@
     ]
    },
    "headlines": [
+    "2026-12-06 Simply Wall St.: Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors?",
+    "2026-12-06 Simply Wall St.: Rubrik (RBRK) Could Be 16% Overvalued As Guidance And Earnings Lift Sentiment",
+    "2026-12-06 Simply Wall St.: Rubrik (RBRK) Stock Looks Reasonable With Cash Flow Support",
     "2026-12-04 The Motley Fool: Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
     "2026-12-04 Trefis: Why Is Rubrik (RBRK) Stock Going Up?",
     "2026-12-03 The Motley Fool: Rubrik: 3 Key Takeaways for Long-Term Investors",
-    "2026-12-03 Simply Wall St.: AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
-    "2026-12-02 Trefis: What Triggered The Big Move In Rubrik Stock?",
     "2026-12-01 The Motley Fool: Rubrik (RBRK) Q3 2027 Earnings Call Transcript",
     "2026-12-01 Zacks: Here's Why Rubrik, Inc. (RBRK) is a Strong Momentum Stock",
     "2026-12-01 The Motley Fool: Why Rubrik Stock Fell 16% Today",
-    "2026-12-01 MarketBeat: Rubrik's Double-Digit Sell-Off Could Open the Door to a Buying Opportunity",
-    "2026-12-01 Zacks: Rubrik Q3 Earnings Call Highlights Higher Outlook and AI Demand"
+    "2026-12-01 MarketBeat: Rubrik's Double-Digit Sell-Off Could Open the Door to a Buying Opportunity"
    ]
   }
  ]
