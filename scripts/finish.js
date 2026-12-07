@@ -114,8 +114,14 @@ function message(d) {
   const stars = (d.cands || []).filter((c) => String(c.tier).startsWith('★') && c.plan);
   if (stars.length) {
     const say = (T) => { const p = d.chief.picks.find((x) => x.ticker === T); if (p) return `추천 — ${(p.reasons || [])[0] || ''}`; const k = (d.chief.skipped || []).find((x) => x.ticker === T); return k ? `제외 — ${k.why}` : '의견 없음'; };
-    L.push('', `⭐ 오늘 매수 대상 ${stars.length}종목 (★ = RS 상위 2% + S·A 촉매)`, d.regime.green ? '시장 초록불 → 손실 허용 2%' : '시장 빨간불 → 손실 허용 0.5%만');
-    for (const c of stars) L.push(`★ ${c.ticker} · ${(c.grades || []).join('/')} ${c.gradeSummary || ''}`.trim(), `  비중 ${c.plan.weightPct}%${c.plan.capped ? '(상한)' : ''} · 손절 매수가 −${c.plan.stopPct}% · 거래량 ${c.volX}배${c.base && c.base.pivot ? ` · 횡보 고점 $${c.base.pivot}${c.base.breakDate ? ' 돌파' : ' 아직 아래'}` : ''}`, `  (참고) 실장: ${say(c.ticker).slice(0, 110)}`);
+    // 오늘 저녁 살 종목 = ★ 중 횡보 고점까지 넘은 것(진짜 돌파) 1개 — 코드 순위 순. 고점 아래인 ★ 는 지켜보기 (2026-12-07 사용자: "돈이 한정적이면")
+    const adrOf = (c) => ((d.today || []).find((x) => x.ticker === c.ticker) || {}).adr || c.plan.stopPct;   // 반올림 전 ADR — 라온·매수 알림의 상한과 같게
+    const cap = (c) => Math.round(c.base.pivot * (1 + adrOf(c) / 100) * 100) / 100;
+    const real = stars.filter((c) => c.base && c.base.breakDate && c.base.pivot).sort((a, b) => a.codeRank - b.codeRank), top = real[0];
+    L.push('', `⭐ 오늘 ★ 종목 ${stars.length}개 (★ = RS 상위 2% + S·A 촉매)`, d.regime.green ? '시장 초록불 → 손실 허용 2%' : '시장 빨간불 → 손실 허용 0.5%만');
+    for (const c of stars) L.push(`★ ${c.ticker} · ${(c.grades || []).join('/')} ${c.gradeSummary || ''}`.trim(), `  거래량 ${c.volX}배 · ${c.base && c.base.pivot ? `횡보 고점 $${c.base.pivot} ${c.base.breakDate ? '돌파 ✅' : '아직 아래 ❌'}` : '횡보 구간 없음'}`, `  (참고) 실장: ${say(c.ticker).slice(0, 110)}`);
+    if (top) L.push('', `🛒 오늘 저녁 매수 종목: ${top.ticker}`, `  시가 $${cap(top)} 이하면 매수 · 넘으면 보류 (횡보 고점 + 1 ADR)`, `  비중 자산의 ${top.plan.weightPct}%${top.plan.capped ? '(상한)' : ''} · 손절 매수가 −${top.plan.stopPct}% 종가 기준`, `  사실 거면 이 봇에 "${top.ticker} 매수할게" → 개장 5분 뒤 시가로 살지 말지 알려 드림`);
+    else L.push('', '🛒 오늘 저녁 매수 종목: 없음 — ★ 가 아직 횡보 고점을 못 넘었습니다');
     L.push('다음 날 시가 매수 기준 · 최종 결정은 사장님');
   }
   if (d.chief.picks.length) { L.push('', '🧑‍💼 실장 최종 추천'); for (const p of d.chief.picks) L.push(`${String(p.tier).startsWith('★') ? '★ ' : ''}${p.ticker} · ${p.tier} · 손실 ${p.plan.riskPct}% · 비중 ${p.plan.weightPct}% · 손절 −${p.plan.stopPct}%\n  ${(p.reasons || [])[0] || ''}`); }

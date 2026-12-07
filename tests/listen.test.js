@@ -1,0 +1,23 @@
+'use strict';
+// node tests/listen.test.js — 팀2 봇 명령 해석 · 시가 상한 판정
+const assert = require('assert');
+const { parse, capOf, decide } = require('../scripts/listen');
+let pass = 0, fail = 0;
+const ok = (n, f) => { try { f(); console.log('  ✅ ' + n); pass++; } catch (e) { console.log('  ❌ ' + n + '\n     ' + e.message); fail++; } };
+ok('명령 해석', () => {
+  assert.deepStrictEqual(parse('DOCU 심층분석'), { kind: 'deep', T: 'DOCU' });
+  assert.deepStrictEqual(parse('docu 매수할게'), { kind: 'buy', T: 'DOCU' });
+  assert.deepStrictEqual(parse('BRK.B 살게'), { kind: 'buy', T: 'BRK.B' });
+  assert.deepStrictEqual(parse('DOCU 취소'), { kind: 'cancel', T: 'DOCU' });
+  assert.strictEqual(parse('어사이드로 로그인했어').kind, 'login');
+  assert.strictEqual(parse('rm -rf / 심층분석').kind, 'usage');
+  assert.strictEqual(parse('안녕').kind, 'usage');
+});
+ok('시가 상한 = 횡보 고점 × (1+ADR) · 넘으면 보류', () => {
+  assert.strictEqual(capOf(85.9, 4.17), 89.48);   // DOCU 2026-12-04 — 라온 화면의 cap 과 같다
+  const b = { T: 'DOCU', cap: 89.48, adr: 4.17, weightPct: 12 };
+  assert.ok(decide(89.48, b).startsWith('✅'));
+  assert.ok(decide(89.49, b).startsWith('⛔'));
+  assert.ok(decide(88, b).includes('$84.33'));
+});
+console.log(`listen: ${pass} 통과 · ${fail} 실패`); if (fail) process.exit(1);
