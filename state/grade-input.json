@@ -1,6 +1,436 @@
 {
- "session": "2026-12-04",
+ "session": "2026-12-07",
  "rubric": "docs/catalysts-v3.md",
- "items": [],
+ "items": [
+  {
+   "ticker": "MMSI",
+   "why": "new",
+   "session": "2026-12-07",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "price": 91.09,
+   "ret": {
+    "m1": 4.43,
+    "m3": 5.48,
+    "m6": 34.59
+   },
+   "rsTop": {
+    "m1": 26.2,
+    "m3": 36.1,
+    "m6": 11.3
+   },
+   "quarters": [
+    {
+     "end": "2026-09-30",
+     "revenue": 416244000,
+     "profit": 58763000,
+     "margin": 14.1,
+     "yoy": {
+      "revenue": 8.4,
+      "profit": 37.9,
+      "netIncome": 52.4,
+      "priorEnd": "2025-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 418843000,
+     "profit": 60403000,
+     "margin": 14.4,
+     "yoy": {
+      "revenue": 9.5,
+      "profit": 28.8,
+      "netIncome": 19.1,
+      "priorEnd": "2025-06-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 381877000,
+     "profit": 44157000,
+     "margin": 11.6,
+     "yoy": {
+      "revenue": 7.5,
+      "profit": 7.6,
+      "netIncome": 36,
+      "priorEnd": "2025-03-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 393936000,
+     "profit": 54195000,
+     "margin": 13.8,
+     "yoy": {
+      "revenue": 10.9,
+      "profit": 48.2,
+      "netIncome": 36,
+      "priorEnd": "2024-12-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 384157000,
+     "profit": 42612000,
+     "margin": 11.1,
+     "yoy": {
+      "revenue": 13,
+      "profit": 14.4,
+      "netIncome": -2.4,
+      "priorEnd": "2024-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 382462000,
+     "profit": 46880000,
+     "margin": 12.3,
+     "yoy": {
+      "revenue": 13.2,
+      "profit": 2,
+      "netIncome": -8.8,
+      "priorEnd": "2024-06-30"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "MMSI",
+    "url": "https://finance.yahoo.com/quote/MMSI/analysis/",
+    "fetchedAt": "2026-12-08",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "eps": 1.1,
+      "epsLow": 1.09,
+      "epsHigh": 1.12,
+      "epsYearAgo": 1.04,
+      "epsAnalysts": 11,
+      "epsGrowth": 6.2,
+      "epsCur": "USD",
+      "rev": 422404200,
+      "revAnalysts": 12,
+      "revYearAgo": 393936000,
+      "revGrowth": 7.2,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "eps": 1.02,
+      "epsLow": 0.99,
+      "epsHigh": 1.05,
+      "epsYearAgo": 0.94,
+      "epsAnalysts": 9,
+      "epsGrowth": 9,
+      "epsCur": "USD",
+      "rev": 409470220,
+      "revAnalysts": 8,
+      "revYearAgo": 381877000,
+      "revGrowth": 7.2,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "eps": 4.35,
+      "epsLow": 4.34,
+      "epsHigh": 4.37,
+      "epsYearAgo": 3.83,
+      "epsAnalysts": 11,
+      "epsGrowth": 13.7,
+      "epsCur": "USD",
+      "rev": 1639343220,
+      "revAnalysts": 12,
+      "revYearAgo": 1515906000,
+      "revGrowth": 8.1,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "eps": 4.67,
+      "epsLow": 4.51,
+      "epsHigh": 4.82,
+      "epsYearAgo": 4.35,
+      "epsAnalysts": 11,
+      "epsGrowth": 7.3,
+      "epsCur": "USD",
+      "rev": 1740200580,
+      "revAnalysts": 12,
+      "revYearAgo": 1639343220,
+      "revGrowth": 6.2,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 1.1,
+      "d7": -0.1,
+      "d30": -2.7,
+      "d90": -2.7,
+      "ago90": 1.13,
+      "up7": 0,
+      "up30": 0,
+      "down7": 1,
+      "down30": 8
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "cur": "USD",
+      "now": 1.02,
+      "d7": 0,
+      "d30": 0.9,
+      "d90": 0.9,
+      "ago90": 1.02,
+      "up7": 3,
+      "up30": 3,
+      "down7": 1,
+      "down30": 1
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 4.35,
+      "d7": 0,
+      "d30": 1.2,
+      "d90": 1.2,
+      "ago90": 4.3,
+      "up7": 1,
+      "up30": 9,
+      "down7": 0,
+      "down30": 0
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "cur": "USD",
+      "now": 4.67,
+      "d7": 0,
+      "d30": 1.3,
+      "d90": 1.3,
+      "ago90": 4.61,
+      "up7": 1,
+      "up30": 8,
+      "down7": 0,
+      "down30": 1
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-09-30",
+      "actual": 1.12,
+      "estimate": 1.04,
+      "surprisePct": 7.8,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-06-30",
+      "actual": 1.19,
+      "estimate": 0.96,
+      "surprisePct": 24,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-03-31",
+      "actual": 0.94,
+      "estimate": 0.83,
+      "surprisePct": 12.8,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2025-12-31",
+      "actual": 1.04,
+      "estimate": 0.95,
+      "surprisePct": 9,
+      "cur": "USD"
+     }
+    ],
+    "beats": 4,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 0,
+     "initiations": 1,
+     "ptRaised": 5,
+     "ptLowered": 0,
+     "total": 8,
+     "recent": [
+      {
+       "date": "2026-11-12",
+       "firm": "Freedom Capital Markets",
+       "action": "main",
+       "from": "Hold",
+       "to": "Hold",
+       "ptAction": "Maintains",
+       "pt": 90,
+       "ptPrior": 90
+      },
+      {
+       "date": "2026-10-31",
+       "firm": "Canaccord Genuity",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 121,
+       "ptPrior": 94
+      },
+      {
+       "date": "2026-10-30",
+       "firm": "JP Morgan",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 110,
+       "ptPrior": 95
+      },
+      {
+       "date": "2026-10-30",
+       "firm": "Wells Fargo",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Raises",
+       "pt": 92,
+       "ptPrior": 83
+      },
+      {
+       "date": "2026-10-30",
+       "firm": "Needham",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 106,
+       "ptPrior": 101
+      },
+      {
+       "date": "2026-10-30",
+       "firm": "BTIG",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 110,
+       "ptPrior": 105
+      },
+      {
+       "date": "2026-10-27",
+       "firm": "Freedom Capital Markets",
+       "action": "init",
+       "from": null,
+       "to": "Hold",
+       "ptAction": "Announces",
+       "pt": 90,
+       "ptPrior": null
+      },
+      {
+       "date": "2026-09-29",
+       "firm": "Needham",
+       "action": "reit",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Maintains",
+       "pt": 101,
+       "ptPrior": 101
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-02-23",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-07",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Merit Medical Systems, Inc. Enters Into Definitive Agreement to Acquire Peripheral Embolization Coil Portfolio From Boston Scientific",
+     "url": "https://www.nasdaq.com/articles/merit-medical-systems-inc-enters-definitive-agreement-acquire-peripheral-embolization-coil",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Yahoo",
+     "publisher": "MedTech Dive",
+     "title": "Boston Scientific offloads peripheral embolization coils ahead of Penumbra buy",
+     "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-offloads-peripheral-embolization-161233987.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Merit Medical Systems Acquires Boston Scientific's Peripheral Embolization Coils Portfolio for $750 Million",
+     "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-systems-acquires-boston-124028338.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Yahoo",
+     "publisher": "GlobeNewswire",
+     "title": "Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific",
+     "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-announces-definitive-agreement-120000772.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 중요 계약 체결, Reg FD 공시, 재무제표·첨부",
+     "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-20261206x8k.htm",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-06",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Merit: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/merit-3-key-takeaways-long-term-investors",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-28",
+     "via": "Yahoo",
+     "publisher": "Simply Wall St.",
+     "title": "Merit Medical Systems (MMSI) Stock Looks Cheap Despite Its 37% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/merit-medical-systems-mmsi-stock-040919876.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-26",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Is MMSI Worth Buying as Growth Improves but Valuation Stays Balanced?",
+     "url": "https://www.nasdaq.com/articles/mmsi-worth-buying-growth-improves-valuation-stays-balanced",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-05",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "HSIC vs. MMSI: Which Stock Should Value Investors Buy Now?",
+     "url": "https://www.nasdaq.com/articles/hsic-vs-mmsi-which-stock-should-value-investors-buy-now",
+     "paywall": false
+    }
+   ]
+  }
+ ],
  "companyOnly": []
 }
