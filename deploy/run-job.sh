@@ -8,6 +8,7 @@ REPO="$(cd "$(dirname "$0")/.." && pwd)"
 LOGS="$HOME/Library/Logs/breakout-team2"; mkdir -p "$LOGS"
 OUT="$LOGS/daily-$(date +%F).log"
 cd "$REPO"
+export TG_ALLOW=team2   # 1팀 정기 텔레그램을 꺼도(breakout-team/state/tg-mute) 팀2 는 보낸다
 BT="${BT_ROOT:-$HOME/AI/breakout-team}"
 tg() { (cd "$BT" && node -e 'require("./scripts/lib/util").loadEnv(); require("./scripts/lib/notify").notify(process.argv[1]).then((r) => process.exit(r.ok ? 0 : 1));' "$1" >/dev/null 2>&1); }
 

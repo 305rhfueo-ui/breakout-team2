@@ -110,6 +110,14 @@ function runBooks(sigs, barsOf, gradeHist, qqq, chiefBook) {
 function message(d) {
   const L = [`🅱️ 브레이크아웃팀2 — ${d.session} 장`, `${d.regime.green ? '🟢 시장 초록불 (손실 허용 2%)' : '🔴 시장 빨간불 — 관망 · 투자 적기만 0.5%'}`];
   L.push(`돌파 ${d.today.length} · RS 돌파 ${d.today.filter((x) => x.rs2).length} · 촉매 돌파 ${d.today.filter((x) => x.sa).length} · 추적 ${d.track.filter((t) => t.status === 'active').length}`);
+  // ★ 매수 대상 — 정해 둔 규칙(★ = RS 2% + S/A, 빨간불이어도 0.5%)에 맞는 종목. 실장 의견은 참고로만 붙인다 (2026-12-07 사용자 요청)
+  const stars = (d.cands || []).filter((c) => String(c.tier).startsWith('★') && c.plan);
+  if (stars.length) {
+    const say = (T) => { const p = d.chief.picks.find((x) => x.ticker === T); if (p) return `추천 — ${(p.reasons || [])[0] || ''}`; const k = (d.chief.skipped || []).find((x) => x.ticker === T); return k ? `제외 — ${k.why}` : '의견 없음'; };
+    L.push('', `⭐ 오늘 매수 대상 ${stars.length}종목 (★ = RS 상위 2% + S·A 촉매)`, d.regime.green ? '시장 초록불 → 손실 허용 2%' : '시장 빨간불 → 손실 허용 0.5%만');
+    for (const c of stars) L.push(`★ ${c.ticker} · ${(c.grades || []).join('/')} ${c.gradeSummary || ''}`.trim(), `  비중 ${c.plan.weightPct}%${c.plan.capped ? '(상한)' : ''} · 손절 매수가 −${c.plan.stopPct}% · 거래량 ${c.volX}배${c.base && c.base.pivot ? ` · 횡보 고점 $${c.base.pivot}${c.base.breakDate ? ' 돌파' : ' 아직 아래'}` : ''}`, `  (참고) 실장: ${say(c.ticker).slice(0, 110)}`);
+    L.push('다음 날 시가 매수 기준 · 최종 결정은 사장님');
+  }
   if (d.chief.picks.length) { L.push('', '🧑‍💼 실장 최종 추천'); for (const p of d.chief.picks) L.push(`${String(p.tier).startsWith('★') ? '★ ' : ''}${p.ticker} · ${p.tier} · 손실 ${p.plan.riskPct}% · 비중 ${p.plan.weightPct}% · 손절 −${p.plan.stopPct}%\n  ${(p.reasons || [])[0] || ''}`); }
   else L.push('', `🧑‍💼 실장: ${d.chief.note || '오늘은 추천 없음'}`);
   for (const T of d.newSA) L.push(`🔔 2단계 확인 — ${T} 추적 중 S/A 재료 확인`);
@@ -184,7 +192,7 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, 'data', 'news.js'), `window.NEWS2=${JSON.stringify(news)};\n`);
   U.say('SYSTEM', `팀2 마무리: ${session} · 돌파 ${today.items.length} · 실장 추천 ${chief.picks.length} · 모의투자 ${books.main.total.n}건(보유 ${books.main.total.open}) · 새 S/A ${newSA.length}`);
 
-  if (tg) { const r = await req('lib/notify').notify(message({ session, regime: today.regime, today: ranked.concat(today.items.filter((x) => !ranked.some((y) => y.ticker === x.ticker))), track: track.items, chief, newSA, news })); if (!r.ok) U.say('WARN', `텔레그램: ${r.error}`); }
+  if (tg) { const r = await req('lib/notify').notify(message({ session, cands: cin.session === session ? cin.candidates : [], regime: today.regime, today: ranked.concat(today.items.filter((x) => !ranked.some((y) => y.ticker === x.ticker))), track: track.items, chief, newSA, news })); if (!r.ok) U.say('WARN', `텔레그램: ${r.error}`); }
   if (git) { const g = gitPublish(`팀2: ${session} 돌파 ${today.items.length} · 실장 ${chief.picks.length}`); if (!g.ok) U.say('WARN', `깃: ${g.error}`); }
   return { ok: true };
 }
