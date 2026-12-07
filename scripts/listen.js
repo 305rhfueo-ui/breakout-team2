@@ -114,7 +114,7 @@ function exitPlan(pos, bars) {
 }
 const exitMsg = (pos, p, last) => {
   if (!p.open) return `🏁 ${pos.T} 규칙상 전부 정리됐습니다 — 매수 $${p.entry} · 최종 ${p.steps.map((x) => `${x.date} ${x.why}`).join(' → ')}. 알림을 끝냅니다.`;
-  if (!p.pending) return null;
+  if (!p.pending) return `✅ ${pos.T} 종가 $${last.c} · 매수 $${p.entry} 대비 ${Math.round((last.c / p.entry - 1) * 1000) / 10}% · ${!p.s1 && !p.s20 ? `손절선 $${p.stop}` : '이동평균선 사다리 단계'} → 오늘은 할 일 없음 (보유 유지)`;
   const sell = p.pending.frac >= 1 ? '보유분 전부' : `보유분의 ${p.pending.frac < 0.5 ? '1/3' : '2/3'}`;
   return [`${/손절/.test(p.pending.why) ? '🔻' : '📤'} ${pos.T} — 오늘(${last.__d}) 종가 $${last.c}`, `→ 다음 장 시가에 ${sell} 매도`, `이유: ${p.pending.why}${/손절/.test(p.pending.why) ? ` (손절선 $${p.stop})` : ''}`, `매수 $${p.entry} 대비 ${Math.round((last.c / p.entry - 1) * 1000) / 10}% · 남은 양 ${Math.round(p.left * 100)}%`].join('\n');
 };
@@ -122,15 +122,22 @@ async function checkExits(st) {
   const e = etNow();
   if (!cal.isTradingDay(e.date) || e.min < 16 * 60 + 15 || st.exitDay === e.date) return;
   st.exitDay = e.date; save(st);
-  for (const pos of Object.values(st.pos || {})) {
+  const held = Object.values(st.pos || {}); if (!held.length) return;
+  const lines = [`📋 보유 종목 아침 보고 — 미국 ${e.date} 장 마감 기준 (종가로 판단 → 다음 장 시가 실행)`];
+  for (const pos of held) {
     let bars = null;
     try { const r = await req('lib/kis').dailyBars(pos.T, { pages: 3 }); bars = r.ok ? r.bars.map((b) => ({ ...b, __d: etNow(new Date(b.t)).date })).filter((b) => b.__d <= e.date) : null; } catch (err) { bars = null; }
-    if (!bars || bars[bars.length - 1].__d !== e.date) { await notify(`⚠️ ${pos.T}: 오늘 종가를 받지 못해 매도 판단을 못 했습니다 — 손절선 매수가 −${pos.adr}% 를 직접 확인해 주세요.`); continue; }
+    if (!bars || bars[bars.length - 1].__d !== e.date) { lines.push(`⚠️ ${pos.T}: 종가를 받지 못해 판단 못 함 — 손절선(매수가 −${pos.adr}%)을 직접 확인해 주세요`); continue; }
     const p = exitPlan(pos, bars), msg = p && exitMsg(pos, p, bars[bars.length - 1]);
     if (p && !p.open) delete st.pos[pos.T];
     save(st);
-    if (msg) await notify(msg);
+    if (msg) lines.push('', msg);
   }
+  await notify(lines.join('\n'));
+  // 보유 종목 소식 — 1팀 보유 소식 에이전트(뉴스·CNBC·8-K 공시·국내 증권사 리포트 + 한 줄 요약)를 팀2 종목으로 부른다
+  try {
+    await req('holdings-watch').run({ list: held.filter((x) => st.pos[x.T]).map((x) => ({ ticker: x.T, side: 'long' })), seenFile: path.join(U.paths.cacheDir, 'team2-holdings-seen.json'), board: false, publish: false, force: true });
+  } catch (err) { await notify(`⚠️ 보유 종목 소식을 모으지 못했습니다 (${String(err.message).slice(0, 100)})`); }
 }
 
 const busy = () => { try { return execFileSync('pgrep', ['-f', 'run-ondemand.sh|run-claude-job.sh|run-breakout.js|deploy/run-job.sh|checklist-watch.js']).toString().trim().length > 0; } catch (e) { return false; } };
