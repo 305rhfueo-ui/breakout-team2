@@ -20,7 +20,7 @@ const STATE = path.join(U.paths.cacheDir, 'team2-listen.json');
 const SITE1 = 'https://305rhfueo-ui.github.io/breakout-team/';
 const TK = /^[A-Z]{1,5}([.-][A-Z]{1,2})?$/;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const USAGE = '사용법\n· DOCU 심층분석 — 지우 심층분석 + 티스토리 점검 글 링크\n· DOCU 매수할게 — 개장 시가로 살지 말지 알려 드림\n· DOCU 취소 — 매수 알림 취소\n· 어사이드로 로그인했어 — 못 올린 티스토리 글 다시 올리기';
+const USAGE = '사용법\n· DOCU 심층분석 — 지우 심층분석 + 티스토리 점검 글 링크\n· DOCU 매수할게 — 개장 시가로 살지 말지 알려 드림\n· DOCU 취소 — 매수·매도 알림 끝내기 (직접 다 팔았거나 안 샀을 때)\n· 어사이드로 로그인했어 — 못 올린 티스토리 글 다시 올리기';
 
 function parse(text) {
   const s = String(text || '').trim().replace(/\s+/g, ' ');
@@ -68,7 +68,7 @@ async function buy(T, st) {
   const pivot = x.base && x.base.pivot, ref = pivot || x.price, cap = capOf(ref, x.adr), plan = c && c.plan;
   const target = nextOpenSession();
   const late = cal.prevTradingDay(target) !== x.session;
-  st.buys[T] = { T, target, cap, pivot: ref, adr: x.adr, weightPct: plan ? plan.weightPct : null, riskPct: plan ? plan.riskPct : null, signal: x.session, done: false };
+  st.buys[T] = { T, target, cap, pivot: ref, adr: x.adr, catalyst: !!x.sa, weightPct: plan ? plan.weightPct : null, riskPct: plan ? plan.riskPct : null, signal: x.session, done: false };
   save(st);
   return notify([`🛒 ${T} 매수 계획 — ${openKst(target)} 개장 (미국 ${target})`,
     `· 시가가 $${cap} 이하 → 매수`, `· 시가가 $${cap} 초과 → 오늘은 안 삼 (추격 금지)`,
@@ -94,8 +94,42 @@ async function checkOpens(st) {
       open = bar && bar.o > 0 ? bar.o : null;
     } catch (err) { open = null; }
     if (open == null) { if (e.min >= 10 * 60 + 30) { b.done = true; save(st); await notify(`⚠️ ${b.T}: 시가를 받지 못했습니다 — 직접 확인해 주세요. 시가 $${b.cap} 이하면 매수, 넘으면 보류`); } continue; }
-    b.done = true; b.open = open; save(st);
-    await notify(decide(open, b));
+    b.done = true; b.open = open;
+    if (open <= b.cap) (st.pos = st.pos || {})[b.T] = { T: b.T, signal: b.signal, entryDate: b.target, adr: b.adr, catalyst: !!b.catalyst, weightPct: b.weightPct };   // 매수 OK → 매도 알림 시작
+    save(st);
+    await notify(decide(open, b) + (open <= b.cap ? '\n· 사셨다면 매일 장 마감 뒤 종가로 손절·매도를 판단해, 팔 날에만 다음 날 아침 알려 드립니다.' : ''));
+  }
+}
+
+// 매수 뒤 매도 알림 — 모의투자와 같은 규칙(lib/paper.js step)을 그 종목 봉에 처음부터 다시 돌린다(상태를 쌓지 않아 틀어지지 않는다).
+// 판단은 그날 종가, 실행은 다음 날 시가. 팔 일이 생긴 날에만 알린다. (2026-12-07 사용자: "매수 후 손절 익절 다 종가 기준으로 다음 날 알려 줘")
+function exitPlan(pos, bars) {
+  const { newPos, step } = require('./lib/paper');
+  const i0 = bars.findIndex((b) => b.__d === pos.entryDate);
+  if (i0 < 1) return null;
+  const hi52 = Math.max(...bars.slice(Math.max(0, i0 - 252), i0).map((b) => b.h));
+  let p = newPos({ ticker: pos.T, session: pos.signal, adr: pos.adr, weightPct: pos.weightPct || 0, hi52, catalyst: pos.catalyst }, bars[i0], 'adrClose');
+  for (let k = i0; k < bars.length && p.open; k++) p = step(p, bars, k, pos.catalyst);
+  return p;
+}
+const exitMsg = (pos, p, last) => {
+  if (!p.open) return `🏁 ${pos.T} 규칙상 전부 정리됐습니다 — 매수 $${p.entry} · 최종 ${p.steps.map((x) => `${x.date} ${x.why}`).join(' → ')}. 알림을 끝냅니다.`;
+  if (!p.pending) return null;
+  const sell = p.pending.frac >= 1 ? '보유분 전부' : `보유분의 ${p.pending.frac < 0.5 ? '1/3' : '2/3'}`;
+  return [`${/손절/.test(p.pending.why) ? '🔻' : '📤'} ${pos.T} — 오늘(${last.__d}) 종가 $${last.c}`, `→ 다음 장 시가에 ${sell} 매도`, `이유: ${p.pending.why}${/손절/.test(p.pending.why) ? ` (손절선 $${p.stop})` : ''}`, `매수 $${p.entry} 대비 ${Math.round((last.c / p.entry - 1) * 1000) / 10}% · 남은 양 ${Math.round(p.left * 100)}%`].join('\n');
+};
+async function checkExits(st) {
+  const e = etNow();
+  if (!cal.isTradingDay(e.date) || e.min < 16 * 60 + 15 || st.exitDay === e.date) return;
+  st.exitDay = e.date; save(st);
+  for (const pos of Object.values(st.pos || {})) {
+    let bars = null;
+    try { const r = await req('lib/kis').dailyBars(pos.T, { pages: 3 }); bars = r.ok ? r.bars.map((b) => ({ ...b, __d: etNow(new Date(b.t)).date })).filter((b) => b.__d <= e.date) : null; } catch (err) { bars = null; }
+    if (!bars || bars[bars.length - 1].__d !== e.date) { await notify(`⚠️ ${pos.T}: 오늘 종가를 받지 못해 매도 판단을 못 했습니다 — 손절선 매수가 −${pos.adr}% 를 직접 확인해 주세요.`); continue; }
+    const p = exitPlan(pos, bars), msg = p && exitMsg(pos, p, bars[bars.length - 1]);
+    if (p && !p.open) delete st.pos[pos.T];
+    save(st);
+    if (msg) await notify(msg);
   }
 }
 
@@ -123,7 +157,7 @@ async function handle(text, st) {
   const c = parse(text);
   if (c.kind === 'usage') return notify(USAGE);
   if (c.kind === 'login') { await notify('🔁 못 올린 티스토리 글을 다시 올립니다.'); return execFile('node', [path.join(BT, 'scripts/lib/tistory.js'), 'retry'], { cwd: BT, env: process.env, timeout: 15 * 60e3 }, () => {}); }
-  if (c.kind === 'cancel') { const had = !!st.buys[c.T]; delete st.buys[c.T]; save(st); return notify(had ? `🗑 ${c.T} 매수 알림을 취소했습니다.` : `${c.T}: 걸어 둔 매수 알림이 없습니다.`); }
+  if (c.kind === 'cancel') { const had = !!(st.buys[c.T] || (st.pos || {})[c.T]); delete st.buys[c.T]; if (st.pos) delete st.pos[c.T]; save(st); return notify(had ? `🗑 ${c.T} 매수·매도 알림을 끝냈습니다.` : `${c.T}: 걸어 둔 알림이 없습니다.`); }
   if (c.kind === 'buy') return buy(c.T, st);
   queue.push(c.T);
   await notify(`🔎 ${c.T} 심층분석을 시작합니다 — 지우 분석 약 15분 + 티스토리 글${busy() || running ? ' (다른 작업이 끝나면 바로)' : ''}.`);
@@ -145,9 +179,9 @@ async function main() {
       if (!m || String(m.chat && m.chat.id) !== CHAT) continue;
       try { await handle(m.text, st); } catch (e) { U.say('ERROR', e.stack || e.message); }
     } else await sleep(5000);
-    try { await checkOpens(st); } catch (e) { U.say('ERROR', e.stack || e.message); }
+    try { await checkOpens(st); await checkExits(st); } catch (e) { U.say('ERROR', e.stack || e.message); }
   }
 }
 
-module.exports = { parse, capOf, decide, nextOpenSession };
+module.exports = { parse, capOf, decide, nextOpenSession, exitPlan, exitMsg };
 if (require.main === module) main();

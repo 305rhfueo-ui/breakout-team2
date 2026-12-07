@@ -20,4 +20,11 @@ ok('시가 상한 = 횡보 고점 × (1+ADR) · 넘으면 보류', () => {
   assert.ok(decide(89.49, b).startsWith('⛔'));
   assert.ok(decide(88, b).includes('$84.33'));
 });
+ok('매도 알림: 팔 날만 알리고 손절선을 적는다', () => {
+  const { exitMsg } = require('../scripts/listen');
+  const pos = { T: 'DOCU' }, last = { __d: '2026-12-09', c: 84.1 };
+  assert.strictEqual(exitMsg(pos, { open: true, pending: null }, last), null);
+  const m = exitMsg(pos, { open: true, entry: 88, stop: 84.33, left: 1, pending: { frac: 1, why: '손절(ADR 종가)' } }, last);
+  assert.ok(m.includes('보유분 전부') && m.includes('$84.33'));
+});
 console.log(`listen: ${pass} 통과 · ${fail} 실패`); if (fail) process.exit(1);
