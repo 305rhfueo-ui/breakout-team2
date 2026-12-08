@@ -1995,38 +1995,51 @@
   "plain": true
  },
  "IBM": {
-  "session": "2026-12-03",
-  "date": "2026-12-03",
+  "session": "2026-12-08",
+  "date": "2026-12-08",
   "grades": [
+   "B1",
    "D2",
-   "B1"
+   "D1"
   ],
-  "summary": "암호 깨질 우려로 업종이 같이 올랐다 — 회사 자체 재료는 보조",
+  "summary": "양자컴퓨터가 암호를 깰 수 있다는 걱정에 관련주가 같이 올랐다",
   "evidence": [
    {
-    "claim": "12월 3일 아마존·구글·마이크로소프트 등 8개사가 '양자컴퓨터로도 안 깨지는 암호로 서둘러 바꾸라'는 공동성명을 내자 IBM 주가가 6% 넘게 올랐다. IBM은 12월 1일 관련 보안 제품 진전을 발표했고 진단 소프트웨어와 컨설팅을 이미 팔고 있다",
+    "claim": "미국 정부 기관과 아마존·구글 등 8개 대형 기술회사가 지금 쓰는 암호가 위험할 수 있다고 함께 경고했다. 그날 아이온큐가 19%, 퀀티넘이 25% 오르는 식으로 관련주가 같이 뛰었고 아이비엠도 6% 넘게 올랐다.",
     "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
     "date": "2026-12-03",
+    "linkOk": true
+   },
+   {
+    "claim": "아이비엠이 2029년까지 암호를 새 방식으로 바꾸는 3단계 계획을 내놨다. 자기 회사 코드 4,700만 줄을 먼저 검사해 고칠 곳 3,900여 건을 찾았다고 밝혔다.",
+    "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience/",
+    "date": "2026-12-02",
+    "linkOk": true
+   },
+   {
+    "claim": "뱅크오브아메리카가 목표 주가를 280달러에서 300달러로 올렸다. 다만 2027년 이익 증가는 3.5%로, 증권가 평균 예상(약 7%)보다 낮게 봤다.",
+    "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+    "date": "2026-12-07",
     "linkOk": true
    }
   ],
   "plus": [
-   "12월 1일 새 암호 보안 제품 발표로 회사 자체 재료가 있다",
-   "최근 3개월 목표가 상향 11건, 하향 0건",
-   "최근 1개월 주가 상승률이 전체 상위 11.8%"
+   "팔 물건(암호 교체 소프트웨어·컨설팅)이 이미 있다",
+   "기술주가 밀리는 날에도 혼자 버텼다",
+   "12월 10일 투자자 행사에서 숫자가 나올 수 있다"
   ],
   "minus": [
-   "오른 이유가 주로 업종·테마여서 오래 가기 어렵다",
-   "6개월 주가 +2.3% — 중기 흐름이 약하다",
-   "올해 이익 성장 예상 7.1%, 2027년 6.7%로 낮다",
-   "직전 분기 매출 증가율이 4.7%에 그쳤다"
+   "회사가 전망을 올린 게 아니라 업종이 같이 오른 것이다",
+   "암호 교체가 매출로 얼마나 들어올지 숫자가 아직 없다",
+   "모건스탠리는 12월 7일 목표가를 240달러에서 217달러로 내렸다"
   ],
   "next": [
-   "1월 27일 실적에서 암호 수요가 매출로 확인되는지",
-   "같은 테마 주도주와 비교한 주가 힘"
+   "2026-12-10 투자자 행사에서 매출 규모를 말하는지",
+   "2027-01-27 실적에서 보안·컨설팅 수주가 늘었는지"
   ],
+  "plain": true,
   "eventDate": null,
-  "company": "기업용 소프트웨어·컨설팅·메인프레임을 파는 미국 IT 회사. 양자컴퓨팅과 양자내성 암호 사업도 한다.",
+  "company": "기업과 정부에 업무용 소프트웨어와 컨설팅, 대형 서버를 팔아 돈을 버는 회사다. 암호·보안 분야도 오래 해 왔다.",
   "history": [
    {
     "date": "2026-12-03",
@@ -2034,9 +2047,16 @@
      "D2",
      "B1"
     ]
+   },
+   {
+    "date": "2026-12-08",
+    "grades": [
+     "B1",
+     "D2",
+     "D1"
+    ]
    }
-  ],
-  "plain": true
+  ]
  },
  "TDY": {
   "session": "2026-12-03",
@@ -2711,6 +2731,162 @@
      "C",
      "D1"
     ]
+   }
+  ]
+ },
+ "NDAQ": {
+  "session": "2026-12-08",
+  "date": "2026-12-08",
+  "grades": [
+   "B1",
+   "D1"
+  ],
+  "summary": "거래 시간을 하루 23시간으로 늘려 밤에도 주식을 사고팔 수 있게 됐다",
+  "evidence": [
+   {
+    "claim": "나스닥과 뉴욕증권거래소 아카가 하루 23시간·주 5일 거래를 시작했다. 밤 9시부터 새벽 4시까지 거래 시간이 새로 생겼다.",
+    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "date": "2026-12-06",
+    "linkOk": true
+   },
+   {
+    "claim": "알비시캐피털이 목표 주가를 108달러에서 130달러로 올렸다. 같은 날 뱅크오브아메리카도 135달러에서 160달러로 올렸다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-nasdaq-120222165.html",
+    "date": "2026-12-08",
+    "linkOk": false
+   },
+   {
+    "claim": "앤스로픽이 12월 21일 나스닥100 지수에 들어간다. 지수를 따라가는 펀드가 사야 하는 돈이 약 60억~127억 달러로 추정된다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-joins-nasdaq-100-record-154935727.html",
+    "date": "2026-12-04",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "지난 분기 매출이 1년 전보다 21% 늘었다",
+   "최근 네 분기 모두 증권가 예상을 넘었다",
+   "지수 편입과 야간 거래로 거래량이 늘 자리다"
+  ],
+  "minus": [
+   "거래 시간 연장이 매출을 얼마나 늘릴지 숫자가 없다",
+   "목표가만 올랐을 뿐 이익 전망치는 한 달째 그대로다",
+   "12월 4일 상장 규정 위반으로 800만 달러 과징금을 받았다"
+  ],
+  "next": [
+   "2027-01-28 실적에서 야간 거래량과 거래 수수료",
+   "2026-12-21 앤스로픽 편입 뒤 거래량이 유지되는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "나스닥 주식시장을 운영해 상장·거래 수수료를 받고, 금융회사에 거래·감시용 소프트웨어를 파는 회사다.",
+  "history": [
+   {
+    "date": "2026-12-08",
+    "grades": [
+     "B1",
+     "D1"
+    ]
+   }
+  ]
+ },
+ "H": {
+  "session": "2026-12-08",
+  "date": "2026-12-08",
+  "grades": [
+   "D1"
+  ],
+  "summary": "증권사들이 목표 주가를 잇따라 올렸다",
+  "evidence": [
+   {
+    "claim": "트루이스트가 목표 주가를 198달러에서 205달러로 올렸다. 12월 8일에는 제이피모건도 206달러에서 222달러로 올렸다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/truist-raises-price-target-hyatt-120500520.html",
+    "date": "2026-12-01",
+    "linkOk": false
+   },
+   {
+    "claim": "10월 29일 3분기 실적에서 객실 하나가 버는 돈이 1년 전보다 7.2% 늘었고, 호텔 주인에게 받는 수수료는 15.2% 늘었다.",
+    "url": "https://www.franchising.com/news/20261029_hyatt_reports_third_quarter_2026_results.html",
+    "date": "2026-10-29",
+    "linkOk": true
+   },
+   {
+    "claim": "같은 날 올해 객실 수익 증가율 목표를 3.5~4.5%에서 5~5.5%로 올렸다. 증권가 평균 예상(4.7%)보다 높지만 격차는 크지 않다.",
+    "url": "https://skift.com/2026/10/29/hyatt-raises-outlook-but-its-all-inclusives-lag/",
+    "date": "2026-10-29",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "최근 네 분기 모두 증권가 예상을 넘었다",
+   "호텔을 팔고 수수료로 버는 구조로 바꾸는 중이다",
+   "미국 쪽 객실 수익이 8.2% 늘어 가장 좋았다"
+  ],
+  "minus": [
+   "회사 새 발표가 아니라 증권사 의견뿐이다 — 단독으로는 약한 재료다",
+   "이번 4분기 주당 이익 예상은 1년 전보다 29% 낮다",
+   "올인클루시브 리조트는 칸쿤 수요가 10% 넘게 빠졌다"
+  ],
+  "next": [
+   "2027-02-11 실적에서 올해 목표를 채웠는지",
+   "객실 수익 증가율이 5%대를 지키는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "하얏트 — 전 세계에서 호텔 브랜드를 운영한다. 호텔을 직접 갖기보다 주인에게 브랜드와 운영을 빌려주고 수수료를 받아 돈을 번다.",
+  "history": [
+   {
+    "date": "2026-12-08",
+    "grades": [
+     "D1"
+    ]
+   }
+  ]
+ },
+ "OC": {
+  "session": "2026-12-08",
+  "date": "2026-12-08",
+  "grades": [],
+  "summary": "근거 없음 (열리는 원문 없음)",
+  "evidence": [
+   {
+    "claim": "행동주의 펀드 앤코라가 단열·문 사업을 팔아 지붕 회사로만 남거나 회사 전체를 팔라고 요구했다. 적정 주가를 175~200달러로 제시했다(발표 직전 123달러).",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ancora-releases-presentation-highlighting-opportunity-192000350.html",
+    "date": "2026-12-08",
+    "linkOk": false
+   },
+   {
+    "claim": "이 요구가 나온 날 주가가 10% 올랐다. 앤코라는 지붕 사업만으로 약 140억 달러, 지금 회사 전체 값어치와 비슷하다고 봤다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-soars-10-activist-205536091.html",
+    "date": "2026-12-08",
+    "linkOk": false
+   },
+   {
+    "claim": "앞서 12월 3일 분기 배당을 주당 0.83달러로 5% 올렸다. 13년 연속 배당을 늘렸다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-announces-quarterly-dividend-213000246.html",
+    "date": "2026-12-03",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "지붕 사업은 100원 팔아 30원 남기는 알짜다",
+   "13년 연속 배당을 올리고 있다"
+  ],
+  "minus": [
+   "회사가 요구를 받아들일지 아직 답이 없다 — 불발되면 되돌릴 수 있다",
+   "지난 분기 이익과 매출이 증권가 예상에 못 미쳤다",
+   "올해 이익 예상치가 한 달 새 19% 깎였다"
+  ],
+  "next": [
+   "회사·이사회의 공식 답변",
+   "2027-02-24 실적에서 실제 숫자 회복 여부"
+  ],
+  "plain": true,
+  "eventDate": "2026-12-08",
+  "company": "오웬스코닝 — 집과 건물에 쓰는 지붕재와 단열재, 문을 만들어 파는 회사다.",
+  "history": [
+   {
+    "date": "2026-12-08",
+    "grades": []
    }
   ]
  }

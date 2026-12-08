@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T23:07:04.296Z",
- "session": "2026-12-07",
+ "updated": "2026-12-08T23:20:18.101Z",
+ "session": "2026-12-08",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 86.68000030517578,
-    "lastDate": "2026-12-07",
+    "last": 89.1500015258789,
+    "lastDate": "2026-12-08",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -63,10 +63,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 177.83999633789062,
-    "lastDate": "2026-12-07",
-    "retPct": 9.1,
-    "acctPct": 1.184
+    "last": 181.4600067138672,
+    "lastDate": "2026-12-08",
+    "retPct": 11.33,
+    "acctPct": 1.472
    },
    {
     "ticker": "NPK",
@@ -83,7 +83,10 @@
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": null,
+    "pending": {
+     "frac": 1,
+     "why": "손절(ADR 종가)"
+    },
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -91,10 +94,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 160.1999969482422,
-    "lastDate": "2026-12-07",
-    "retPct": -2.05,
-    "acctPct": -0.285
+    "last": 155.8699951171875,
+    "lastDate": "2026-12-08",
+    "retPct": -4.7,
+    "acctPct": -0.653
    },
    {
     "ticker": "LYV",
@@ -105,16 +108,21 @@
     "adr": 2.916228662772975,
     "stop": 184.06,
     "hi": 193.92999267578125,
-    "left": 1,
-    "steps": [],
+    "left": 0.666667,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "신고가 · 상단 아래 마감 → 1/3",
+      "frac": 0.3333,
+      "px": 190.92999267578125,
+      "retPct": 0.71
+     }
+    ],
     "s1": true,
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": {
-     "frac": 0.3333333333333333,
-     "why": "신고가 · 상단 아래 마감 → 1/3"
-    },
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -122,10 +130,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 191.3699951171875,
-    "lastDate": "2026-12-07",
-    "retPct": 0.94,
-    "acctPct": 0.161
+    "last": 192.35000610351562,
+    "lastDate": "2026-12-08",
+    "retPct": 1.21,
+    "acctPct": 0.206
    },
    {
     "ticker": "EXPD",
@@ -150,10 +158,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 207.55999755859375,
-    "lastDate": "2026-12-07",
-    "retPct": 1.09,
-    "acctPct": 0.176
+    "last": 205.7100067138672,
+    "lastDate": "2026-12-08",
+    "retPct": 0.19,
+    "acctPct": 0.031
    },
    {
     "ticker": "SO",
@@ -178,10 +186,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 95.5199966430664,
-    "lastDate": "2026-12-07",
-    "retPct": -0.16,
-    "acctPct": -0.039
+    "last": 95.30999755859375,
+    "lastDate": "2026-12-08",
+    "retPct": -0.38,
+    "acctPct": -0.094
    },
    {
     "ticker": "PWR",
@@ -192,16 +200,21 @@
     "adr": 5.448403770730705,
     "stop": 650.01,
     "hi": 788.75,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 628.989990234375,
+      "retPct": -8.51
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -209,10 +222,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 622.6900024414062,
-    "lastDate": "2026-12-07",
-    "retPct": -9.42,
-    "acctPct": -0.867
+    "exitDate": "2026-12-08",
+    "last": 621.0499877929688,
+    "lastDate": "2026-12-08",
+    "retPct": -8.51,
+    "acctPct": -0.783
    },
    {
     "ticker": "CRWD",
@@ -223,16 +237,21 @@
     "adr": 6.613095761098683,
     "stop": 253.06,
     "hi": 286.989990234375,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 247.69000244140625,
+      "retPct": -8.59
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -240,10 +259,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 245.47000122070312,
-    "lastDate": "2026-12-07",
-    "retPct": -9.41,
-    "acctPct": -0.715
+    "exitDate": "2026-12-08",
+    "last": 257.2300109863281,
+    "lastDate": "2026-12-08",
+    "retPct": -8.59,
+    "acctPct": -0.653
    },
    {
     "ticker": "NOC",
@@ -254,16 +274,21 @@
     "adr": 2.600232556431777,
     "stop": 578.55,
     "hi": 774,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 573.0700073242188,
+      "retPct": -3.52
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -271,10 +296,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 575.0900268554688,
-    "lastDate": "2026-12-07",
-    "retPct": -3.18,
-    "acctPct": -0.611
+    "exitDate": "2026-12-08",
+    "last": 573.8499755859375,
+    "lastDate": "2026-12-08",
+    "retPct": -3.52,
+    "acctPct": -0.677
    },
    {
     "ticker": "CR",
@@ -299,10 +325,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 222.97000122070312,
-    "lastDate": "2026-12-07",
-    "retPct": -2.17,
-    "acctPct": -0.319
+    "last": 223.11000061035156,
+    "lastDate": "2026-12-08",
+    "retPct": -2.11,
+    "acctPct": -0.31
    },
    {
     "ticker": "TDY",
@@ -313,16 +339,21 @@
     "adr": 3.054865216993705,
     "stop": 658.92,
     "hi": 697.6699829101562,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 654.260009765625,
+      "retPct": -3.74
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -330,10 +361,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 649.6099853515625,
-    "lastDate": "2026-12-07",
-    "retPct": -4.42,
-    "acctPct": -0.726
+    "exitDate": "2026-12-08",
+    "last": 657.3099975585938,
+    "lastDate": "2026-12-08",
+    "retPct": -3.74,
+    "acctPct": -0.613
    },
    {
     "ticker": "BDC",
@@ -344,16 +376,21 @@
     "adr": 4.907853739128485,
     "stop": 105.94,
     "hi": 159.99000549316406,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-08",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 104.69999694824219,
+      "retPct": -6.02
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -361,10 +398,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 103.47000122070312,
-    "lastDate": "2026-12-07",
-    "retPct": -7.13,
-    "acctPct": -0.727
+    "exitDate": "2026-12-08",
+    "last": 104.27999877929688,
+    "lastDate": "2026-12-08",
+    "retPct": -6.02,
+    "acctPct": -0.614
    },
    {
     "ticker": "GATX",
@@ -389,19 +427,19 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 194.08999633789062,
-    "lastDate": "2026-12-07",
-    "retPct": -1.2,
-    "acctPct": -0.232
+    "last": 191.4600067138672,
+    "lastDate": "2026-12-08",
+    "retPct": -2.54,
+    "acctPct": -0.49
    },
    {
     "ticker": "DOCU",
     "signal": "2026-12-04",
     "entryDate": "2026-12-07",
-    "entry": 89.39,
+    "entry": 89.74,
     "weightPct": 12,
     "adr": 4.169726444123292,
-    "stop": 85.66,
+    "stop": 86,
     "hi": 93.33999633789062,
     "left": 1,
     "steps": [],
@@ -418,10 +456,39 @@
     ],
     "star": true,
     "riskPct": 0.5,
-    "last": 87.95999908447266,
-    "lastDate": "2026-12-07",
-    "retPct": -1.6,
-    "acctPct": -0.192
+    "last": 88.76000213623047,
+    "lastDate": "2026-12-08",
+    "retPct": -1.09,
+    "acctPct": -0.131
+   },
+   {
+    "ticker": "PAYC",
+    "signal": "2026-12-04",
+    "entryDate": "2026-12-07",
+    "entry": 260.5,
+    "weightPct": 14.2,
+    "adr": 3.529356106740409,
+    "stop": 251.31,
+    "hi": 275.2200012207031,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "rs",
+     "cat"
+    ],
+    "star": true,
+    "riskPct": 0.5,
+    "last": 261.9800109863281,
+    "lastDate": "2026-12-08",
+    "retPct": 0.57,
+    "acctPct": 0.081
    }
   ],
   "skipped": [
@@ -498,16 +565,6 @@
     "why": "시장 빨간불 · 관망"
    },
    {
-    "ticker": "PAYC",
-    "session": "2026-12-04",
-    "star": true,
-    "agent": [
-     "rs",
-     "cat"
-    ],
-    "why": "자리 없음 (위험 합계 5.99%)"
-   },
-   {
     "ticker": "RBRK",
     "session": "2026-12-04",
     "star": false,
@@ -518,55 +575,55 @@
    }
   ],
   "total": {
-   "n": 14,
-   "open": 13,
-   "closed": 1,
+   "n": 15,
+   "open": 9,
+   "closed": 6,
    "win": 0,
-   "acctPct": -3.32,
+   "acctPct": -3.36,
    "stopRate": 100
   },
   "rs": {
-   "n": 1,
-   "open": 1,
+   "n": 2,
+   "open": 2,
    "closed": 0,
    "win": null,
-   "acctPct": -0.19,
+   "acctPct": -0.05,
    "stopRate": null
   },
   "cat": {
-   "n": 14,
-   "open": 13,
-   "closed": 1,
+   "n": 15,
+   "open": 9,
+   "closed": 6,
    "win": 0,
-   "acctPct": -3.32,
+   "acctPct": -3.36,
    "stopRate": 100
   },
   "star": {
-   "n": 1,
-   "open": 1,
+   "n": 2,
+   "open": 2,
    "closed": 0,
    "win": null,
-   "acctPct": -0.19,
+   "acctPct": -0.05,
    "stopRate": null
   },
-  "openRisk": 5.99
+  "openRisk": 3.98
  },
  "cmp": {
   "adrIntraday": {
    "n": 15,
-   "open": 8,
-   "closed": 7,
+   "open": 7,
+   "closed": 8,
    "win": 0,
-   "acctPct": -2.87,
+   "acctPct": -2.75,
    "stopRate": 100
   },
   "lod": {
-   "n": 10,
+   "n": 14,
    "open": 10,
-   "closed": 0,
-   "win": null,
-   "acctPct": -1.4,
-   "stopRate": null
+   "closed": 4,
+   "win": 0,
+   "acctPct": -2.84,
+   "stopRate": 100
   }
  },
  "chief": {
@@ -574,7 +631,7 @@
   "open": 2,
   "closed": 0,
   "win": null,
-  "acctPct": -0.32,
+  "acctPct": -0.75,
   "stopRate": null
  }
 }

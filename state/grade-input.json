@@ -1,173 +1,173 @@
 {
- "session": "2026-12-07",
+ "session": "2026-12-08",
  "rubric": "docs/catalysts-v3.md",
  "items": [
   {
-   "ticker": "MMSI",
+   "ticker": "IBM",
    "why": "new",
-   "session": "2026-12-07",
-   "sector": "Healthcare",
-   "industry": "Medical Instruments & Supplies",
-   "price": 91.09,
+   "session": "2026-12-08",
+   "sector": "Technology",
+   "industry": "Information Technology Services",
+   "price": 286.19,
    "ret": {
-    "m1": 4.43,
-    "m3": 5.48,
-    "m6": 34.59
+    "m1": 17.09,
+    "m3": 15.69,
+    "m6": 10.63
    },
    "rsTop": {
-    "m1": 26.2,
-    "m3": 36.1,
-    "m6": 11.3
+    "m1": 2.9,
+    "m3": 15.9,
+    "m6": 34.9
    },
    "quarters": [
     {
      "end": "2026-09-30",
-     "revenue": 416244000,
-     "profit": 58763000,
-     "margin": 14.1,
+     "revenue": 17103000000,
+     "profit": 2497000000,
+     "margin": 14.6,
      "yoy": {
-      "revenue": 8.4,
-      "profit": 37.9,
-      "netIncome": 52.4,
+      "revenue": 4.7,
+      "profit": 2.8,
+      "netIncome": 25.6,
       "priorEnd": "2025-09-30"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     },
     {
      "end": "2026-06-30",
-     "revenue": 418843000,
-     "profit": 60403000,
+     "revenue": 17162000000,
+     "profit": 2479000000,
      "margin": 14.4,
      "yoy": {
-      "revenue": 9.5,
-      "profit": 28.8,
-      "netIncome": 19.1,
+      "revenue": 1.1,
+      "profit": -4.5,
+      "netIncome": -1.3,
       "priorEnd": "2025-06-30"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     },
     {
      "end": "2026-03-31",
-     "revenue": 381877000,
-     "profit": 44157000,
-     "margin": 11.6,
+     "revenue": 15917000000,
+     "profit": 1387000000,
+     "margin": 8.7,
      "yoy": {
-      "revenue": 7.5,
-      "profit": 7.6,
-      "netIncome": 36,
+      "revenue": 9.5,
+      "profit": 19.8,
+      "netIncome": 15.3,
       "priorEnd": "2025-03-31"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     },
     {
      "end": "2025-12-31",
-     "revenue": 393936000,
-     "profit": 54195000,
-     "margin": 13.8,
+     "revenue": 19686000000,
+     "profit": 4143000000,
+     "margin": 21,
      "yoy": {
-      "revenue": 10.9,
-      "profit": 48.2,
-      "netIncome": 36,
+      "revenue": 12.1,
+      "profit": 25.3,
+      "netIncome": 92.2,
       "priorEnd": "2024-12-31"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     },
     {
      "end": "2025-09-30",
-     "revenue": 384157000,
-     "profit": 42612000,
-     "margin": 11.1,
+     "revenue": 16331000000,
+     "profit": 2430000000,
+     "margin": 14.9,
      "yoy": {
-      "revenue": 13,
-      "profit": 14.4,
-      "netIncome": -2.4,
+      "revenue": 9.1,
+      "profit": 403,
+      "netIncome": 628.5,
       "priorEnd": "2024-09-30"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     },
     {
      "end": "2025-06-30",
-     "revenue": 382462000,
-     "profit": 46880000,
-     "margin": 12.3,
+     "revenue": 16977000000,
+     "profit": 2597000000,
+     "margin": 15.3,
      "yoy": {
-      "revenue": 13.2,
-      "profit": 2,
-      "netIncome": -8.8,
+      "revenue": 7.7,
+      "profit": 17,
+      "netIncome": 19.6,
       "priorEnd": "2024-06-30"
      },
-     "label": "영업이익"
+     "label": "세전이익"
     }
    ],
    "quartersNote": null,
    "estimates": {
-    "ticker": "MMSI",
-    "url": "https://finance.yahoo.com/quote/MMSI/analysis/",
-    "fetchedAt": "2026-12-08",
+    "ticker": "IBM",
+    "url": "https://finance.yahoo.com/quote/IBM/analysis/",
+    "fetchedAt": "2026-12-09",
     "source": "Yahoo Finance",
     "periods": [
      {
       "period": "0q",
       "endDate": "2026-12-31",
-      "eps": 1.1,
-      "epsLow": 1.09,
-      "epsHigh": 1.12,
-      "epsYearAgo": 1.04,
-      "epsAnalysts": 11,
-      "epsGrowth": 6.2,
+      "eps": 4.63,
+      "epsLow": 4.5,
+      "epsHigh": 4.78,
+      "epsYearAgo": 4.52,
+      "epsAnalysts": 20,
+      "epsGrowth": 2.4,
       "epsCur": "USD",
-      "rev": 422404200,
-      "revAnalysts": 12,
-      "revYearAgo": 393936000,
-      "revGrowth": 7.2,
+      "rev": 20384499300,
+      "revAnalysts": 18,
+      "revYearAgo": 19686000000,
+      "revGrowth": 3.6,
       "revCur": "USD"
      },
      {
       "period": "+1q",
       "endDate": "2027-03-31",
-      "eps": 1.02,
-      "epsLow": 0.99,
-      "epsHigh": 1.05,
-      "epsYearAgo": 0.94,
-      "epsAnalysts": 9,
-      "epsGrowth": 9,
+      "eps": 2.15,
+      "epsLow": 1.87,
+      "epsHigh": 2.47,
+      "epsYearAgo": 1.91,
+      "epsAnalysts": 16,
+      "epsGrowth": 12.4,
       "epsCur": "USD",
-      "rev": 409470220,
-      "revAnalysts": 8,
-      "revYearAgo": 381877000,
-      "revGrowth": 7.2,
+      "rev": 16539599190,
+      "revAnalysts": 13,
+      "revYearAgo": 15917000000,
+      "revGrowth": 3.9,
       "revCur": "USD"
      },
      {
       "period": "0y",
       "endDate": "2026-12-31",
-      "eps": 4.35,
-      "epsLow": 4.34,
-      "epsHigh": 4.37,
-      "epsYearAgo": 3.83,
-      "epsAnalysts": 11,
-      "epsGrowth": 13.7,
+      "eps": 12.42,
+      "epsLow": 12.16,
+      "epsHigh": 12.57,
+      "epsYearAgo": 11.59,
+      "epsAnalysts": 25,
+      "epsGrowth": 7.1,
       "epsCur": "USD",
-      "rev": 1639343220,
-      "revAnalysts": 12,
-      "revYearAgo": 1515906000,
-      "revGrowth": 8.1,
+      "rev": 70544402680,
+      "revAnalysts": 24,
+      "revYearAgo": 67535000000,
+      "revGrowth": 4.5,
       "revCur": "USD"
      },
      {
       "period": "+1y",
       "endDate": "2027-12-31",
-      "eps": 4.67,
-      "epsLow": 4.51,
-      "epsHigh": 4.82,
-      "epsYearAgo": 4.35,
-      "epsAnalysts": 11,
-      "epsGrowth": 7.3,
+      "eps": 13.24,
+      "epsLow": 12.3,
+      "epsHigh": 13.67,
+      "epsYearAgo": 12.42,
+      "epsAnalysts": 25,
+      "epsGrowth": 6.7,
       "epsCur": "USD",
-      "rev": 1740200580,
-      "revAnalysts": 12,
-      "revYearAgo": 1639343220,
-      "revGrowth": 6.2,
+      "rev": 73230816380,
+      "revAnalysts": 24,
+      "revYearAgo": 70544402680,
+      "revGrowth": 3.8,
       "revCur": "USD"
      }
     ],
@@ -176,13 +176,13 @@
       "period": "0q",
       "endDate": "2026-12-31",
       "cur": "USD",
-      "now": 1.1,
-      "d7": -0.1,
-      "d30": -2.7,
-      "d90": -2.7,
-      "ago90": 1.13,
+      "now": 4.63,
+      "d7": 0.1,
+      "d30": 0.1,
+      "d90": 0.6,
+      "ago90": 4.6,
       "up7": 0,
-      "up30": 0,
+      "up30": 7,
       "down7": 1,
       "down30": 8
      },
@@ -190,72 +190,601 @@
       "period": "+1q",
       "endDate": "2027-03-31",
       "cur": "USD",
-      "now": 1.02,
+      "now": 2.15,
       "d7": 0,
-      "d30": 0.9,
-      "d90": 0.9,
-      "ago90": 1.02,
-      "up7": 3,
-      "up30": 3,
-      "down7": 1,
-      "down30": 1
+      "d30": 0,
+      "d90": 0.4,
+      "ago90": 2.14,
+      "up7": 5,
+      "up30": 5,
+      "down7": 6,
+      "down30": 5
      },
      {
       "period": "0y",
       "endDate": "2026-12-31",
       "cur": "USD",
-      "now": 4.35,
+      "now": 12.42,
       "d7": 0,
-      "d30": 1.2,
-      "d90": 1.2,
-      "ago90": 4.3,
+      "d30": 0,
+      "d90": 0.8,
+      "ago90": 12.32,
       "up7": 1,
-      "up30": 9,
+      "up30": 18,
       "down7": 0,
-      "down30": 0
+      "down30": 4
      },
      {
       "period": "+1y",
       "endDate": "2027-12-31",
       "cur": "USD",
-      "now": 4.67,
+      "now": 13.24,
       "d7": 0,
-      "d30": 1.3,
-      "d90": 1.3,
-      "ago90": 4.61,
+      "d30": 0.1,
+      "d90": 0.6,
+      "ago90": 13.16,
       "up7": 1,
-      "up30": 8,
+      "up30": 17,
       "down7": 0,
-      "down30": 1
+      "down30": 5
      }
     ],
     "surprises": [
      {
       "quarter": "2026-09-30",
-      "actual": 1.12,
-      "estimate": 1.04,
-      "surprisePct": 7.8,
+      "actual": 2.95,
+      "estimate": 2.87,
+      "surprisePct": 2.7,
       "cur": "USD"
      },
      {
       "quarter": "2026-06-30",
-      "actual": 1.19,
-      "estimate": 0.96,
-      "surprisePct": 24,
+      "actual": 2.93,
+      "estimate": 2.93,
+      "surprisePct": -0.1,
       "cur": "USD"
      },
      {
       "quarter": "2026-03-31",
-      "actual": 0.94,
-      "estimate": 0.83,
-      "surprisePct": 12.8,
+      "actual": 1.91,
+      "estimate": 1.81,
+      "surprisePct": 5.5,
       "cur": "USD"
      },
      {
       "quarter": "2025-12-31",
+      "actual": 4.52,
+      "estimate": 4.29,
+      "surprisePct": 5.3,
+      "cur": "USD"
+     }
+    ],
+    "beats": 3,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 0,
+     "initiations": 2,
+     "ptRaised": 12,
+     "ptLowered": 1,
+     "total": 17,
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "firm": "RBC Capital",
+       "action": "main",
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Raises",
+       "pt": 300,
+       "ptPrior": 270
+      },
+      {
+       "date": "2026-12-07",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Lowers",
+       "pt": 217,
+       "ptPrior": 240
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Wedbush",
+       "action": "init",
+       "from": null,
+       "to": "Outperform",
+       "ptAction": "Announces",
+       "pt": 276,
+       "ptPrior": null
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "Jefferies",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 280,
+       "ptPrior": 270
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "UBS",
+       "action": "main",
+       "from": "Neutral",
+       "to": "Neutral",
+       "ptAction": "Raises",
+       "pt": 243,
+       "ptPrior": 236
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "Citigroup",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 280,
+       "ptPrior": 245
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Raises",
+       "pt": 240,
+       "ptPrior": 238
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "BMO Capital",
+       "action": "main",
+       "from": "Market Perform",
+       "to": "Market Perform",
+       "ptAction": "Raises",
+       "pt": 265,
+       "ptPrior": 230
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "Barclays",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 277,
+       "ptPrior": 262
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "RBC Capital",
+       "action": "reit",
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Maintains",
+       "pt": 270,
+       "ptPrior": 270
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-01-27",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "TIKR",
+     "title": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-soars-6-encryption-overhaul-195042369.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "IBM Seen Detailing Quantum Strategy, Commercial Opportunity, RBC Says",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ibm-seen-detailing-quantum-strategy-161201022.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "TheStreet",
+     "title": "IBM's CEO has a blunt warning about your passwords and wallets",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ibms-ceo-blunt-warning-passwords-161039553.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+     "url": "https://www.nasdaq.com/articles/palantir-vs-ibm-heres-ai-software-stock-i-think-better-set-2027",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/international-business-machines-vs-servicenow-which-tech-stock-better-buy-2027",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
+     "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Final Trade: CAT, HOOD, IBM, NDAQ",
+     "url": "https://www.cnbc.com/video/2026/12/07/final-trade-cat-hood-ibm-ndaq.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-06",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
+     "url": "https://www.nasdaq.com/articles/1-reason-ibm-could-be-best-quantum-computing-stock-buy-2027",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-05",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "The Best Stock for the Quantum Encryption Scare Might Be 115 Years Old",
+     "url": "https://www.nasdaq.com/articles/best-stock-quantum-encryption-scare-might-be-115-years-old",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "IBM Stock Just Gained 8% or More in a Day for Only the 27th Time Since 1962. History Says What Followed the Other 26.",
+     "url": "https://www.nasdaq.com/articles/ibm-stock-just-gained-8-or-more-day-only-27th-time-1962-history-says-what-followed-other",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "IBM (IBM) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "url": "https://www.nasdaq.com/articles/ibm-ibm-registers-bigger-fall-market-important-facts-note-0",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "IBM (IBM) Surges 8.7%: Is This an Indication of Further Gains?",
+     "url": "https://www.nasdaq.com/articles/ibm-ibm-surges-87-indication-further-gains",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "BNK Invest",
+     "title": "International Business Machines Reaches Analyst Target Price",
+     "url": "https://www.nasdaq.com/articles/international-business-machines-reaches-analyst-target-price",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Watch CNBC's full interview with IBM CEO Arvind Krishna",
+     "url": "https://www.cnbc.com/video/2026/12/04/watch-cnbcs-full-interview-with-ibm-ceo-arvind-krishna.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption",
+     "url": "https://www.cnbc.com/video/2026/12/04/ibm-ceo-krishna-ai-is-discovering-new-math-techniques-that-quantum-could-use-to-break-encryption.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-03",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
+     "url": "https://www.nasdaq.com/articles/ibm-vs-ionq-which-quantum-stock-better-buy-during-encryption-scare",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-03",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?",
+     "url": "https://www.nasdaq.com/articles/ibm-aims-plug-cloud-vulnerabilities-reason-bet-stock",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-03",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+     "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-19",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 재무제표·첨부",
+     "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465926130189/tm2630132d1_8k.htm",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "ticker": "NDAQ",
+   "why": "new",
+   "session": "2026-12-08",
+   "sector": "Financial Services",
+   "industry": "Financial Data & Stock Exchanges",
+   "price": 116.02,
+   "ret": {
+    "m1": 7.23,
+    "m3": 27.05,
+    "m6": 40.16
+   },
+   "rsTop": {
+    "m1": 10.2,
+    "m3": 5.1,
+    "m6": 9.5
+   },
+   "quarters": [
+    {
+     "end": "2026-09-30",
+     "revenue": 2393000000,
+     "profit": 732000000,
+     "margin": 30.6,
+     "yoy": {
+      "revenue": 20.9,
+      "profit": 24.9,
+      "netIncome": 27.7,
+      "priorEnd": "2025-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 2532000000,
+     "profit": 712000000,
+     "margin": 28.1,
+     "yoy": {
+      "revenue": 20.5,
+      "profit": 25.4,
+      "netIncome": 12.2,
+      "priorEnd": "2025-06-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 2137000000,
+     "profit": 657000000,
+     "margin": 30.7,
+     "yoy": {
+      "revenue": 2,
+      "profit": 20.1,
+      "netIncome": 31.4,
+      "priorEnd": "2025-03-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 2087000000,
+     "profit": 629000000,
+     "margin": 30.1,
+     "yoy": {
+      "revenue": 2.8,
+      "profit": 21.7,
+      "netIncome": 45.9,
+      "priorEnd": "2024-12-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 1979000000,
+     "profit": 586000000,
+     "margin": 29.6,
+     "yoy": {
+      "revenue": 4,
+      "profit": 30.8,
+      "netIncome": 38.2,
+      "priorEnd": "2024-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 2101000000,
+     "profit": 568000000,
+     "margin": 27,
+     "yoy": {
+      "revenue": 17.2,
+      "profit": 34.3,
+      "netIncome": 103.6,
+      "priorEnd": "2024-06-30"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "NDAQ",
+    "url": "https://finance.yahoo.com/quote/NDAQ/analysis/",
+    "fetchedAt": "2026-12-09",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "eps": 1.07,
+      "epsLow": 1.01,
+      "epsHigh": 1.11,
+      "epsYearAgo": 0.96,
+      "epsAnalysts": 15,
+      "epsGrowth": 11.9,
+      "epsCur": "USD",
+      "rev": 1536768300,
+      "revAnalysts": 10,
+      "revYearAgo": 1392000000,
+      "revGrowth": 10.4,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "eps": 1.12,
+      "epsLow": 1.06,
+      "epsHigh": 1.18,
+      "epsYearAgo": 0.96,
+      "epsAnalysts": 13,
+      "epsGrowth": 16.7,
+      "epsCur": "USD",
+      "rev": 1555424830,
+      "revAnalysts": 6,
+      "revYearAgo": 1407000000,
+      "revGrowth": 10.6,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "eps": 4.14,
+      "epsLow": 4.08,
+      "epsHigh": 4.18,
+      "epsYearAgo": 3.48,
+      "epsAnalysts": 17,
+      "epsGrowth": 19.1,
+      "epsCur": "USD",
+      "rev": 5923540920,
+      "revAnalysts": 14,
+      "revYearAgo": 5249000000,
+      "revGrowth": 12.9,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "eps": 4.75,
+      "epsLow": 4.55,
+      "epsHigh": 5.04,
+      "epsYearAgo": 4.14,
+      "epsAnalysts": 17,
+      "epsGrowth": 14.6,
+      "epsCur": "USD",
+      "rev": 6460234020,
+      "revAnalysts": 14,
+      "revYearAgo": 5923540920,
+      "revGrowth": 9.1,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 1.07,
+      "d7": 0,
+      "d30": 0,
+      "d90": -0.9,
+      "ago90": 1.08,
+      "up7": 1,
+      "up30": 7,
+      "down7": 0,
+      "down30": 5
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "cur": "USD",
+      "now": 1.12,
+      "d7": -0.1,
+      "d30": -0.1,
+      "d90": 1.4,
+      "ago90": 1.1,
+      "up7": 5,
+      "up30": 6,
+      "down7": 2,
+      "down30": 4
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 4.14,
+      "d7": 0,
+      "d30": 0,
+      "d90": 0.2,
+      "ago90": 4.14,
+      "up7": 1,
+      "up30": 13,
+      "down7": 0,
+      "down30": 2
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "cur": "USD",
+      "now": 4.75,
+      "d7": 0,
+      "d30": 0,
+      "d90": 1.5,
+      "ago90": 4.68,
+      "up7": 1,
+      "up30": 14,
+      "down7": 0,
+      "down30": 2
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-09-30",
       "actual": 1.04,
-      "estimate": 0.95,
-      "surprisePct": 9,
+      "estimate": 1.02,
+      "surprisePct": 2.3,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-06-30",
+      "actual": 1.07,
+      "estimate": 0.98,
+      "surprisePct": 8.7,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-03-31",
+      "actual": 0.96,
+      "estimate": 0.93,
+      "surprisePct": 2.8,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2025-12-31",
+      "actual": 0.96,
+      "estimate": 0.92,
+      "surprisePct": 4.8,
       "cur": "USD"
      }
     ],
@@ -264,29 +793,656 @@
      "upgrades": 0,
      "downgrades": 0,
      "initiations": 1,
-     "ptRaised": 5,
-     "ptLowered": 0,
-     "total": 8,
+     "ptRaised": 7,
+     "ptLowered": 3,
+     "total": 11,
      "recent": [
       {
-       "date": "2026-11-12",
-       "firm": "Freedom Capital Markets",
+       "date": "2026-12-08",
+       "firm": "RBC Capital",
        "action": "main",
-       "from": "Hold",
-       "to": "Hold",
-       "ptAction": "Maintains",
-       "pt": 90,
-       "ptPrior": 90
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Raises",
+       "pt": 130,
+       "ptPrior": 108
       },
       {
-       "date": "2026-10-31",
-       "firm": "Canaccord Genuity",
+       "date": "2026-10-23",
+       "firm": "Goldman Sachs",
        "action": "main",
        "from": "Buy",
        "to": "Buy",
        "ptAction": "Raises",
+       "pt": 120,
+       "ptPrior": 109
+      },
+      {
+       "date": "2026-10-23",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 132,
+       "ptPrior": 118
+      },
+      {
+       "date": "2026-10-23",
+       "firm": "JP Morgan",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 122,
+       "ptPrior": 120
+      },
+      {
+       "date": "2026-10-23",
+       "firm": "Wells Fargo",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Raises",
+       "pt": 111,
+       "ptPrior": 100
+      },
+      {
+       "date": "2026-10-23",
+       "firm": "Barclays",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
        "pt": 121,
-       "ptPrior": 94
+       "ptPrior": 109
+      },
+      {
+       "date": "2026-10-12",
+       "firm": "TD Cowen",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Lowers",
+       "pt": 107,
+       "ptPrior": 108
+      },
+      {
+       "date": "2026-10-09",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Lowers",
+       "pt": 118,
+       "ptPrior": 120
+      },
+      {
+       "date": "2026-10-07",
+       "firm": "Barclays",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Lowers",
+       "pt": 109,
+       "ptPrior": 111
+      },
+      {
+       "date": "2026-10-02",
+       "firm": "Piper Sandler",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 108,
+       "ptPrior": 104
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-01-28",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-08",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Markets will be going 24/7 soon, now that exchanges have extended trading hours",
+     "url": "https://www.cnbc.com/video/2026/12/08/markets-will-be-going-245-soon-if-not-247-moomoo-us.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "BofA Securities Adjusts Nasdaq Price Target to $160 From $135",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-nasdaq-price-133401616.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Market Chatter: Anthropic Faces Pushback From US State Financial Leaders Over Planned Index Inclusion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-anthropic-faces-pushback-121127009.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "RBC Raises Price Target on Nasdaq to $130 From $108, Keeps Outperform Rating",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-nasdaq-120222165.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Prediction: Dec. 15 Will Be a Massive Day for the Stock Market (Hint: Anthropic Is Why)",
+     "url": "https://www.nasdaq.com/articles/prediction-dec-15-will-be-massive-day-stock-market-hint-anthropic-why",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+     "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Final Trade: CAT, HOOD, IBM, NDAQ",
+     "url": "https://www.cnbc.com/video/2026/12/07/final-trade-cat-hood-ibm-ndaq.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "23/5 trading is here. What to know",
+     "url": "https://www.cnbc.com/video/2026/12/07/overnight-stock-trading.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-06",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "U.S. stock exchanges begin 23/5 trading, moving closer to continuous market",
+     "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-05",
+     "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "Nasdaq Moves To Nearly Round-The-Clock Trading With New 23/5 Schedule Starting Dec. 6",
+     "url": "https://www.nasdaq.com/articles/nasdaq-moves-nearly-round-clock-trading-new-23-5-schedule-starting-dec-6",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
+     "url": "https://www.nasdaq.com/articles/wall-street-moving-23-hour-trading-why-patient-investors-can-shrug",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Update: Nasdaq Charged $8 Million Civil Penalty by US SEC for Not Complying With Listing Rules for Microcap IPOs",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-charged-8-million-civil-172356017.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Yahoo",
+     "publisher": "Barchart",
+     "title": "Dear Nasdaq Stock Fans, Mark Your Calendars for December 6",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nasdaq-stock-fans-mark-155110318.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Yahoo",
+     "publisher": "Barchart",
+     "title": "Anthropic Joins the Nasdaq-100 After a Record $93.5 Billion IPO, But the Forced Buying May Be Half What Headlines Suggest",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-joins-nasdaq-100-record-154935727.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-03",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Can Extended Trading and Treasury Clearing Boost CME Group's Growth?",
+     "url": "https://www.nasdaq.com/articles/can-extended-trading-and-treasury-clearing-boost-cme-groups-growth",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-01",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "CME Group Expands Carbon Futures Portfolio With New CORSIA Contracts",
+     "url": "https://www.nasdaq.com/articles/cme-group-expands-carbon-futures-portfolio-new-corsia-contracts",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-01",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Euronext CEO: We need liquidity, not just extended trading hours",
+     "url": "https://www.cnbc.com/video/2026/12/01/euronext-ceo-boujnah-exchange-liquidity-not-just-extended-trading-hours.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Can Nasdaq's Financial Technology Business Fuel Long-Term Growth?",
+     "url": "https://www.nasdaq.com/articles/can-nasdaqs-financial-technology-business-fuel-long-term-growth",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-22",
+     "via": "Nasdaq",
+     "publisher": "MarketBeat",
+     "title": "Nasdaq Targets 2027 Equity Token Launch as AI and FinTech Growth Accelerate",
+     "url": "https://www.nasdaq.com/articles/nasdaq-targets-2027-equity-token-launch-ai-and-fintech-growth-accelerate",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-21",
+     "via": "Nasdaq",
+     "publisher": "MarketBeat",
+     "title": "Nasdaq Starts Charging for Financial Crime AI Agents as 850 Customers Sign On",
+     "url": "https://www.nasdaq.com/articles/nasdaq-starts-charging-financial-crime-ai-agents-850-customers-sign",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-19",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Nasdaq, Inc. Announces Principal Accounting Officer Transition Effective January 1, 2027",
+     "url": "https://www.nasdaq.com/articles/nasdaq-inc-announces-principal-accounting-officer-transition-effective-january-1-2027",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-18",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 임원 변동",
+     "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526467087/d61921d8k.htm",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-15",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Nasdaq falls more than 2%, extending slide to third day as Nvidia drags down AI trade",
+     "url": "https://www.cnbc.com/2026/11/15/stock-market-today-live-updates.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-05",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Nasdaq drops into correction territory — here’s what typically happens next",
+     "url": "https://www.cnbc.com/2026/11/05/nasdaq-drops-into-correction-territory-heres-what-typically-happens-next.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-29",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Anthropic IPO: How to Buy Shares and What to Expect on Day 1",
+     "url": "https://www.nasdaq.com/articles/anthropic-ipo-how-buy-shares-and-what-expect-day-1",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "ticker": "H",
+   "why": "new",
+   "session": "2026-12-08",
+   "sector": "Consumer Cyclical",
+   "industry": "Lodging",
+   "price": 195.5,
+   "ret": {
+    "m1": 5.36,
+    "m3": 19.52,
+    "m6": -3
+   },
+   "rsTop": {
+    "m1": 14,
+    "m3": 10.9,
+    "m6": 58
+   },
+   "quarters": [
+    {
+     "end": "2026-09-30",
+     "revenue": 1743000000,
+     "profit": 79000000,
+     "margin": 4.5,
+     "yoy": {
+      "revenue": -2.4,
+      "profit": 564.7,
+      "netIncome": 218.4,
+      "priorEnd": "2025-09-30"
+     },
+     "label": "세전이익"
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 1829000000,
+     "profit": 182000000,
+     "margin": 10,
+     "yoy": {
+      "revenue": 1.2,
+      "profit": 378.9,
+      "netIncome": 3766.7,
+      "priorEnd": "2025-06-30"
+     },
+     "label": "세전이익"
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 1748000000,
+     "profit": 57000000,
+     "margin": 3.3,
+     "yoy": {
+      "revenue": 1.7,
+      "profit": 9.6,
+      "netIncome": 90,
+      "priorEnd": "2025-03-31"
+     },
+     "label": "세전이익"
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 1789000000,
+     "profit": 8000000,
+     "margin": 0.4,
+     "yoy": {
+      "revenue": 11.7,
+      "profit": 116.7,
+      "netIncome": 64.3,
+      "priorEnd": "2024-12-31"
+     },
+     "label": "세전이익"
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 1786000000,
+     "profit": -17000000,
+     "margin": -1,
+     "yoy": {
+      "revenue": 9.6,
+      "profit": -102.8,
+      "netIncome": -110.4,
+      "priorEnd": "2024-09-30"
+     },
+     "label": "세전이익"
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 1808000000,
+     "profit": 38000000,
+     "margin": 2.1,
+     "yoy": {
+      "revenue": 6.2,
+      "profit": -91.8,
+      "netIncome": -100.8,
+      "priorEnd": "2024-06-30"
+     },
+     "label": "세전이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "H",
+    "url": "https://finance.yahoo.com/quote/H/analysis/",
+    "fetchedAt": "2026-12-08",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "eps": 0.94,
+      "epsLow": 0.53,
+      "epsHigh": 1.52,
+      "epsYearAgo": 1.33,
+      "epsAnalysts": 20,
+      "epsGrowth": -29.1,
+      "epsCur": "USD",
+      "rev": 1798064880,
+      "revAnalysts": 15,
+      "revYearAgo": 1789000000,
+      "revGrowth": 0.5,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "eps": 0.96,
+      "epsLow": 0.66,
+      "epsHigh": 1.42,
+      "epsYearAgo": 0.63,
+      "epsAnalysts": 15,
+      "epsGrowth": 52.1,
+      "epsCur": "USD",
+      "rev": 1889376250,
+      "revAnalysts": 10,
+      "revYearAgo": 1748000000,
+      "revGrowth": 8.1,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "eps": 3.97,
+      "epsLow": 3.54,
+      "epsHigh": 4.53,
+      "epsYearAgo": 2.19,
+      "epsAnalysts": 23,
+      "epsGrowth": 81.5,
+      "epsCur": "USD",
+      "rev": 7117397300,
+      "revAnalysts": 20,
+      "revYearAgo": 7101000000,
+      "revGrowth": 0.2,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "eps": 4.99,
+      "epsLow": 4.18,
+      "epsHigh": 6.67,
+      "epsYearAgo": 3.97,
+      "epsAnalysts": 24,
+      "epsGrowth": 25.6,
+      "epsCur": "USD",
+      "rev": 7698441700,
+      "revAnalysts": 20,
+      "revYearAgo": 7117397300,
+      "revGrowth": 8.2,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 0.94,
+      "d7": -4.2,
+      "d30": -4,
+      "d90": -5.9,
+      "ago90": 1,
+      "up7": 0,
+      "up30": 7,
+      "down7": 0,
+      "down30": 9
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "cur": "USD",
+      "now": 0.96,
+      "d7": -0.1,
+      "d30": 0.5,
+      "d90": 7.4,
+      "ago90": 0.89,
+      "up7": 0,
+      "up30": 9,
+      "down7": 1,
+      "down30": 4
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 3.97,
+      "d7": -0.3,
+      "d30": 0.9,
+      "d90": 10.7,
+      "ago90": 3.59,
+      "up7": 0,
+      "up30": 17,
+      "down7": 0,
+      "down30": 2
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "cur": "USD",
+      "now": 4.99,
+      "d7": 0.5,
+      "d30": 1.3,
+      "d90": 2.6,
+      "ago90": 4.87,
+      "up7": 0,
+      "up30": 14,
+      "down7": 1,
+      "down30": 6
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-09-30",
+      "actual": 1.27,
+      "estimate": 0.76,
+      "surprisePct": 66.8,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-06-30",
+      "actual": 1.12,
+      "estimate": 0.93,
+      "surprisePct": 21,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-03-31",
+      "actual": 0.63,
+      "estimate": 0.57,
+      "surprisePct": 10.8,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2025-12-31",
+      "actual": 1.33,
+      "estimate": 0.38,
+      "surprisePct": 250.1,
+      "cur": "USD"
+     }
+    ],
+    "beats": 4,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 0,
+     "initiations": 1,
+     "ptRaised": 13,
+     "ptLowered": 5,
+     "total": 19,
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "firm": "JP Morgan",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 222,
+       "ptPrior": 206
+      },
+      {
+       "date": "2026-12-01",
+       "firm": "Truist Securities",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 205,
+       "ptPrior": 198
+      },
+      {
+       "date": "2026-11-20",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Lowers",
+       "pt": 217,
+       "ptPrior": 224
+      },
+      {
+       "date": "2026-11-16",
+       "firm": "Bernstein",
+       "action": "main",
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Raises",
+       "pt": 231,
+       "ptPrior": 202
+      },
+      {
+       "date": "2026-11-02",
+       "firm": "Freedom Broker",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 206,
+       "ptPrior": 192
+      },
+      {
+       "date": "2026-11-02",
+       "firm": "Baird",
+       "action": "main",
+       "from": "Neutral",
+       "to": "Neutral",
+       "ptAction": "Raises",
+       "pt": 194,
+       "ptPrior": 188
+      },
+      {
+       "date": "2026-10-31",
+       "firm": "Macquarie",
+       "action": "main",
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Raises",
+       "pt": 210,
+       "ptPrior": 200
       },
       {
        "date": "2026-10-30",
@@ -294,64 +1450,34 @@
        "action": "main",
        "from": "Overweight",
        "to": "Overweight",
-       "ptAction": "Raises",
-       "pt": 110,
-       "ptPrior": 95
+       "ptAction": "Lowers",
+       "pt": 206,
+       "ptPrior": 207
       },
       {
        "date": "2026-10-30",
-       "firm": "Wells Fargo",
+       "firm": "Barclays",
        "action": "main",
-       "from": "Equal-Weight",
-       "to": "Equal-Weight",
+       "from": "Overweight",
+       "to": "Overweight",
        "ptAction": "Raises",
-       "pt": 92,
-       "ptPrior": 83
+       "pt": 207,
+       "ptPrior": 202
       },
       {
-       "date": "2026-10-30",
-       "firm": "Needham",
+       "date": "2026-10-22",
+       "firm": "Morgan Stanley",
        "action": "main",
-       "from": "Buy",
-       "to": "Buy",
+       "from": "Overweight",
+       "to": "Overweight",
        "ptAction": "Raises",
-       "pt": 106,
-       "ptPrior": 101
-      },
-      {
-       "date": "2026-10-30",
-       "firm": "BTIG",
-       "action": "main",
-       "from": "Buy",
-       "to": "Buy",
-       "ptAction": "Raises",
-       "pt": 110,
-       "ptPrior": 105
-      },
-      {
-       "date": "2026-10-27",
-       "firm": "Freedom Capital Markets",
-       "action": "init",
-       "from": null,
-       "to": "Hold",
-       "ptAction": "Announces",
-       "pt": 90,
-       "ptPrior": null
-      },
-      {
-       "date": "2026-09-29",
-       "firm": "Needham",
-       "action": "reit",
-       "from": "Buy",
-       "to": "Buy",
-       "ptAction": "Maintains",
-       "pt": 101,
-       "ptPrior": 101
+       "pt": 224,
+       "ptPrior": 211
       }
      ]
     },
     "nextEarnings": {
-     "date": "2027-02-23",
+     "date": "2027-02-11",
      "upcoming": true,
      "estimated": true
     }
@@ -359,74 +1485,707 @@
    "news": [
     {
      "date": "2026-12-07",
-     "via": "Nasdaq",
-     "publisher": "Fintel",
-     "title": "Merit Medical Systems, Inc. Enters Into Definitive Agreement to Acquire Peripheral Embolization Coil Portfolio From Boston Scientific",
-     "url": "https://www.nasdaq.com/articles/merit-medical-systems-inc-enters-definitive-agreement-acquire-peripheral-embolization-coil",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-07",
      "via": "Yahoo",
-     "publisher": "MedTech Dive",
-     "title": "Boston Scientific offloads peripheral embolization coils ahead of Penumbra buy",
-     "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-offloads-peripheral-embolization-161233987.html",
+     "publisher": "Hotel Dive",
+     "title": "Hyatt Regency Orlando undergoes $72M renovation",
+     "url": "https://finance.yahoo.com/real-estate/articles/hyatt-regency-orlando-undergoes-72m-141344293.html",
      "paywall": false
     },
     {
-     "date": "2026-12-07",
+     "date": "2026-12-02",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Why Is Choice Hotels (CHH) Up 4.2% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-choice-hotels-chh-42-last-earnings-report",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-01",
      "via": "Yahoo",
      "publisher": "MT Newswires",
-     "title": "Merit Medical Systems Acquires Boston Scientific's Peripheral Embolization Coils Portfolio for $750 Million",
-     "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-systems-acquires-boston-124028338.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-07",
-     "via": "Yahoo",
-     "publisher": "GlobeNewswire",
-     "title": "Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific",
-     "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-announces-definitive-agreement-120000772.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-07",
-     "via": "SEC",
-     "publisher": "SEC",
-     "title": "SEC 8-K · 중요 계약 체결, Reg FD 공시, 재무제표·첨부",
-     "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-20261206x8k.htm",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-06",
-     "via": "Nasdaq",
-     "publisher": "The Motley Fool",
-     "title": "Merit: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/merit-3-key-takeaways-long-term-investors",
-     "paywall": false
-    },
-    {
-     "date": "2026-11-28",
-     "via": "Yahoo",
-     "publisher": "Simply Wall St.",
-     "title": "Merit Medical Systems (MMSI) Stock Looks Cheap Despite Its 37% Run",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/merit-medical-systems-mmsi-stock-040919876.html",
+     "title": "Truist Raises Price Target on Hyatt Hotels to $205 From $198, Keeps Buy Rating",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/truist-raises-price-target-hyatt-120500520.html",
      "paywall": false
     },
     {
      "date": "2026-11-26",
      "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "Hyatt Inks Deal To Open Hotel In Australia's Gold Coast",
+     "url": "https://www.nasdaq.com/articles/hyatt-inks-deal-open-hotel-australias-gold-coast",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-26",
+     "via": "Yahoo",
+     "publisher": "Hotel Management Network",
+     "title": "Hyatt signs agreement with SIDG to develop hotel at Gold Coast",
+     "url": "https://finance.yahoo.com/news/hyatt-signs-agreement-sidg-develop-142544963.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-20",
+     "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "PepsiCo Inks 10-Year Deal To Supply Food And Drink Products To Over 700 Hyatt Properties In US",
+     "url": "https://www.nasdaq.com/articles/pepsico-inks-10-year-deal-supply-food-and-drink-products-over-700-hyatt-properties-us",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-19",
+     "via": "Nasdaq",
+     "publisher": "BNK Invest",
+     "title": "H Ex-Dividend Reminder - 11/23/26",
+     "url": "https://www.nasdaq.com/articles/h-ex-dividend-reminder-11-23-26",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-13",
+     "via": "Nasdaq",
      "publisher": "Zacks",
-     "title": "Is MMSI Worth Buying as Growth Improves but Valuation Stays Balanced?",
-     "url": "https://www.nasdaq.com/articles/mmsi-worth-buying-growth-improves-valuation-stays-balanced",
+     "title": "Hyatt's Midscale Pipeline Tops 150: Can New Markets Drive Growth?",
+     "url": "https://www.nasdaq.com/articles/hyatts-midscale-pipeline-tops-150-can-new-markets-drive-growth",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-13",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Hyatt Hotels Corporation sells $400,000,000 of 5.950% Senior Notes due 2033",
+     "url": "https://www.nasdaq.com/articles/hyatt-hotels-corporation-sells-400000000-5950-senior-notes-due-2033",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-12",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 중요 계약 체결, 기타 중요사건, 재무제표·첨부",
+     "url": "https://www.sec.gov/Archives/edgar/data/1468174/000110465926126220/tm2628589d4_8k.htm",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-07",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Hyatt Hotels Corporation Announces 14,685,256 Shares Available for Sale by Pritzker Family Stockholders Under Lock-Up Agreements",
+     "url": "https://www.nasdaq.com/articles/hyatt-hotels-corporation-announces-14685256-shares-available-sale-pritzker-family",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-06",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · Reg FD 공시",
+     "url": "https://www.sec.gov/Archives/edgar/data/1468174/000110465926123908/tm2628942d1_8k.htm",
      "paywall": false
     },
     {
      "date": "2026-11-05",
      "via": "Nasdaq",
      "publisher": "Zacks",
-     "title": "HSIC vs. MMSI: Which Stock Should Value Investors Buy Now?",
-     "url": "https://www.nasdaq.com/articles/hsic-vs-mmsi-which-stock-should-value-investors-buy-now",
+     "title": "Is Hyatt Hotels (H) Outperforming Other Consumer Discretionary Stocks This Year?",
+     "url": "https://www.nasdaq.com/articles/hyatt-hotels-h-outperforming-other-consumer-discretionary-stocks-year",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-01",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Hyatt: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/hyatt-3-key-takeaways-long-term-investors",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-31",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Hyatt (H) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/hyatt-h-q3-2026-earnings-call-transcript",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-30",
+     "via": "Nasdaq",
+     "publisher": "MarketBeat",
+     "title": "Hyatt Hotels Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/hyatt-hotels-q3-earnings-call-highlights",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-29",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Hyatt Hotels Corporation Reports Third Quarter 2026 Net Income Attributable to Hyatt Hotels Corporation of $58 million and Adjusted EBITDA of $295 million",
+     "url": "https://www.nasdaq.com/articles/hyatt-hotels-corporation-reports-third-quarter-2026-net-income-attributable-hyatt-hotels",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-29",
+     "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "Hyatt Reports Profit In Q3, Guides FY26; Shares Up",
+     "url": "https://www.nasdaq.com/articles/hyatt-reports-profit-q3-guides-fy26-shares",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "ticker": "OC",
+   "why": "new",
+   "session": "2026-12-08",
+   "sector": "Industrials",
+   "industry": "Building Products & Equipment",
+   "price": 131.22,
+   "ret": {
+    "m1": 3.31,
+    "m3": 2.48,
+    "m6": 7.35
+   },
+   "rsTop": {
+    "m1": 20.2,
+    "m3": 42.2,
+    "m6": 40.4
+   },
+   "quarters": [
+    {
+     "end": "2026-09-30",
+     "revenue": 2489000000,
+     "profit": -152000000,
+     "margin": -6.1,
+     "yoy": {
+      "revenue": -7.3,
+      "profit": 53.5,
+      "netIncome": 49.4,
+      "priorEnd": "2025-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 2756000000,
+     "profit": 482000000,
+     "margin": 17.5,
+     "yoy": {
+      "revenue": 0.3,
+      "profit": -4.6,
+      "netIncome": -37.7,
+      "priorEnd": "2025-06-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 2265000000,
+     "profit": 120000000,
+     "margin": 5.3,
+     "yoy": {
+      "revenue": -10.5,
+      "profit": -70.5,
+      "netIncome": -12.9,
+      "priorEnd": "2025-03-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 2142000000,
+     "profit": -225000000,
+     "margin": -10.5,
+     "yoy": {
+      "revenue": -16.8,
+      "profit": -204.2,
+      "netIncome": -15.5,
+      "priorEnd": "2024-12-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 2684000000,
+     "profit": -327000000,
+     "margin": -12.2,
+     "yoy": {
+      "revenue": -2.9,
+      "profit": -169.3,
+      "netIncome": -253.9,
+      "priorEnd": "2024-09-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 2747000000,
+     "profit": 505000000,
+     "margin": 18.4,
+     "yoy": {
+      "revenue": 10,
+      "profit": 20.8,
+      "netIncome": 27.4,
+      "priorEnd": "2024-06-30"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "OC",
+    "url": "https://finance.yahoo.com/quote/OC/analysis/",
+    "fetchedAt": "2026-12-08",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "eps": 0.11,
+      "epsLow": -0.03,
+      "epsHigh": 0.38,
+      "epsYearAgo": 1.1,
+      "epsAnalysts": 19,
+      "epsGrowth": -89.8,
+      "epsCur": "USD",
+      "rev": 2090836860,
+      "revAnalysts": 18,
+      "revYearAgo": 2142000000,
+      "revGrowth": -2.4,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "eps": 0.72,
+      "epsLow": 0.3,
+      "epsHigh": 1.1,
+      "epsYearAgo": 1.22,
+      "epsAnalysts": 13,
+      "epsGrowth": -40.8,
+      "epsCur": "USD",
+      "rev": 2251953700,
+      "revAnalysts": 10,
+      "revYearAgo": 2265000000,
+      "revGrowth": -0.6,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "eps": 7.74,
+      "epsLow": 7.6,
+      "epsHigh": 8.04,
+      "epsYearAgo": 12.05,
+      "epsAnalysts": 20,
+      "epsGrowth": -35.8,
+      "epsCur": "USD",
+      "rev": 9600614630,
+      "revAnalysts": 18,
+      "revYearAgo": 10103000000,
+      "revGrowth": -5,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "eps": 8.33,
+      "epsLow": 7.16,
+      "epsHigh": 10.02,
+      "epsYearAgo": 7.74,
+      "epsAnalysts": 20,
+      "epsGrowth": 7.6,
+      "epsCur": "USD",
+      "rev": 9818451510,
+      "revAnalysts": 18,
+      "revYearAgo": 9600614630,
+      "revGrowth": 2.3,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 0.11,
+      "d7": 0,
+      "d30": -91.6,
+      "d90": -93.8,
+      "ago90": 1.8,
+      "up7": 0,
+      "up30": 0,
+      "down7": 0,
+      "down30": 18
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-03-31",
+      "cur": "USD",
+      "now": 0.72,
+      "d7": 0,
+      "d30": -53.8,
+      "d90": -63.3,
+      "ago90": 1.97,
+      "up7": 0,
+      "up30": 0,
+      "down7": 7,
+      "down30": 8
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-12-31",
+      "cur": "USD",
+      "now": 7.74,
+      "d7": 0,
+      "d30": -19,
+      "d90": -22.9,
+      "ago90": 10.04,
+      "up7": 0,
+      "up30": 0,
+      "down7": 0,
+      "down30": 18
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-12-31",
+      "cur": "USD",
+      "now": 8.33,
+      "d7": -1,
+      "d30": -23.3,
+      "d90": -30.7,
+      "ago90": 12.01,
+      "up7": 0,
+      "up30": 0,
+      "down7": 1,
+      "down30": 18
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-09-30",
+      "actual": 2.44,
+      "estimate": 3.05,
+      "surprisePct": -19.9,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-06-30",
+      "actual": 3.93,
+      "estimate": 3.1,
+      "surprisePct": 26.9,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-03-31",
+      "actual": 1.22,
+      "estimate": 0.96,
+      "surprisePct": 26.5,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2025-12-31",
+      "actual": 1.1,
+      "estimate": 1.36,
+      "surprisePct": -18.8,
+      "cur": "USD"
+     }
+    ],
+    "beats": 2,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 1,
+     "initiations": 0,
+     "ptRaised": 2,
+     "ptLowered": 12,
+     "total": 14,
+     "recent": [
+      {
+       "date": "2026-11-09",
+       "firm": "Citigroup",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Lowers",
+       "pt": 156,
+       "ptPrior": 177
+      },
+      {
+       "date": "2026-11-05",
+       "firm": "RBC Capital",
+       "action": "main",
+       "from": "Sector Perform",
+       "to": "Sector Perform",
+       "ptAction": "Lowers",
+       "pt": 119,
+       "ptPrior": 127
+      },
+      {
+       "date": "2026-11-05",
+       "firm": "Wells Fargo",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 133,
+       "ptPrior": 125
+      },
+      {
+       "date": "2026-11-05",
+       "firm": "Truist Securities",
+       "action": "main",
+       "from": "Hold",
+       "to": "Hold",
+       "ptAction": "Raises",
+       "pt": 120,
+       "ptPrior": 115
+      },
+      {
+       "date": "2026-11-05",
+       "firm": "Evercore ISI Group",
+       "action": "main",
+       "from": "Outperform",
+       "to": "Outperform",
+       "ptAction": "Lowers",
+       "pt": 169,
+       "ptPrior": 185
+      },
+      {
+       "date": "2026-10-27",
+       "firm": "B of A Securities",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Lowers",
+       "pt": 145,
+       "ptPrior": 155
+      },
+      {
+       "date": "2026-10-16",
+       "firm": "Wells Fargo",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Lowers",
+       "pt": 125,
+       "ptPrior": 150
+      },
+      {
+       "date": "2026-10-12",
+       "firm": "Goldman Sachs",
+       "action": "main",
+       "from": "Neutral",
+       "to": "Neutral",
+       "ptAction": "Lowers",
+       "pt": 128,
+       "ptPrior": 169
+      },
+      {
+       "date": "2026-10-08",
+       "firm": "Truist Securities",
+       "action": "main",
+       "from": "Hold",
+       "to": "Hold",
+       "ptAction": "Lowers",
+       "pt": 115,
+       "ptPrior": 140
+      },
+      {
+       "date": "2026-10-07",
+       "firm": "RBC Capital",
+       "action": "down",
+       "from": "Outperform",
+       "to": "Sector Perform",
+       "ptAction": "Lowers",
+       "pt": 127,
+       "ptPrior": 172
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-02-24",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-08",
+     "via": "Nasdaq",
+     "publisher": "BNK Invest",
+     "title": "OC Makes Bullish Cross Above Critical Moving Average",
+     "url": "https://www.nasdaq.com/articles/oc-makes-bullish-cross-above-critical-moving-average",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "TIKR",
+     "title": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-soars-10-activist-205536091.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "Business Wire",
+     "title": "Ancora Releases Presentation Highlighting the Opportunity to Unlock the Value of Owens Corning’s Roofing Business",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ancora-releases-presentation-highlighting-opportunity-192000350.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "Investing.com",
+     "title": "Owens Corning shares gain as activist Ancora pushes for review, potential sale",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-shares-gain-activist-191729649.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Market Chatter: Owens Corning Urged by Activist Investor Ancora to Launch Strategic Review, Including Potential Sale",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-owens-corning-urged-184316663.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Yahoo",
+     "publisher": "GlobeNewswire",
+     "title": "HVAC Insulation Market Forecast to Grow from $7.39 Billion (2026) to $9.59 Billion by 2031, Profiling Owens Corning, Saint-Gobain, Rockwool, Kingspan & Other Key Players",
+     "url": "https://finance.yahoo.com/energy/articles/hvac-insulation-market-forecast-grow-155700092.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-05",
+     "via": "Yahoo",
+     "publisher": "Simply Wall St.",
+     "title": "Owens Corning (OC) Raises Its Dividend Again, Is The 10% Discount Real?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-oc-raises-dividend-200923654.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Owens Corning (OC) Down 1.7% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/owens-corning-oc-down-17-last-earnings-report-can-it-rebound",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-03",
+     "via": "Yahoo",
+     "publisher": "Business Wire",
+     "title": "Owens Corning Announces Quarterly Dividend Increase",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-announces-quarterly-dividend-213000246.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-01",
+     "via": "Yahoo",
+     "publisher": "GlobeNewswire",
+     "title": "Underground Pipe Insulation Systems Market Report 2026-2030 | Capitalize on 8.8% CAGR as BASF, Saint-Gobain, Covestro, Owens Corning and Kingspan Advance Smart Infrastructure",
+     "url": "https://finance.yahoo.com/energy/articles/underground-pipe-insulation-systems-market-143900165.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-25",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Is Most-Watched Stock Owens Corning Inc (OC) Worth Betting on Now?",
+     "url": "https://www.nasdaq.com/articles/most-watched-stock-owens-corning-inc-oc-worth-betting-now",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-21",
+     "via": "Nasdaq",
+     "publisher": "MarketBeat",
+     "title": "Owens Corning's Stock Slump May Have a Silver Lining for Dividend Investors",
+     "url": "https://www.nasdaq.com/articles/owens-cornings-stock-slump-may-have-silver-lining-dividend-investors",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-11",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Owens Corning Inc (OC) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/owens-corning-inc-oc-attracting-investor-attention-here-what-you-should-know-0",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-07",
+     "via": "Nasdaq",
+     "publisher": "MarketBeat",
+     "title": "Owens Corning Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/owens-corning-q3-earnings-call-highlights",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "Nasdaq",
+     "publisher": "The Motley Fool",
+     "title": "Owens Corning (OC) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/owens-corning-oc-q3-2026-earnings-call-transcript",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Owens Corning (OC) Q3 Earnings and Revenues Miss Estimates",
+     "url": "https://www.nasdaq.com/articles/owens-corning-oc-q3-earnings-and-revenues-miss-estimates",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "Nasdaq",
+     "publisher": "Fintel",
+     "title": "Owens Corning Announces Third-Quarter 2026 Results",
+     "url": "https://www.nasdaq.com/articles/owens-corning-announces-third-quarter-2026-results",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "Owens Corning Posts Narrower Loss In Q3; Issues Q4 Guidance",
+     "url": "https://www.nasdaq.com/articles/owens-corning-posts-narrower-loss-q3-issues-q4-guidance",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "Nasdaq",
+     "publisher": "RTTNews",
+     "title": "Owens Corning Q3 Earnings Summary",
+     "url": "https://www.nasdaq.com/articles/owens-corning-q3-earnings-summary",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-04",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000223/oc-20261104.htm",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-03",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Latham Group (SWIM) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/latham-group-swim-beats-q3-earnings-and-revenue-estimates",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-29",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Analysts Estimate Advanced Drainage Systems (WMS) to Report a Decline in Earnings: What to Look Out for",
+     "url": "https://www.nasdaq.com/articles/analysts-estimate-advanced-drainage-systems-wms-report-decline-earnings-what-look-out",
+     "paywall": false
+    },
+    {
+     "date": "2026-10-28",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Analysts Estimate Owens Corning (OC) to Report a Decline in Earnings: What to Look Out for",
+     "url": "https://www.nasdaq.com/articles/analysts-estimate-owens-corning-oc-report-decline-earnings-what-look-out",
      "paywall": false
     }
    ]
