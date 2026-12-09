@@ -193,6 +193,14 @@
    "agent": [
     "rs"
    ]
+  },
+  {
+   "ticker": "VAC",
+   "session": "2026-12-09",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }

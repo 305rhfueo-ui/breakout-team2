@@ -1,10 +1,10 @@
 {
- "session": "2026-12-08",
+ "session": "2026-12-09",
  "regime": {
   "green": false,
-  "ma10": 653.79,
-  "ma20": 657.69,
-  "ko": "🔴 10일선이 20일선 아래 35일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ma10": 655.35,
+  "ma20": 656.64,
+  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "verdict": "red"
  },
  "rule": {
@@ -18,5 +18,130 @@
   "riskRed": 0.5,
   "riskSum": 6
  },
- "candidates": []
+ "candidates": [
+  {
+   "codeRank": 1,
+   "ticker": "VAC",
+   "tier": "S/A 만",
+   "sector": "Consumer Cyclical",
+   "industry": "Resorts & Casinos",
+   "rsTop": {
+    "m1": 18.1,
+    "m3": 11.1,
+    "m6": 19.9
+   },
+   "ret": {
+    "m1": 4.3,
+    "m3": 20.24,
+    "m6": 24.14
+   },
+   "base": {
+    "days": 20,
+    "weeks": 4,
+    "depthPct": 15.1,
+    "priorPct": 24.4,
+    "pivot": 120.45,
+    "pivotDate": "2026-11-12",
+    "breakDate": "2026-12-09"
+   },
+   "volX": 2.99,
+   "bbw": "0.125→0.14",
+   "checklist": "5/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "회사가 내년에 벌 돈 목표를 증권가 예상보다 높게 내놨다",
+   "minus": [
+    "모건스탠리는 여전히 '비중 축소' 의견에 목표가 65달러다",
+    "최근 석 달 목표가를 내린 증권사가 올린 곳보다 많았다",
+    "올해 1분기에는 예상보다 27% 적은 이익을 냈다"
+   ],
+   "plus": [
+    "판매액·이익·현금 목표를 한꺼번에 올렸다",
+    "배당을 함께 올렸다",
+    "하와이 태풍 피해 1,600만 달러를 안고도 목표를 올렸다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 13.4,
+    "capped": false,
+    "stopPct": 3.7,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3595,
+     "d5": {
+      "n": 3557,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3446,
+      "win": 54,
+      "med": 1,
+      "avg": 1.8
+     },
+     "d60": {
+      "n": 2960,
+      "win": 58,
+      "med": 3.1,
+      "avg": 6.3
+     },
+     "rule": {
+      "n": 3512,
+      "win": 37,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 43
+    },
+    "ticker": [
+     {
+      "d": "2026-02-26",
+      "rs2": false,
+      "r20": -0.08,
+      "r60": 20.63,
+      "rule": 0.39
+     },
+     {
+      "d": "2026-05-26",
+      "rs2": false,
+      "r20": 21.98,
+      "r60": 39.05,
+      "rule": 13.72
+     },
+     {
+      "d": "2026-08-06",
+      "rs2": true,
+      "r20": -15.91,
+      "r60": -7.33,
+      "rule": -10.4
+     },
+     {
+      "d": "2026-10-13",
+      "rs2": false,
+      "r20": 10.07,
+      "r60": null,
+      "rule": -0.08
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-09 Fintel: Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
+    "2026-12-09 Business Wire: Marriott Vacations Worldwide Corporation Announces Increased Quarterly Cash Dividend",
+    "2026-12-09 Proactive: Marriott Vacations' growth outlook suggests its recovery has further to run, Jefferies says",
+    "2026-12-09 MT Newswires: Update: Marriott Vacations Worldwide Shares Climb After 2026 Guidance Raised",
+    "2026-12-09 Investing.com: Marriott Vacations stock gains on raised 2026 guidance and strong 2027 forecast",
+    "2026-12-09 InvestorsHub: Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
+    "2026-12-09 MT Newswires: Marriott Vacations Worldwide Raises 2026 Guidance, Sets 2027 Outlook",
+    "2026-12-09 SEC: SEC 8-K · Reg FD 공시, 재무제표·첨부",
+    "2026-12-04 Zacks: Why Is Marriott Vacations Worldwide (VAC) Up 4.1% Since Last Earnings Report?",
+    "2026-11-24 Zacks: Here's Why Marriott Vacations Worldwide (VAC) is a Strong Growth Stock"
+   ]
+  }
+ ]
 }

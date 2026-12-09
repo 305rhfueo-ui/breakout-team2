@@ -2889,5 +2889,221 @@
     "grades": []
    }
   ]
+ },
+ "LH": {
+  "session": "2026-12-09",
+  "date": "2026-12-09",
+  "grades": [
+   "C",
+   "B1",
+   "D1"
+  ],
+  "summary": "검사 회사를 잇따라 사들이며 몸집을 키우고 있다",
+  "evidence": [
+   {
+    "claim": "3분기 매출이 1년 전보다 6.9% 늘고 주당 이익은 14.5% 늘었다. 올해 주당 이익 목표도 18.30~18.70달러로 조금 올렸다(이전 18.10~18.55달러).",
+    "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000213/form8-kexhibit9913q26.htm",
+    "date": "2026-10-28",
+    "linkOk": true
+   },
+   {
+    "claim": "마코 메디컬의 일부 사업을 사기로 했다. 금액은 공개하지 않았고 2027년 중반에 마무리할 계획이다. 10월에도 세 건을 사들였다.",
+    "url": "https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
+    "date": "2026-12-01",
+    "linkOk": true
+   },
+   {
+    "claim": "챗GPT에서 검사 결과를 보고 검사를 바로 주문할 수 있게 연결했다. 매출에 얼마나 도움이 되는지는 밝히지 않았다.",
+    "url": "https://finance.yahoo.com/healthcare/articles/labcorp-integrates-chatgpt-help-consumers-211500913.html",
+    "date": "2026-12-09",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "네 분기 연속 증권가 예상을 넘겼다",
+   "검사 사업 6.5%, 임상시험 사업 8.5%로 둘 다 늘었다",
+   "증권사 8곳이 목표가를 올렸다"
+  ],
+  "minus": [
+   "100원 팔아 남기는 돈이 1년 전 11.1%에서 10.6%로 줄었다",
+   "영업이익은 1년 전과 거의 같다(+1.4%)",
+   "인수 금액을 공개하지 않아 효과를 알 수 없다"
+  ],
+  "next": [
+   "2027-02-23 실적 — 올해 주당 이익 18.30~18.70달러 달성 여부",
+   "2027년 중반 마코 메디컬 거래 마무리 여부"
+  ],
+  "plain": true,
+  "eventDate": "2026-12-01",
+  "company": "병원과 의사가 맡긴 혈액·조직 검사를 해 주고, 제약사 신약 임상시험을 대신 운영해 돈을 버는 미국 최대 검사 회사다.",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "grades": [
+     "C",
+     "B1",
+     "D1"
+    ]
+   }
+  ]
+ },
+ "FWONA": {
+  "session": "2026-12-09",
+  "date": "2026-12-09",
+  "grades": [
+   "C"
+  ],
+  "summary": "창업자 쪽의 의결권 센 주식을 없앴다",
+  "evidence": [
+   {
+    "claim": "말론 쪽이 갖고 있던 의결권 센 B주 231만 주를 A·C주로 바꿔 없앴다. 동시에 누가 지분 10% 이상을 모으면 발동하는 방어 장치를 걸었다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1560385/000110465926123092/tm2628888d1_8k.htm",
+    "date": "2026-11-05",
+    "linkOk": true
+   },
+   {
+    "claim": "3분기 F1 매출이 1년 전보다 28% 늘어 11.2억 달러였고, 벌어들인 돈은 44% 늘었다. 경주가 한 번 더 열린 영향도 있다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1560385/000156038526000028/lmca-ex99d1.htm",
+    "date": "2026-11-05",
+    "linkOk": true
+   },
+   {
+    "claim": "F1 팀 한 곳의 가치가 평균 54억 달러, 페라리는 100억 달러로 평가됐다. 2025년 F1 매출은 38.7억 달러였다.",
+    "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+    "date": "2026-12-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "개최료·중계권료가 계약대로 올랐다",
+   "르완다 그랑프리를 10년 계약으로 새로 따냈다",
+   "스페인 중계 계약을 2030년까지 연장했다"
+  ],
+  "minus": [
+   "주당 이익이 증권가 예상보다 15.7% 적었다",
+   "모토GP 매출은 1년 전보다 34% 줄었다",
+   "경주 일정에 따라 분기 실적이 크게 흔들린다(2분기 매출 -30%)"
+  ],
+  "next": [
+   "2027-02-25 실적 — 올해 매출 전망 달성 여부",
+   "방어 장치는 2027-11-03에 끝난다"
+  ],
+  "plain": true,
+  "eventDate": "2026-11-05",
+  "company": "F1 자동차 경주를 운영하며 개최 도시에서 받는 돈, 중계권료, 광고 후원금으로 버는 회사다. 모토GP 대회도 갖고 있다.",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "grades": [
+     "C"
+    ]
+   }
+  ]
+ },
+ "VAC": {
+  "session": "2026-12-09",
+  "date": "2026-12-09",
+  "grades": [
+   "S1"
+  ],
+  "summary": "회사가 내년에 벌 돈 목표를 증권가 예상보다 높게 내놨다",
+  "evidence": [
+   {
+    "claim": "올해 주당 이익 목표를 9.05~9.45달러로 올렸다(이전 8.65~9.15달러). 이용권 판매액 목표도 21.6~21.8억 달러로 올렸다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/pressrelease-investordayde.htm",
+    "date": "2026-12-09",
+    "linkOk": true
+   },
+   {
+    "claim": "내년 주당 이익 목표 10.30~10.90달러는 증권가 예상 9.68달러보다 높다. 2029년까지 한 해 벌어들이는 돈을 11억 달러로 키우겠다고 했다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-stock-gains-raised-144403407.html",
+    "date": "2026-12-09",
+    "linkOk": false
+   },
+   {
+    "claim": "분기 배당을 주당 0.80달러에서 0.83달러로 3.8% 올렸다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-corporation-announces-223200333.html",
+    "date": "2026-12-09",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "판매액·이익·현금 목표를 한꺼번에 올렸다",
+   "배당을 함께 올렸다",
+   "하와이 태풍 피해 1,600만 달러를 안고도 목표를 올렸다"
+  ],
+  "minus": [
+   "모건스탠리는 여전히 '비중 축소' 의견에 목표가 65달러다",
+   "최근 석 달 목표가를 내린 증권사가 올린 곳보다 많았다",
+   "올해 1분기에는 예상보다 27% 적은 이익을 냈다"
+  ],
+  "next": [
+   "2027-02-24 실적 — 올해 주당 이익 9.05~9.45달러 달성 여부",
+   "4분기 손님 1인당 구매액 5,300~5,450달러 달성 여부"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "메리어트 브랜드로 리조트 휴가 이용권을 팔고, 그 리조트와 회원 제도를 운영해 돈을 버는 회사다.",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "grades": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "TDG": {
+  "session": "2026-12-09",
+  "date": "2026-12-09",
+  "grades": [
+   "D1"
+  ],
+  "summary": "실적은 좋았지만 내년 전망은 증권가 예상을 밑돈다",
+  "evidence": [
+   {
+    "claim": "4분기 매출이 1년 전보다 23% 늘어 29.9억 달러였고, 한 해 전체로는 20% 늘어 105.6억 달러였다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000073/exhibit991tdg2026q4earning.htm",
+    "date": "2026-11-10",
+    "linkOk": true
+   },
+   {
+    "claim": "내년 주당 이익 목표는 47.09~47.94달러로, 증권가 예상 48.18달러보다 조금 낮다. 매출 목표는 119.5~121.5억 달러다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000073/exhibit991tdg2026q4earning.htm",
+    "date": "2026-11-10",
+    "linkOk": true
+   },
+   {
+    "claim": "증권가 21곳 평균 목표가는 1,432달러이고 의견은 매수 쪽이다. 주가는 1년 전보다 8.7% 낮다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-group-stock-underperforming-nasdaq-151737880.html",
+    "date": "2026-12-04",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "100원 팔아 46원을 남긴다",
+   "교체 부품·방산 매출이 모두 늘 것으로 회사는 본다",
+   "네 분기 연속 증권가 예상을 넘겼다"
+  ],
+  "minus": [
+   "내년 전망이 증권가 예상을 밑돈다 — 규칙상 S 등급을 줄 수 없다",
+   "최근 석 달 목표가를 내린 증권사가 8곳, 올린 곳이 3곳이다",
+   "순이익은 1년 전보다 3.6% 줄었다"
+  ],
+  "next": [
+   "2027-02-02 실적 — 교체 부품 매출 증가율",
+   "내년 주당 이익 47.09~47.94달러 목표 유지 여부"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "비행기에 들어가는 특수 부품을 만들어 파는 회사다. 돈 대부분은 이미 날고 있는 비행기의 교체 부품에서 나온다.",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "grades": [
+     "D1"
+    ]
+   }
+  ]
  }
 }
