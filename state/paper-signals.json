@@ -201,6 +201,14 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "SLAB",
+   "session": "2026-12-10",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }

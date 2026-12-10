@@ -1,11 +1,11 @@
 {
- "session": "2026-12-09",
+ "session": "2026-12-10",
  "regime": {
-  "green": false,
-  "ma10": 655.35,
-  "ma20": 656.64,
-  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
-  "verdict": "red"
+  "green": true,
+  "ma10": 655.22,
+  "ma20": 653.75,
+  "ko": "🟡 10일선이 20일선을 막 넘음(0일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "verdict": "yellow"
  },
  "rule": {
   "th": 0.25,
@@ -21,53 +21,54 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "VAC",
+   "ticker": "SLAB",
    "tier": "S/A 만",
-   "sector": "Consumer Cyclical",
-   "industry": "Resorts & Casinos",
+   "sector": "Technology",
+   "industry": "Semiconductors",
    "rsTop": {
-    "m1": 18.1,
-    "m3": 11.1,
-    "m6": 19.9
+    "m1": 15.6,
+    "m3": 38.6,
+    "m6": 43.3
    },
    "ret": {
-    "m1": 4.3,
-    "m3": 20.24,
-    "m6": 24.14
+    "m1": 1.62,
+    "m3": 2.5,
+    "m6": 2.47
    },
    "base": {
-    "days": 20,
-    "weeks": 4,
-    "depthPct": 15.1,
-    "priorPct": 24.4,
-    "pivot": 120.45,
-    "pivotDate": "2026-11-12",
-    "breakDate": "2026-12-09"
+    "days": 11,
+    "weeks": 2.2,
+    "depthPct": 1.3,
+    "priorPct": 2.9,
+    "pivot": 223.16,
+    "pivotDate": "2026-12-01",
+    "breakDate": "2026-12-10"
    },
-   "volX": 2.99,
-   "bbw": "0.125→0.14",
+   "volX": 1.84,
+   "bbw": "0.013→0.019",
    "checklist": "5/9",
    "grades": [
-    "S1"
+    "S2",
+    "C"
    ],
-   "gradeSummary": "회사가 내년에 벌 돈 목표를 증권가 예상보다 높게 내놨다",
+   "gradeSummary": "적자에서 흑자로 돌아섰지만, 주가는 인수 가격에 묶여 있다",
    "minus": [
-    "모건스탠리는 여전히 '비중 축소' 의견에 목표가 65달러다",
-    "최근 석 달 목표가를 내린 증권사가 올린 곳보다 많았다",
-    "올해 1분기에는 예상보다 27% 적은 이익을 냈다"
+    "주가가 인수 가격 바로 아래에 붙어 있어 더 오를 자리가 거의 없다",
+    "인수 때문에 회사가 전망을 아예 내놓지 않는다",
+    "오른 이유가 사업이 아니라 인수 때문일 수 있다"
    ],
    "plus": [
-    "판매액·이익·현금 목표를 한꺼번에 올렸다",
-    "배당을 함께 올렸다",
-    "하와이 태풍 피해 1,600만 달러를 안고도 목표를 올렸다"
+    "1년 전 적자에서 영업 흑자로 돌아섰다",
+    "주당 이익이 증권가 예상보다 24% 많았다",
+    "100원 팔아 61원이 남는 구조다"
    ],
    "nextEarnings": null,
    "plan": {
-    "riskPct": 0.5,
-    "weightPct": 13.4,
-    "capped": false,
-    "stopPct": 3.7,
-    "realRiskPct": 0.5
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 0.5,
+    "realRiskPct": 0.13
    },
    "watchOnly": false,
    "odds": {
@@ -101,46 +102,53 @@
     },
     "ticker": [
      {
-      "d": "2026-02-26",
+      "d": "2026-01-06",
       "rs2": false,
-      "r20": -0.08,
-      "r60": 20.63,
-      "rule": 0.39
+      "r20": 40.19,
+      "r60": 43.1,
+      "rule": -3.37
      },
      {
-      "d": "2026-05-26",
-      "rs2": false,
-      "r20": 21.98,
-      "r60": 39.05,
-      "rule": 13.72
-     },
-     {
-      "d": "2026-08-06",
+      "d": "2026-02-04",
       "rs2": true,
-      "r20": -15.91,
-      "r60": -7.33,
-      "rule": -10.4
+      "r20": -0.64,
+      "r60": 6.37,
+      "rule": -0.39
      },
      {
-      "d": "2026-10-13",
+      "d": "2026-09-02",
       "rs2": false,
-      "r20": 10.07,
+      "r20": 1.25,
+      "r60": 1,
+      "rule": 0.69
+     },
+     {
+      "d": "2026-10-01",
+      "rs2": false,
+      "r20": -0.25,
       "r60": null,
-      "rule": -0.08
+      "rule": -0.67
+     },
+     {
+      "d": "2026-12-01",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": null
      }
     ]
    },
    "headlines": [
-    "2026-12-09 Fintel: Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
-    "2026-12-09 Business Wire: Marriott Vacations Worldwide Corporation Announces Increased Quarterly Cash Dividend",
-    "2026-12-09 Proactive: Marriott Vacations' growth outlook suggests its recovery has further to run, Jefferies says",
-    "2026-12-09 MT Newswires: Update: Marriott Vacations Worldwide Shares Climb After 2026 Guidance Raised",
-    "2026-12-09 Investing.com: Marriott Vacations stock gains on raised 2026 guidance and strong 2027 forecast",
-    "2026-12-09 InvestorsHub: Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
-    "2026-12-09 MT Newswires: Marriott Vacations Worldwide Raises 2026 Guidance, Sets 2027 Outlook",
-    "2026-12-09 SEC: SEC 8-K · Reg FD 공시, 재무제표·첨부",
-    "2026-12-04 Zacks: Why Is Marriott Vacations Worldwide (VAC) Up 4.1% Since Last Earnings Report?",
-    "2026-11-24 Zacks: Here's Why Marriott Vacations Worldwide (VAC) is a Strong Growth Stock"
+    "2026-12-10 Simply Wall St.: Silicon Labs (SLAB) Stock Looks Discounted On Its 83% Run",
+    "2026-12-10 MT Newswires: Silicon Laboratories Integrates Antmicro's Simulation Framework for Virtual Hardware Testing",
+    "2026-12-10 Simply Wall St.: Silicon Laboratories (SLAB) Launches Virtual Hardware Tools, Is It Fully Valued?",
+    "2026-12-10 PR Newswire: Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
+    "2026-12-09 Trefis: What Will Decide TXN Stock Over The Next Six Months?",
+    "2026-12-08 PR Newswire: Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+    "2026-12-04 Zacks: Silicon Laboratories (SLAB) Is Up 0.51% in One Week: What You Should Know",
+    "2026-12-02 BNK Invest: Silicon Laboratories Reaches Analyst Target Price",
+    "2026-12-01 Simply Wall St.: Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal",
+    "2026-11-10 Zacks: Silicon Laboratories (SLAB) Surpasses Q3 Earnings and Revenue Estimates"
    ]
   }
  ]
