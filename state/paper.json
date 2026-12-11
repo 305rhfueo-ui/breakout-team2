@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T23:02:50.877Z",
- "session": "2026-12-10",
+ "updated": "2026-12-11T23:31:03.210Z",
+ "session": "2026-12-11",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 87.45999908447266,
-    "lastDate": "2026-12-10",
+    "last": 91.5199966430664,
+    "lastDate": "2026-12-11",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -63,10 +63,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 171.14999389648438,
-    "lastDate": "2026-12-10",
-    "retPct": 5,
-    "acctPct": 0.65
+    "last": 170.30999755859375,
+    "lastDate": "2026-12-11",
+    "retPct": 4.48,
+    "acctPct": 0.583
    },
    {
     "ticker": "NPK",
@@ -100,8 +100,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-09",
-    "last": 156.75999450683594,
-    "lastDate": "2026-12-10",
+    "last": 160.5,
+    "lastDate": "2026-12-11",
     "retPct": -3.63,
     "acctPct": -0.505
    },
@@ -113,7 +113,7 @@
     "weightPct": 17.1,
     "adr": 2.916228662772975,
     "stop": 184.06,
-    "hi": 196.6199951171875,
+    "hi": 197.5500030517578,
     "left": 0.666667,
     "steps": [
      {
@@ -136,10 +136,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 193.3800048828125,
-    "lastDate": "2026-12-10",
-    "retPct": 1.57,
-    "acctPct": 0.268
+    "last": 195.92999267578125,
+    "lastDate": "2026-12-11",
+    "retPct": 2.46,
+    "acctPct": 0.422
    },
    {
     "ticker": "EXPD",
@@ -164,10 +164,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 200.58999633789062,
-    "lastDate": "2026-12-10",
-    "retPct": -2.3,
-    "acctPct": -0.371
+    "last": 201.22000122070312,
+    "lastDate": "2026-12-11",
+    "retPct": -2,
+    "acctPct": -0.321
    },
    {
     "ticker": "SO",
@@ -178,16 +178,21 @@
     "adr": 1.9340323540433468,
     "stop": 93.82,
     "hi": 99.58000183105469,
-    "left": 1,
-    "steps": [],
+    "left": 0.333333,
+    "steps": [
+     {
+      "date": "2026-12-11",
+      "why": "20일선 이탈 → 남은 것의 2/3 (촉매 있음)",
+      "frac": 0.6667,
+      "px": 94.2300033569336,
+      "retPct": -1.51
+     }
+    ],
     "s1": false,
     "s20": true,
     "s50": false,
     "open": true,
-    "pending": {
-     "frac": 0.6666666666666666,
-     "why": "20일선 이탈 → 남은 것의 2/3 (촉매 있음)"
-    },
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -195,10 +200,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 93.93000030517578,
-    "lastDate": "2026-12-10",
-    "retPct": -1.82,
-    "acctPct": -0.455
+    "last": 92.47000122070312,
+    "lastDate": "2026-12-11",
+    "retPct": -2.12,
+    "acctPct": -0.53
    },
    {
     "ticker": "PWR",
@@ -232,8 +237,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 598.5700073242188,
-    "lastDate": "2026-12-10",
+    "last": 596.0700073242188,
+    "lastDate": "2026-12-11",
     "retPct": -8.51,
     "acctPct": -0.783
    },
@@ -269,8 +274,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 234.57000732421875,
-    "lastDate": "2026-12-10",
+    "last": 231.39999389648438,
+    "lastDate": "2026-12-11",
     "retPct": -8.59,
     "acctPct": -0.653
    },
@@ -306,8 +311,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 573.969970703125,
-    "lastDate": "2026-12-10",
+    "last": 568.489990234375,
+    "lastDate": "2026-12-11",
     "retPct": -3.52,
     "acctPct": -0.677
    },
@@ -320,16 +325,21 @@
     "adr": 3.4032499906687796,
     "stop": 220.16,
     "hi": 230.5,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-11",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 217.27000427246094,
+      "retPct": -4.67
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -337,10 +347,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 215.3699951171875,
-    "lastDate": "2026-12-10",
-    "retPct": -5.51,
-    "acctPct": -0.809
+    "exitDate": "2026-12-11",
+    "last": 219.08999633789062,
+    "lastDate": "2026-12-11",
+    "retPct": -4.67,
+    "acctPct": -0.687
    },
    {
     "ticker": "TDY",
@@ -374,8 +385,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 645.97998046875,
-    "lastDate": "2026-12-10",
+    "last": 656.27001953125,
+    "lastDate": "2026-12-11",
     "retPct": -3.74,
     "acctPct": -0.613
    },
@@ -411,8 +422,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 101.20999908447266,
-    "lastDate": "2026-12-10",
+    "last": 101.37999725341797,
+    "lastDate": "2026-12-11",
     "retPct": -6.02,
     "acctPct": -0.614
    },
@@ -425,16 +436,21 @@
     "adr": 2.5919818279007765,
     "stop": 191.36,
     "hi": 205.55999755859375,
-    "left": 1,
-    "steps": [],
+    "left": 0,
+    "steps": [
+     {
+      "date": "2026-12-11",
+      "why": "손절(ADR 종가)",
+      "frac": 1,
+      "px": 185.1199951171875,
+      "retPct": -5.77
+     }
+    ],
     "s1": false,
     "s20": false,
     "s50": false,
-    "open": true,
-    "pending": {
-     "frac": 1,
-     "why": "손절(ADR 종가)"
-    },
+    "open": false,
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -442,10 +458,11 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 184.41000366210938,
-    "lastDate": "2026-12-10",
-    "retPct": -6.13,
-    "acctPct": -1.183
+    "exitDate": "2026-12-11",
+    "last": 185.77999877929688,
+    "lastDate": "2026-12-11",
+    "retPct": -5.77,
+    "acctPct": -1.113
    },
    {
     "ticker": "DOCU",
@@ -462,8 +479,8 @@
       "date": "2026-12-10",
       "why": "손절(ADR 종가)",
       "frac": 1,
-      "px": 83.52999877929688,
-      "retPct": -6.92
+      "px": 83.70500183105469,
+      "retPct": -6.72
      }
     ],
     "s1": false,
@@ -480,10 +497,10 @@
     "star": true,
     "riskPct": 0.5,
     "exitDate": "2026-12-10",
-    "last": 83.2699966430664,
-    "lastDate": "2026-12-10",
-    "retPct": -6.92,
-    "acctPct": -0.83
+    "last": 81.94000244140625,
+    "lastDate": "2026-12-11",
+    "retPct": -6.72,
+    "acctPct": -0.807
    },
    {
     "ticker": "PAYC",
@@ -500,7 +517,10 @@
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": null,
+    "pending": {
+     "frac": 1,
+     "why": "손절(ADR 종가)"
+    },
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -509,10 +529,10 @@
     ],
     "star": true,
     "riskPct": 0.5,
-    "last": 252.7899932861328,
-    "lastDate": "2026-12-10",
-    "retPct": -2.96,
-    "acctPct": -0.42
+    "last": 244.16000366210938,
+    "lastDate": "2026-12-11",
+    "retPct": -6.27,
+    "acctPct": -0.891
    },
    {
     "ticker": "VAC",
@@ -537,10 +557,38 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 125.31999969482422,
-    "lastDate": "2026-12-10",
-    "retPct": 1.06,
-    "acctPct": 0.143
+    "last": 127.36000061035156,
+    "lastDate": "2026-12-11",
+    "retPct": 2.71,
+    "acctPct": 0.363
+   },
+   {
+    "ticker": "SLAB",
+    "signal": "2026-12-10",
+    "entryDate": "2026-12-11",
+    "entry": 225.04,
+    "weightPct": 25,
+    "adr": 0.5034218717734851,
+    "stop": 223.91,
+    "hi": 225.52000427246094,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 2,
+    "last": 224.75999450683594,
+    "lastDate": "2026-12-11",
+    "retPct": -0.12,
+    "acctPct": -0.031
    }
   ],
   "skipped": [
@@ -626,8 +674,45 @@
     "why": "시장 빨간불 · 관망"
    },
    {
-    "ticker": "SLAB",
-    "session": "2026-12-10",
+    "ticker": "IRTC",
+    "session": "2026-12-11",
+    "star": true,
+    "agent": [
+     "rs",
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "SPHR",
+    "session": "2026-12-11",
+    "star": false,
+    "agent": [
+     "rs"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "MLAB",
+    "session": "2026-12-11",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "SHOP",
+    "session": "2026-12-11",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "ESLT",
+    "session": "2026-12-11",
     "star": false,
     "agent": [
      "cat"
@@ -636,11 +721,11 @@
    }
   ],
   "total": {
-   "n": 16,
-   "open": 8,
-   "closed": 8,
+   "n": 17,
+   "open": 7,
+   "closed": 10,
    "win": 0,
-   "acctPct": -6.98,
+   "acctPct": -6.99,
    "stopRate": 100
   },
   "rs": {
@@ -648,15 +733,15 @@
    "open": 1,
    "closed": 1,
    "win": 0,
-   "acctPct": -1.25,
+   "acctPct": -1.7,
    "stopRate": 100
   },
   "cat": {
-   "n": 16,
-   "open": 8,
-   "closed": 8,
+   "n": 17,
+   "open": 7,
+   "closed": 10,
    "win": 0,
-   "acctPct": -6.98,
+   "acctPct": -6.99,
    "stopRate": 100
   },
   "star": {
@@ -664,26 +749,26 @@
    "open": 1,
    "closed": 1,
    "win": 0,
-   "acctPct": -1.25,
+   "acctPct": -1.7,
    "stopRate": 100
   },
-  "openRisk": 3
+  "openRisk": 2.13
  },
  "cmp": {
   "adrIntraday": {
-   "n": 16,
-   "open": 4,
+   "n": 17,
+   "open": 5,
    "closed": 12,
    "win": 0,
-   "acctPct": -5.3,
+   "acctPct": -4.97,
    "stopRate": 100
   },
   "lod": {
-   "n": 15,
-   "open": 10,
-   "closed": 5,
+   "n": 17,
+   "open": 7,
+   "closed": 10,
    "win": 0,
-   "acctPct": -6.96,
+   "acctPct": -5.39,
    "stopRate": 100
   }
  },
@@ -692,7 +777,7 @@
   "open": 2,
   "closed": 1,
   "win": 0,
-  "acctPct": -0.82,
+  "acctPct": -0.67,
   "stopRate": 100
  }
 }

@@ -1,10 +1,10 @@
 {
- "session": "2026-12-10",
+ "session": "2026-12-11",
  "regime": {
   "green": true,
-  "ma10": 655.22,
-  "ma20": 653.75,
-  "ko": "🟡 10일선이 20일선을 막 넘음(0일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "ma10": 654.17,
+  "ma20": 651.37,
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
   "verdict": "yellow"
  },
  "rule": {
@@ -21,54 +21,302 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "SLAB",
-   "tier": "S/A 만",
-   "sector": "Technology",
-   "industry": "Semiconductors",
+   "ticker": "IRTC",
+   "tier": "★ RS 2% + S/A",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
    "rsTop": {
-    "m1": 15.6,
-    "m3": 38.6,
-    "m6": 43.3
+    "m1": 1.7,
+    "m3": 41.7,
+    "m6": 43.2
    },
    "ret": {
-    "m1": 1.62,
-    "m3": 2.5,
-    "m6": 2.47
+    "m1": 20.97,
+    "m3": 1.28,
+    "m6": 2.78
    },
    "base": {
-    "days": 11,
-    "weeks": 2.2,
-    "depthPct": 1.3,
-    "priorPct": 2.9,
-    "pivot": 223.16,
-    "pivotDate": "2026-12-01",
-    "breakDate": "2026-12-10"
+    "days": 26,
+    "weeks": 5.2,
+    "depthPct": 40.1,
+    "priorPct": 37.4,
+    "pivot": 138.36,
+    "pivotDate": "2026-11-04",
+    "breakDate": null
    },
-   "volX": 1.84,
-   "bbw": "0.013→0.019",
-   "checklist": "5/9",
+   "volX": 1.17,
+   "bbw": "0.226→0.255",
+   "checklist": "2/9",
    "grades": [
     "S2",
-    "C"
+    "B1"
    ],
-   "gradeSummary": "적자에서 흑자로 돌아섰지만, 주가는 인수 가격에 묶여 있다",
+   "gradeSummary": "100원 팔아 남기는 돈이 사상 최고로 올랐고 올해 전망도 올렸다",
    "minus": [
-    "주가가 인수 가격 바로 아래에 붙어 있어 더 오를 자리가 거의 없다",
-    "인수 때문에 회사가 전망을 아예 내놓지 않는다",
-    "오른 이유가 사업이 아니라 인수 때문일 수 있다"
+    "올린 전망의 상당 부분이 10월에 사들인 회사 매출이다",
+    "매출 증가 속도가 다섯 분기 연속 느려졌다",
+    "증권사 목표가가 11월에 줄줄이 내려갔다"
    ],
    "plus": [
-    "1년 전 적자에서 영업 흑자로 돌아섰다",
-    "주당 이익이 증권가 예상보다 24% 많았다",
-    "100원 팔아 61원이 남는 구조다"
+    "100원 팔아 남기는 돈이 1년 전보다 3.1%포인트 올랐다",
+    "올해 매출 전망과 이익 전망을 모두 올렸다",
+    "회사가 자기 주식을 2억 달러까지 사들인다"
    ],
-   "nextEarnings": null,
+   "nextEarnings": "unknown",
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
     "capped": true,
-    "stopPct": 0.5,
-    "realRiskPct": 0.13
+    "stopPct": 4.2,
+    "realRiskPct": 1.05
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 76,
+     "d5": {
+      "n": 76,
+      "win": 59,
+      "med": 2.3,
+      "avg": 4.7
+     },
+     "d20": {
+      "n": 73,
+      "win": 59,
+      "med": 4.7,
+      "avg": 7.1
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 12.2,
+      "avg": 15.8
+     },
+     "rule": {
+      "n": 76,
+      "win": 37,
+      "med": -2.5,
+      "avg": 2.8
+     },
+     "stopRate": 38
+    },
+    "ticker": [
+     {
+      "d": "2025-08-01",
+      "rs2": false,
+      "r20": 3.91,
+      "r60": 10.95,
+      "rule": -4.48
+     },
+     {
+      "d": "2025-09-03",
+      "rs2": false,
+      "r20": -1.52,
+      "r60": 6.53,
+      "rule": -0.92
+     },
+     {
+      "d": "2025-10-31",
+      "rs2": false,
+      "r20": -1.59,
+      "r60": -16.4,
+      "rule": -2.33
+     },
+     {
+      "d": "2026-10-29",
+      "rs2": false,
+      "r20": null,
+      "r60": null,
+      "rule": -2.87
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-09 Zacks: Why Is Hims & Hers Health (HIMS) Down 25.6% Since Last Earnings Report?",
+    "2026-12-08 Simply Wall St.: iRhythm Holdings (IRTC) Stock Trades Near Fair Value On Sales",
+    "2026-12-07 Fintel: iRhythm Holdings, Inc. issued an investor presentation as part of the Company’s shareholder engagement program",
+    "2026-12-07 SEC: SEC 8-K · Reg FD 공시, 재무제표·첨부",
+    "2026-11-26 MarketBeat: iRhythm Technologies Eyes Primary Care Growth and MCT Gains After VitalConnect Deal",
+    "2026-11-20 BNK Invest: Friday 11/20 Insider Buying Report: IRTC, PLD",
+    "2026-11-18 RTTNews: IRhythm Signs $100 Mln Accelerated Share Buyback Agreement With JPMorgan",
+    "2026-11-18 Fintel: iRhythm Technologies, Inc. Enters into $100.0 million Accelerated Share Repurchase Agreement",
+    "2026-11-13 SEC: SEC 8-K · 임원 변동, 재무제표·첨부",
+    "2026-11-12 Fintel: iRhythm Technologies, Inc. Announces $200.0 Million Share Repurchase Program"
+   ]
+  },
+  {
+   "codeRank": 2,
+   "ticker": "SPHR",
+   "tier": "RS 2%",
+   "sector": "Communication Services",
+   "industry": "Entertainment",
+   "rsTop": {
+    "m1": 1.5,
+    "m3": 33.5,
+    "m6": 54.4
+   },
+   "ret": {
+    "m1": 22.76,
+    "m3": 4.74,
+    "m6": -4.04
+   },
+   "base": null,
+   "volX": 1.28,
+   "bbw": "0.228→0.253",
+   "checklist": "1/9",
+   "grades": [
+    "B1",
+    "B2"
+   ],
+   "gradeSummary": "공연 '오즈의 마법사'가 대박났고 해외 공연장 계획이 굴러간다",
+   "minus": [
+    "스포츠 채널 매출이 1년 전보다 15% 줄었다",
+    "9월 분기에 2억 4천만 달러 영업손실을 냈다",
+    "증권가 예상 이익이 최근 석 달 내리 깎였다"
+   ],
+   "plus": [
+    "공연장 부문 매출이 1년 전보다 14% 늘었다",
+    "오즈의 마법사 티켓 판매가 5억 달러를 넘었다",
+    "아부다비·내셔널하버 공연장 준비가 이어진다"
+   ],
+   "nextEarnings": "unknown",
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 4.5,
+    "realRiskPct": 1.13
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 76,
+     "d5": {
+      "n": 76,
+      "win": 59,
+      "med": 2.3,
+      "avg": 4.7
+     },
+     "d20": {
+      "n": 73,
+      "win": 59,
+      "med": 4.7,
+      "avg": 7.1
+     },
+     "d60": {
+      "n": 50,
+      "win": 64,
+      "med": 12.2,
+      "avg": 15.8
+     },
+     "rule": {
+      "n": 76,
+      "win": 37,
+      "med": -2.5,
+      "avg": 2.8
+     },
+     "stopRate": 38
+    },
+    "ticker": [
+     {
+      "d": "2025-11-05",
+      "rs2": false,
+      "r20": 15.48,
+      "r60": 25.6,
+      "rule": 16.99
+     },
+     {
+      "d": "2026-02-12",
+      "rs2": true,
+      "r20": -4.39,
+      "r60": 17.21,
+      "rule": -2.92
+     },
+     {
+      "d": "2026-04-02",
+      "rs2": false,
+      "r20": 6.62,
+      "r60": 32.14,
+      "rule": 4.52
+     },
+     {
+      "d": "2026-06-01",
+      "rs2": false,
+      "r20": 18.31,
+      "r60": 3.07,
+      "rule": 6.91
+     },
+     {
+      "d": "2026-08-04",
+      "rs2": false,
+      "r20": -11.64,
+      "r60": -28.94,
+      "rule": -1.78
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-08 Insider Monkey: Expansion Beyond Las Vegas Unlocks Sphere Entertainment’s (SPHR) Long-Term Earnings",
+    "2026-11-28 Simply Wall St.: Sphere Entertainment (SPHR) Stock Looks Reasonable As Its 333% Five Year Run Continues",
+    "2026-11-08 MarketBeat: What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
+    "2026-11-05 The Motley Fool: Sphere Ent (SPHR) Q1 2027 Earnings Call Transcript",
+    "2026-11-05 Zacks: Sphere Entertainment (SPHR) Reports Q3 Loss, Beats Revenue Estimates",
+    "2026-11-05 Zacks: Sphere Entertainment (SPHR) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+    "2026-11-05 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+    "2026-11-04 Zacks: Atlanta Braves Holdings, Inc. (BATRA) Q3 Earnings and Revenues Miss Estimates",
+    "2026-11-03 Zacks: Angel Studios, Inc. (ANGX) Expected to Beat Earnings Estimates: Should You Buy?",
+    "2026-10-27 Zacks: Earnings Preview: Sphere Entertainment (SPHR) Q3 Earnings Expected to Decline"
+   ]
+  },
+  {
+   "codeRank": 3,
+   "ticker": "MLAB",
+   "tier": "S/A 만",
+   "sector": "Technology",
+   "industry": "Scientific & Technical Instruments",
+   "rsTop": {
+    "m1": 3.9,
+    "m3": 10.4,
+    "m6": 2.8
+   },
+   "ret": {
+    "m1": 11.68,
+    "m3": 18.76,
+    "m6": 64.38
+   },
+   "base": {
+    "days": 9,
+    "weeks": 1.8,
+    "depthPct": 10.1,
+    "priorPct": 26.1,
+    "pivot": 148.77,
+    "pivotDate": "2026-12-02",
+    "breakDate": "2026-12-11"
+   },
+   "volX": 1.56,
+   "bbw": "0.13→0.151",
+   "checklist": "5/9",
+   "grades": [
+    "S2"
+   ],
+   "gradeSummary": "매출은 제자리인데 남기는 돈이 크게 늘었다",
+   "minus": [
+    "매출은 1년에 2.6%밖에 안 늘었다",
+    "분기 주당 이익이 증권가 예상을 밑돌았다",
+    "회사 전망대로면 내년 매출도 거의 제자리다"
+   ],
+   "plus": [
+    "영업이익이 1년 전보다 77.6% 늘었다",
+    "100원 팔아 남기는 돈이 2.5%포인트 올랐다",
+    "회사가 처음으로 1년 전체 전망을 내놨다"
+   ],
+   "nextEarnings": "unknown",
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 4,
+    "realRiskPct": 1
    },
    "watchOnly": false,
    "odds": {
@@ -102,53 +350,276 @@
     },
     "ticker": [
      {
-      "d": "2026-01-06",
+      "d": "2026-04-06",
       "rs2": false,
-      "r20": 40.19,
-      "r60": 43.1,
-      "rule": -3.37
+      "r20": 11.76,
+      "r60": 13.58,
+      "rule": 2.81
      },
      {
-      "d": "2026-02-04",
-      "rs2": true,
-      "r20": -0.64,
-      "r60": 6.37,
-      "rule": -0.39
+      "d": "2026-08-11",
+      "rs2": false,
+      "r20": 9.23,
+      "r60": 7.78,
+      "rule": 11.17
      },
      {
-      "d": "2026-09-02",
+      "d": "2026-09-24",
       "rs2": false,
-      "r20": 1.25,
-      "r60": 1,
-      "rule": 0.69
-     },
-     {
-      "d": "2026-10-01",
-      "rs2": false,
-      "r20": -0.25,
+      "r20": -7.17,
       "r60": null,
-      "rule": -0.67
+      "rule": -3.73
      },
      {
-      "d": "2026-12-01",
+      "d": "2026-11-10",
       "rs2": false,
       "r20": null,
       "r60": null,
-      "rule": null
+      "rule": -0.99
      }
     ]
    },
    "headlines": [
-    "2026-12-10 Simply Wall St.: Silicon Labs (SLAB) Stock Looks Discounted On Its 83% Run",
-    "2026-12-10 MT Newswires: Silicon Laboratories Integrates Antmicro's Simulation Framework for Virtual Hardware Testing",
-    "2026-12-10 Simply Wall St.: Silicon Laboratories (SLAB) Launches Virtual Hardware Tools, Is It Fully Valued?",
-    "2026-12-10 PR Newswire: Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
-    "2026-12-09 Trefis: What Will Decide TXN Stock Over The Next Six Months?",
-    "2026-12-08 PR Newswire: Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
-    "2026-12-04 Zacks: Silicon Laboratories (SLAB) Is Up 0.51% in One Week: What You Should Know",
-    "2026-12-02 BNK Invest: Silicon Laboratories Reaches Analyst Target Price",
-    "2026-12-01 Simply Wall St.: Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal",
-    "2026-11-10 Zacks: Silicon Laboratories (SLAB) Surpasses Q3 Earnings and Revenue Estimates"
+    "2026-11-27 BNK Invest: Ex-Div Reminder for Mesa Laboratories (MLAB)",
+    "2026-11-24 Fintel: Mesa Laboratories Consensus Price Target Increased by 20% to $153.00",
+    "2026-11-10 The Motley Fool: Mesa Labs (MLAB) Q2 2027 Earnings Call Transcript",
+    "2026-11-10 MarketBeat: What Mesa Laboratories (MLAB) Said on Its Q2 Earnings Call",
+    "2026-11-10 Fintel: Mesa Laboratories, Inc. Reports Second Quarter Fiscal Year 2027 Results and Issues Full-Year Guidance",
+    "2026-11-09 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)"
+   ]
+  },
+  {
+   "codeRank": 4,
+   "ticker": "SHOP",
+   "tier": "S/A 만",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "rsTop": {
+    "m1": 5.3,
+    "m3": 5,
+    "m6": 4.3
+   },
+   "ret": {
+    "m1": 9.88,
+    "m3": 25.41,
+    "m6": 49.78
+   },
+   "base": {
+    "days": 40,
+    "weeks": 8,
+    "depthPct": 31.9,
+    "priorPct": 62.5,
+    "pivot": 180.41,
+    "pivotDate": "2026-10-16",
+    "breakDate": null
+   },
+   "volX": 8.82,
+   "bbw": "0.209→0.242",
+   "checklist": "3/9",
+   "grades": [
+    "A1"
+   ],
+   "gradeSummary": "블랙프라이데이 판매가 사상 최대였고 인공지능 경로 주문이 폭발했다",
+   "minus": [
+    "판매액은 가게들 매출이고 회사가 받는 건 그 일부다",
+    "이번 분기 주당 이익 예상이 최근 한 달 사이 내려갔다"
+   ],
+   "plus": [
+    "판매액이 1년 전보다 24% 늘었다",
+    "인공지능을 타고 온 주문이 6.6배로 늘었다",
+    "처음 물건을 판 창업자가 2만 5천 명 넘는다"
+   ],
+   "nextEarnings": "unknown",
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 5.7,
+    "realRiskPct": 1.41
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3595,
+     "d5": {
+      "n": 3557,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3446,
+      "win": 54,
+      "med": 1,
+      "avg": 1.8
+     },
+     "d60": {
+      "n": 2960,
+      "win": 58,
+      "med": 3.1,
+      "avg": 6.3
+     },
+     "rule": {
+      "n": 3512,
+      "win": 37,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 43
+    },
+    "ticker": [
+     {
+      "d": "2025-10-03",
+      "rs2": false,
+      "r20": 3.84,
+      "r60": -3.35,
+      "rule": -7.47
+     },
+     {
+      "d": "2026-08-05",
+      "rs2": false,
+      "r20": 1.52,
+      "r60": 9.6,
+      "rule": -0.02
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-11 The Motley Fool: Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy",
+    "2026-12-10 PR Newswire: TaxValet Publishes Shopify Sales Tax Filing Guide and Tracker",
+    "2026-12-10 GlobeNewswire: AI-Powered Website Builder Global Market Outlook Report 2026-2030 | Capitalize on 19.9% CAGR with Wix, Shopify, Webflow and Hostinger",
+    "2026-12-10 PR Newswire: Gladly Launches Self-Serve AI App for Shopify Brands of Any Size",
+    "2026-12-10 Simply Wall St.: Should Shopify (SHOP) Investors Rethink Its Moat After Morningstar's Upgrade?",
+    "2026-12-09 Zacks: SPT or SHOP: Which Is the Better Value Stock Right Now?",
+    "2026-12-09 GlobeNewswire: FeedMastery Launches Google Merchant Center Business Details Not Verified and Business Video Verification Services",
+    "2026-12-09 Business Wire: Zamp Named as a Shopify Preferred Partner for Fully Managed Sales Tax",
+    "2026-12-09 GlobeNewswire: Gardners Candies Lands Major Retail Deal with DICK'S Sporting Goods Stores",
+    "2026-12-08 The Motley Fool: DoorDash vs. Shopify: Which Stock Is a Better Buy for 2027?"
+   ]
+  },
+  {
+   "codeRank": 5,
+   "ticker": "ESLT",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "rsTop": {
+    "m1": 5.7,
+    "m3": 30.6,
+    "m6": 43.5
+   },
+   "ret": {
+    "m1": 9.48,
+    "m3": 5.9,
+    "m6": 2.62
+   },
+   "base": {
+    "days": 33,
+    "weeks": 6.6,
+    "depthPct": 21.1,
+    "priorPct": 25.3,
+    "pivot": 815.13,
+    "pivotDate": "2026-10-29",
+    "breakDate": null
+   },
+   "volX": 1.23,
+   "bbw": "0.177→0.206",
+   "checklist": "2/9",
+   "grades": [
+    "A1",
+    "B1"
+   ],
+   "gradeSummary": "밀린 주문이 1년 전보다 31% 늘어 사상 최대가 됐다",
+   "minus": [
+    "증권사 의견은 중립·보유에 머물러 있다",
+    "다음 실적 발표가 2027년 3월로 멀다",
+    "회사가 내놓은 성장률은 증권가 예상과 비슷한 수준이다"
+   ],
+   "plus": [
+    "밀린 주문이 330억 달러로 사상 최대다",
+    "주문 증가가 유럽에서 나오고 있다",
+    "회사가 2027년에도 10% 후반 성장을 예상한다"
+   ],
+   "nextEarnings": "unknown",
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 2.6,
+    "realRiskPct": 0.64
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3595,
+     "d5": {
+      "n": 3557,
+      "win": 54,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3446,
+      "win": 54,
+      "med": 1,
+      "avg": 1.8
+     },
+     "d60": {
+      "n": 2960,
+      "win": 58,
+      "med": 3.1,
+      "avg": 6.3
+     },
+     "rule": {
+      "n": 3512,
+      "win": 37,
+      "med": -1.9,
+      "avg": 0.7
+     },
+     "stopRate": 43
+    },
+    "ticker": [
+     {
+      "d": "2025-11-17",
+      "rs2": false,
+      "r20": 3.06,
+      "r60": 32.72,
+      "rule": -2.12
+     },
+     {
+      "d": "2025-12-17",
+      "rs2": false,
+      "r20": 28.74,
+      "r60": 72.64,
+      "rule": 17.99
+     },
+     {
+      "d": "2026-02-24",
+      "rs2": false,
+      "r20": 19.2,
+      "r60": -0.17,
+      "rule": 7.84
+     },
+     {
+      "d": "2026-05-28",
+      "rs2": false,
+      "r20": -18.28,
+      "r60": -19.44,
+      "rule": -5.76
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-09 GlobeNewswire: Missile Approach Warning System Market Forecast to Grow from $1.66 Billion (2026) to $2.24 Billion by 2030, Profiling RTX, Lockheed Martin, BAE Systems, Elbit Systems & 18 Other Key Players",
+    "2026-12-08 MT Newswires: Update: Elbit Systems Shares Rise After Signing $150 Million of Radio Systems Contracts With International Customer",
+    "2026-12-08 Benzinga: Elbit Systems Lands $150 Million Deal To Advance Battlefield Connectivity",
+    "2026-12-08 InvestorsHub: Elbit Systems Secures $150 Million in Tactical Communications Contracts With International Customer",
+    "2026-12-08 Stocktwits: Elbit Systems Wins $150M Contracts — CEO Sees Role In Shaping Future Of Battlefield Connectivity",
+    "2026-12-08 MT Newswires: Elbit Systems Signs $150 Million of Radio Systems Contracts With International Customer",
+    "2026-12-08 IntelliNews: Israel’s Elbit Systems secures $150mn international order for tactical comms systems",
+    "2026-12-08 PR Newswire: Elbit Systems Awarded Approximately $150 Million in Contracts to Supply Next-Generation Multi-Channel Communication Systems to an International Customer",
+    "2026-12-07 Zacks: Are Aerospace Stocks Lagging  Elbit Systems (ESLT) This Year?",
+    "2026-11-25 Zacks: Elbit (ESLT) Upgraded to Strong Buy: Here's Why"
    ]
   }
  ]

@@ -209,6 +209,47 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "IRTC",
+   "session": "2026-12-11",
+   "star": true,
+   "agent": [
+    "rs",
+    "cat"
+   ]
+  },
+  {
+   "ticker": "SPHR",
+   "session": "2026-12-11",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "MLAB",
+   "session": "2026-12-11",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "session": "2026-12-11",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "ESLT",
+   "session": "2026-12-11",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }
