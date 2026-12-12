@@ -68,7 +68,7 @@
     "weightPct": 25,
     "capped": true,
     "stopPct": 4.2,
-    "realRiskPct": 1.05
+    "realRiskPct": 1.06
    },
    "watchOnly": false,
    "odds": {
@@ -153,7 +153,7 @@
    "rsTop": {
     "m1": 1.5,
     "m3": 33.5,
-    "m6": 54.4
+    "m6": 54.5
    },
    "ret": {
     "m1": 22.76,
@@ -264,8 +264,7 @@
     "2026-11-05 Zacks: Sphere Entertainment (SPHR) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
     "2026-11-05 SEC: SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
     "2026-11-04 Zacks: Atlanta Braves Holdings, Inc. (BATRA) Q3 Earnings and Revenues Miss Estimates",
-    "2026-11-03 Zacks: Angel Studios, Inc. (ANGX) Expected to Beat Earnings Estimates: Should You Buy?",
-    "2026-10-27 Zacks: Earnings Preview: Sphere Entertainment (SPHR) Q3 Earnings Expected to Decline"
+    "2026-11-03 Zacks: Angel Studios, Inc. (ANGX) Expected to Beat Earnings Estimates: Should You Buy?"
    ]
   },
   {
@@ -413,7 +412,7 @@
     "pivotDate": "2026-10-16",
     "breakDate": null
    },
-   "volX": 8.82,
+   "volX": 8.85,
    "bbw": "0.209→0.242",
    "checklist": "3/9",
    "grades": [
@@ -435,7 +434,7 @@
     "weightPct": 25,
     "capped": true,
     "stopPct": 5.7,
-    "realRiskPct": 1.41
+    "realRiskPct": 1.42
    },
    "watchOnly": false,
    "odds": {
@@ -485,16 +484,16 @@
     ]
    },
    "headlines": [
+    "2026-12-12 The Motley Fool: Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
+    "2026-12-12 Simply Wall St.: Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
+    "2026-12-12 Simply Wall St.: Holiday Sales Surge Could Change The Case For Shopify Stock",
+    "2026-12-11 The Motley Fool: Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
     "2026-12-11 The Motley Fool: Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy",
-    "2026-12-10 PR Newswire: TaxValet Publishes Shopify Sales Tax Filing Guide and Tracker",
-    "2026-12-10 GlobeNewswire: AI-Powered Website Builder Global Market Outlook Report 2026-2030 | Capitalize on 19.9% CAGR with Wix, Shopify, Webflow and Hostinger",
-    "2026-12-10 PR Newswire: Gladly Launches Self-Serve AI App for Shopify Brands of Any Size",
-    "2026-12-10 Simply Wall St.: Should Shopify (SHOP) Investors Rethink Its Moat After Morningstar's Upgrade?",
     "2026-12-09 Zacks: SPT or SHOP: Which Is the Better Value Stock Right Now?",
-    "2026-12-09 GlobeNewswire: FeedMastery Launches Google Merchant Center Business Details Not Verified and Business Video Verification Services",
-    "2026-12-09 Business Wire: Zamp Named as a Shopify Preferred Partner for Fully Managed Sales Tax",
-    "2026-12-09 GlobeNewswire: Gardners Candies Lands Major Retail Deal with DICK'S Sporting Goods Stores",
-    "2026-12-08 The Motley Fool: DoorDash vs. Shopify: Which Stock Is a Better Buy for 2027?"
+    "2026-12-08 The Motley Fool: DoorDash vs. Shopify: Which Stock Is a Better Buy for 2027?",
+    "2026-12-06 The Motley Fool: Shopify Merchants Sold $18.1 Billion Over Black Friday Weekend. Here's Why That Matters for Investors.",
+    "2026-12-05 CNBC: 'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+    "2026-12-04 Zacks: Here is What to Know Beyond Why Shopify Inc. (SHOP) is a Trending Stock"
    ]
   },
   {
@@ -522,7 +521,7 @@
     "pivotDate": "2026-10-29",
     "breakDate": null
    },
-   "volX": 1.23,
+   "volX": 1.24,
    "bbw": "0.177→0.206",
    "checklist": "2/9",
    "grades": [
