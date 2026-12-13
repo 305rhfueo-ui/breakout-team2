@@ -1,21 +1,21 @@
 {
  "SPHR": {
-  "updated": "2026-12-12T22:24:25.707Z",
+  "updated": "2026-12-13T22:25:53.530Z",
   "items": [
+   {
+    "title": "Sphere Entertainment (SPHR) Stock Looks Like A Bargain On Cash Flow",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-stock-looks-231236993.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Expansion Beyond Las Vegas Unlocks Sphere Entertainment’s (SPHR) Long-Term Earnings",
     "url": "https://finance.yahoo.com/markets/stocks/articles/expansion-beyond-las-vegas-unlocks-155517309.html",
     "date": "2026-12-08",
     "publisher": "Insider Monkey",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Sphere Entertainment (SPHR) Stock Looks Reasonable As Its 333% Five Year Run Continues",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-stock-looks-030950987.html",
-    "date": "2026-11-28",
-    "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -99,7 +99,7 @@
   "nameKo": "스피어 엔터테인먼트"
  },
  "IRTC": {
-  "updated": "2026-12-12T22:24:25.726Z",
+  "updated": "2026-12-13T22:25:54.211Z",
   "items": [
    {
     "title": "Why Is Hims & Hers Health (HIMS) Down 25.6% Since Last Earnings Report?",
@@ -261,8 +261,17 @@
   "nameKo": "아이리듬 홀딩스"
  },
  "MLAB": {
-  "updated": "2026-12-12T22:24:25.731Z",
+  "updated": "2026-12-13T22:25:58.522Z",
   "items": [
+   {
+    "title": "Mesa Laboratories (MLAB) Stock Sees Fair Value Lift After Analysts Back Revenue Guidance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mesa-laboratories-mlab-stock-sees-130656889.html",
+    "date": "2026-12-13",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Ex-Div Reminder for Mesa Laboratories (MLAB)",
     "url": "https://www.nasdaq.com/articles/ex-div-reminder-mesa-laboratories-mlab",
@@ -321,7 +330,7 @@
   "sources": {
    "nasdaq": 12,
    "cnbc": 0,
-   "yahoo": 0,
+   "yahoo": 1,
    "sec": 8,
    "kr": 0
   },
@@ -333,8 +342,17 @@
   "nameKo": "메사 래브러토리스"
  },
  "SHOP": {
-  "updated": "2026-12-12T22:24:27.914Z",
+  "updated": "2026-12-13T22:26:02.950Z",
   "items": [
+   {
+    "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
+    "url": "https://finance.yahoo.com/technology/ai/articles/self-improving-ai-investment-risk-002802603.html",
+    "date": "2026-12-13",
+    "publisher": "Motley Fool",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
     "url": "https://www.nasdaq.com/articles/shopify-stock-just-rallied-more-20-under-3-weeks-history-says-what-its-other-fast-rallies",
@@ -342,7 +360,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
@@ -351,7 +369,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
@@ -360,7 +378,7 @@
     "publisher": "Simply Wall St.",
     "via": "Yahoo",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
@@ -369,7 +387,7 @@
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy",
@@ -528,7 +546,7 @@
   "sources": {
    "nasdaq": 12,
    "cnbc": 8,
-   "yahoo": 3,
+   "yahoo": 4,
    "sec": 8,
    "kr": 1
   },
@@ -541,29 +559,92 @@
      "broker": "신한투자증권",
      "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
      "summary": "- 온라인 스토어, 통합 판매 채널, POS(Point-of-Sale) 시스템 등을 통해 다양한 규모의 비즈니스를 창업·운영할 수 있도록 지원하는 커머스 인프라 플랫폼- 개인 셀러부터 대기업까지 고객층이 폭넓게 분산. 최근에는 엔터프라이즈·해외·오프라인·B2B 등 상위시장 진출을 통해 ",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxegek.pdf"
     }
    ]
   },
   "nameKo": "쇼피파이"
  },
  "META": {
-  "updated": "2026-12-12T22:24:27.928Z",
+  "updated": "2026-12-13T22:26:02.963Z",
   "items": [
    {
-    "title": "Is Google's Pain Meta's Gain?",
-    "url": "https://www.nasdaq.com/articles/googles-pain-metas-gain",
-    "date": "2026-12-11",
+    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "url": "https://www.nasdaq.com/articles/alphabet-vs-meta-platforms-which-artificial-intelligence-stock-better-buy-2027",
+    "date": "2026-12-13",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": true
    },
    {
-    "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
-    "url": "https://www.nasdaq.com/articles/investors-heavily-search-meta-platforms-inc-meta-here-what-you-need-know-0",
+    "title": "The AI Sell-Off Puts &quot;Magnificent Seven&quot; Spending Under the Microscope. Meta Platforms Has the Most to Prove.",
+    "url": "https://www.nasdaq.com/articles/ai-sell-puts-magnificent-seven-spending-under-microscope-meta-platforms-has-most-prove",
+    "date": "2026-12-13",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html",
+    "date": "2026-12-13",
+    "publisher": "Moneywise",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-alphabet-much-better-job-175245419.html",
+    "date": "2026-12-13",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Muse Rollout May Change The Case For Meta Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/muse-rollout-may-change-case-151034924.html",
+    "date": "2026-12-13",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Nscale in legal battle with US giant over ‘confusingly similar’ name",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nscale-legal-battle-us-giant-145200980.html",
+    "date": "2026-12-13",
+    "publisher": "The Telegraph",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services",
+    "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-draws-uk-140714301.html",
+    "date": "2026-12-13",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Meta’s Muse Is No. 1 “Across All 27 EU Countries.” Here’s What It Means for Meta’s Margins",
+    "url": "https://finance.yahoo.com/technology/ai/articles/meta-muse-no-1-across-140535389.html",
+    "date": "2026-12-13",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Is Google's Pain Meta's Gain?",
+    "url": "https://www.nasdaq.com/articles/googles-pain-metas-gain",
     "date": "2026-12-11",
-    "publisher": "Zacks",
+    "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
@@ -601,33 +682,6 @@
     "date": "2026-12-11",
     "publisher": "CNBC",
     "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Meta Unveils AI That Decodes Brain Scans. Is This Neuroscience’s ChatGPT Moment?",
-    "url": "https://finance.yahoo.com/m/739168eb-6032-3ee6-ac6a-2e69ccdf9ecc/meta-unveils-ai-that-decodes.html",
-    "date": "2026-12-11",
-    "publisher": "Barrons.com",
-    "via": "Yahoo",
-    "paywall": true,
-    "isNew": false
-   },
-   {
-    "title": "OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation.",
-    "url": "https://finance.yahoo.com/technology/ai/articles/openais-annualized-revenue-just-went-192201647.html",
-    "date": "2026-12-11",
-    "publisher": "Motley Fool",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
-    "url": "https://www.nasdaq.com/articles/metas-2-1-stock-split-arrives-january-it-buy-2026-over",
-    "date": "2026-12-10",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
     "paywall": false,
     "isNew": false
    },
@@ -698,7 +752,7 @@
   "sources": {
    "nasdaq": 4,
    "cnbc": 8,
-   "yahoo": 2,
+   "yahoo": 6,
    "sec": 8,
    "kr": 30
   },
@@ -711,42 +765,42 @@
      "broker": "대신증권",
      "title": "[메타 플랫폼스(페이스북) (NAS:META)] Muse 에이전트로 새로운 소비자 플랫폼 구축",
      "summary": "- 3Q26 매출 646억 달러로 컨센서스 상회- 개인용 에이전트 Muse 출시 6주 만에 사용자 1,000만 명 돌파- Muse Wonder 경쟁력 강화, 추론 비용 효율 10배 개선 및 수익화 추진",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkllcqxkegmlxgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkllcqxkegmlxgcgxegek.pdf"
     },
     {
      "date": "2026-10-27",
      "broker": "대신증권",
      "title": "[메타 플랫폼스(페이스북) (NAS:META)] [Issue & News] 950억 달러 유상증자 추진 - 사상 최대 규모 주식 발행으로 인프라 투자 재원 확보",
      "summary": "- 메타, 950억 달러 규모 사상 최대 유상증자 추진- 3분기 FCF -21.2억 달러로 첫 적자, 4분기 캐펙스 부담 지속- 비의결권 Class C 신설이 조달 통로, 희석·자본비용 부담 상존",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczlmmmmzxxegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczlmmmmzxxegcgxegek.pdf"
     },
     {
      "date": "2026-10-26",
      "broker": "대신증권",
      "title": "[메타 플랫폼스(페이스북) (NAS:META)] [Issue & News] 약 350억 달러 주식 공모에 더해 최대 600억 달러 시장매도형(ATM) 예고 - 희석 우려로 주가 하락",
      "summary": "- 메타, 보통주·전환우선주 묶어 약 350억 달러 공모 발표- Class C 거래 개시 후 600억 달러 ATM 프로그램 추가 예고- 엔비디아·AMD·브로드컴 최대 50억 달러 매입 관심 표명",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmlqmkxmeegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmlqmkxmeegcgxegek.pdf"
     },
     {
      "date": "2026-10-23",
      "broker": "대신증권",
      "title": "[메타 플랫폼스(페이스북) (NAS:META)] [3Q26 Review] 분기 자유현금흐름 첫 적자 전환 속 무의결권 종류주 신설 - 설비투자 자금 조달 수단 확대",
      "summary": "- Class C 무의결권 신주, 2대1 분할 효과·2027년 시행- 저커버그, 8년 CEO 유지 조건으로 지분 20% 매도 가능- 3분기 FCF 첫 적자(-21.2억 달러), 법적비용에 마진 압박",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqekxxmmllmmgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqekxxmmllmmgcgxegek.pdf"
     },
     {
      "date": "2026-10-23",
      "broker": "SK증권",
      "title": "[메타 플랫폼스(페이스북) (NAS:META)] Muse의 업사이드는 어디까지일까?",
      "summary": "- Signal: 최초의 Consumer Agent, Muse!- Key: 당연한 것처럼 계속되는 본업 개선- Step: 1 년 내 현금 부족이 유력",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqecekmqmkgggcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqecekmqmkgggcgxegek.pdf"
     }
    ]
   },
   "nameKo": "메타 플랫폼스(페이스북)"
  },
  "ESLT": {
-  "updated": "2026-12-12T22:24:27.939Z",
+  "updated": "2026-12-13T22:26:06.718Z",
   "items": [
    {
     "title": "Missile Approach Warning System Market Forecast to Grow from $1.66 Billion (2026) to $2.24 Billion by 2030, Profiling RTX, Lockheed Martin, BAE Systems, Elbit Systems & 18 Other Key Players",
@@ -945,29 +999,38 @@
      "broker": "키움증권",
      "title": "[엘빗 시스템스 (NAS:ESLT)] 현재와 미래를 모두 아우르는 포트폴리오 구축",
      "summary": "- 무인기, 항공전자, ISR, 다연장로켓 등 첨단 무기를 생산하는 이스라엘 방산 업체- 유럽, 중동 지역의 분쟁 지속에 따른 방산 수요 증가의 수혜 전망- 항공 및 해양 무인기 토탈 솔루션 구축을 통해 미래 무기 체계 사업 확대 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzxkxiqglqlgmgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzxkxiqglqlgmgcgxegek.pdf"
     },
     {
      "date": "2026-06-02",
      "broker": "키움증권",
      "title": "[엘빗 시스템스 (NAS:ESLT)] 수주잔고의 뚜렷한 우상향 흐름",
      "summary": "- 무인기, 항공전자, ISR, 다연장로켓 등 첨단 무기를 생산하는 이스라엘 방산 업체- 유럽, 중동 지역의 분쟁 지속에 따른 방산 수요 증가의 수혜 전망- 1Q26 실적 호조 지속, 컨센서스 대비 매출액 +2.0%, 조정 EPS +12.1%",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlczigixkgclzxgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlczigixkgclzxgcgxegek.pdf"
     },
     {
      "date": "2026-03-27",
      "broker": "키움증권",
      "title": "[엘빗 시스템스 (NAS:ESLT)] 중동 전쟁의 영향으로 성장 가속화 전망",
      "summary": "- 무인기, 항공전자, ISR, 다연장로켓 등 첨단 무기를 생산하는 이스라엘 방산 업체- 4Q25 호실적 발표, 컨센서스 대비 매출액 +2.6%, 조정 EPS +12.1%- 미국/이스라엘-이란 전쟁의 영향으로 성장 가속화 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkzqimxcxzqxqgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkzqimxcxzqxqgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "엘빗 시스템스"
  },
  "TDG": {
-  "updated": "2026-12-12T22:24:29.762Z",
+  "updated": "2026-12-13T22:26:10.871Z",
   "items": [
+   {
+    "title": "Is a Tesla/SpaceX Mega-Merger Imminent?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-mega-merger-imminent-144502648.html",
+    "date": "2026-12-13",
+    "publisher": "Motley Fool",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Why Is TransDigm (TDG) Up 2.7% Since Last Earnings Report?",
     "url": "https://www.nasdaq.com/articles/why-transdigm-tdg-27-last-earnings-report",
@@ -1125,7 +1188,7 @@
   "sources": {
    "nasdaq": 8,
    "cnbc": 1,
-   "yahoo": 8,
+   "yahoo": 9,
    "sec": 8,
    "kr": 0
   },
@@ -1137,7 +1200,7 @@
   "nameKo": "트랜스다임 그룹"
  },
  "JOYY": {
-  "updated": "2026-12-12T22:24:31.685Z",
+  "updated": "2026-12-13T22:26:22.235Z",
   "items": [
    {
     "title": "Is JOYY (JOYY) Above Fair Value After A 144% Run?",
@@ -1191,8 +1254,17 @@
   "nameKo": "조이(ADR)"
  },
  "AWR": {
-  "updated": "2026-12-12T22:24:34.003Z",
+  "updated": "2026-12-13T22:26:25.629Z",
   "items": [
+   {
+    "title": "How Many Shares of American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-american-water-works-230612593.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "How Many Shares of Essential Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-essential-utilities-american-213625659.html",
@@ -1260,7 +1332,7 @@
   "sources": {
    "nasdaq": 6,
    "cnbc": 0,
-   "yahoo": 2,
+   "yahoo": 3,
    "sec": 8,
    "kr": 0
   },
@@ -1272,7 +1344,7 @@
   "nameKo": "아메리칸 스테이츠 워터"
  },
  "UAL": {
-  "updated": "2026-12-12T22:24:34.017Z",
+  "updated": "2026-12-13T22:26:25.642Z",
   "items": [
    {
     "title": "United Airlines (UAL) Declines More Than Market: Some Information for Investors",
@@ -1434,7 +1506,7 @@
   "nameKo": "유나이티드 에어라인스 홀딩스"
  },
  "LNTH": {
-  "updated": "2026-12-12T22:24:34.027Z",
+  "updated": "2026-12-13T22:26:25.650Z",
   "items": [
    {
     "title": "SEC 8-K · 기타 중요사건",
@@ -1470,7 +1542,7 @@
   "nameKo": "랜티우스 홀딩스"
  },
  "STN": {
-  "updated": "2026-12-12T22:24:40.874Z",
+  "updated": "2026-12-13T22:26:30.404Z",
   "items": [
    {
     "title": "Stantec Price Target Raised to CA$151 at TD",
@@ -1659,7 +1731,7 @@
   "nameKo": "스탠텍"
  },
  "COR": {
-  "updated": "2026-12-12T22:24:42.633Z",
+  "updated": "2026-12-13T22:26:34.724Z",
   "items": [
    {
     "title": "Is Cencora (COR) Still A Bargain After The EyeSouth Deal?",
@@ -1848,14 +1920,59 @@
   "nameKo": "센코라"
  },
  "KO": {
-  "updated": "2026-12-12T22:24:44.477Z",
+  "updated": "2026-12-13T22:26:38.157Z",
   "items": [
+   {
+    "title": "Warren Buffett's Final Scorecard: $1,000 Became $61 Million",
+    "url": "https://www.nasdaq.com/articles/warren-buffetts-final-scorecard-1000-became-61-million",
+    "date": "2026-12-13",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "If I Could Only Buy 1 Dividend Stock With $1,000 Before the End of the Year, This Would Be It",
+    "url": "https://www.nasdaq.com/articles/if-i-could-only-buy-1-dividend-stock-1000-end-year-would-be-it",
+    "date": "2026-12-13",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy?",
     "url": "https://www.nasdaq.com/articles/coca-cola-stock-hit-all-time-high-november-it-too-late-buy",
     "date": "2026-12-12",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "3 Dividend Stocks With Reliable Cash Flow for Uncertain Markets",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-reliable-cash-181320302.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "What Coca-Cola Holders Bought Into",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-holders-bought-151220038.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Coca-Cola or CVS: Only One Gets My Dividend Dollars for the Next 10 Years",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-cvs-only-one-134748195.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
     "paywall": false,
     "isNew": true
    },
@@ -1887,15 +2004,6 @@
     "isNew": false
    },
    {
-    "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/retiree-bought-1-000-coca-133222030.html",
-    "date": "2026-12-11",
-    "publisher": "24/7 Wall St.",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Meet the Value Stock With a 4.3% Yield That’s Begging to Be Bought Right Now",
     "url": "https://www.nasdaq.com/articles/meet-value-stock-43-yield-thats-begging-be-bought-right-now",
     "date": "2026-12-10",
@@ -1923,38 +2031,11 @@
     "isNew": false
    },
    {
-    "title": "2 Consumer Staples Stocks to Buy in December",
-    "url": "https://www.nasdaq.com/articles/2-consumer-staples-stocks-buy-december",
-    "date": "2026-12-10",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Lightning Round: Coca-Cola is maybe one of the best run companies in the country, says Jim Cramer",
     "url": "https://www.cnbc.com/video/2026/12/10/lightning-round-coca-cola-is-maybe-one-of-the-best-run-companies-in-the-country-says-jim-cramer.html",
     "date": "2026-12-10",
     "publisher": "CNBC",
     "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-    "url": "https://www.nasdaq.com/articles/heres-how-much-income-10000-coca-cola-stock-pays-each-year",
-    "date": "2026-12-09",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Warren Buffett Was a Stock Market Legend. 3 Ways His Lessons Have Improved My Own Investing.",
-    "url": "https://www.nasdaq.com/articles/warren-buffett-was-stock-market-legend-3-ways-his-lessons-have-improved-my-own-investing",
-    "date": "2026-12-09",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
     "paywall": false,
     "isNew": false
    },
@@ -2005,9 +2086,9 @@
    }
   ],
   "sources": {
-   "nasdaq": 10,
+   "nasdaq": 9,
    "cnbc": 8,
-   "yahoo": 3,
+   "yahoo": 4,
    "sec": 8,
    "kr": 9
   },
@@ -2020,42 +2101,42 @@
      "broker": "키움증권",
      "title": "[코카콜라 (NYS:KO)] 가격 전가력을 수치로 증명하다",
      "summary": "- 별도의 설명이 필요 없는 글로벌 탄산음료 1위 업체- 가격 인상과 안정적인 판매량 성장에 힘입어, 3Q26 실적은 시장 기대치 소폭 상회- 안정적인 실적 성장 기대는 유효하나, 단기적으로 주가 밸류에이션 레벨은 부담",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxmkikggmxliqgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxmkikggmxliqgcgxegek.pdf"
     },
     {
      "date": "2026-10-29",
      "broker": "신한투자증권",
      "title": "[코카콜라 (NYS:KO)] 김빠지지 않는 성장",
      "summary": "- 북미 정체 속 신흥국 물량과 환율이 성장 견인- 3Q26 Review: 물량은 견조, 마진 개선의 절반은 환율- 지속되는 불황 속 가이던스 3개 분기 연속 상향",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqigeiqzigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqigeiqzigcgxegek.pdf"
     },
     {
      "date": "2026-10-27",
      "broker": "대신증권",
      "title": "[코카콜라 (NYS:KO)] [26Q3 Review] 매출·EPS 컨센서스 상회, 가이던스 하단 상향, 투자의견 매수 유지",
      "summary": "- 볼륨 +5%, 월드컵 기저 소멸에도 수요 견조- FY26 가이던스 세 분기 연속 '최소'형 상향- NTM PE 26.6배·목표가 3% 상방, 상방 제한",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklzemxcclzgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklzemxcclzgcgxegek.pdf"
     },
     {
      "date": "2026-10-19",
      "broker": "대신증권",
      "title": "[코카콜라 (NYS:KO)] [26Q3 Preview] 월드컵 효과가 빠진 유기 성장률 착지 수준이 관건",
      "summary": "- 10월 27일 발표, 특수 요인이 사라진 첫 분기- 아시아 판매량과 가격 믹스가 같은 방향을 보는지가 중요- 시장은 위를 보되 포트폴리오 재편 소식에 더 반응",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilkgcelgziegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilkgcelgziegcgxegek.pdf"
     },
     {
      "date": "2026-10-08",
      "broker": "키움증권",
      "title": "[코카콜라 (NYS:KO)] 인플레이션에도 강하다",
      "summary": "- 별도의 설명이 필요 없는 글로벌 탄산음료 1위 업체- 인플레이션 확대에도 가격 인상을 통한 추가적인 실적 추정치 상향 가능- 안정적인 실적 성장 기대는 유효하나, 단기적으로 주가 밸류에이션 레벨은 부담",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmekeiekeeqgzggcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmekeiekeeqgzggcgxegek.pdf"
     }
    ]
   },
   "nameKo": "코카콜라"
  },
  "VIK": {
-  "updated": "2026-12-12T22:24:46.511Z",
+  "updated": "2026-12-13T22:26:43.266Z",
   "items": [
    {
     "title": "Viking Holdings Insider Sold Shares Worth $1,063,069, According to a Recent SEC Filing",
@@ -2280,8 +2361,17 @@
   "nameKo": "바이킹 홀딩스"
  },
  "JJSF": {
-  "updated": "2026-12-12T22:24:48.819Z",
+  "updated": "2026-12-13T22:26:46.789Z",
   "items": [
+   {
+    "title": "J&J Snack Foods (JJSF) Stock Looks Like A Bargain On Cash Flow",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/j-j-snack-foods-jjsf-231257801.html",
+    "date": "2026-12-11",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Exclusive: J&J Snack Foods CEO sees return to growth after transition year",
     "url": "https://finance.yahoo.com/markets/stocks/articles/exclusive-j-j-snack-foods-155413234.html",
@@ -2385,7 +2475,7 @@
   "sources": {
    "nasdaq": 13,
    "cnbc": 0,
-   "yahoo": 4,
+   "yahoo": 5,
    "sec": 8,
    "kr": 0
   },
@@ -2397,7 +2487,7 @@
   "nameKo": "제이앤제이 스낵 푸즈"
  },
  "PDD": {
-  "updated": "2026-12-12T22:24:50.840Z",
+  "updated": "2026-12-13T22:26:52.749Z",
   "items": [
    {
     "title": "PDD Holdings Inc. Announces Departure and Appointment of Vice President of Finance",
@@ -2541,7 +2631,7 @@
   "nameKo": "핀둬둬(ADR)"
  },
  "KYMR": {
-  "updated": "2026-12-12T22:24:52.907Z",
+  "updated": "2026-12-13T22:26:55.810Z",
   "items": [
    {
     "title": "Kymera Raised $2 Billion. Is The Stock A Buy?",
@@ -2703,7 +2793,7 @@
   "nameKo": "키메라 테라퓨틱스"
  },
  "MIRM": {
-  "updated": "2026-12-12T22:24:52.915Z",
+  "updated": "2026-12-13T22:26:55.823Z",
   "items": [
    {
     "title": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue?",
@@ -2794,15 +2884,6 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Recursion Pharmaceuticals (RXRX) Expected to Beat Earnings Estimates: What to Know Ahead of Q3 Release",
-    "url": "https://www.nasdaq.com/articles/recursion-pharmaceuticals-rxrx-expected-beat-earnings-estimates-what-know-ahead-q3-release",
-    "date": "2026-10-28",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
@@ -2820,7 +2901,7 @@
   "nameKo": "미럼 파머슈티컬스"
  },
  "BIIB": {
-  "updated": "2026-12-12T22:24:54.767Z",
+  "updated": "2026-12-13T22:27:02.138Z",
   "items": [
    {
     "title": "Is Biogen Stock Outperforming the Nasdaq?",
@@ -2965,21 +3046,12 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm",
-    "date": "2026-10-28",
-    "publisher": "SEC",
-    "via": "SEC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
    "nasdaq": 8,
    "cnbc": 8,
-   "yahoo": 7,
+   "yahoo": 6,
    "sec": 8,
    "kr": 0
   },
@@ -2991,7 +3063,7 @@
   "nameKo": "바이오젠"
  },
  "A": {
-  "updated": "2026-12-12T22:24:54.779Z",
+  "updated": "2026-12-13T22:27:03.542Z",
   "items": [
    {
     "title": "Agilent (A) Stock Could Be 45% Above Fair Value Following Thailand Center Launch",
@@ -3243,14 +3315,41 @@
   "nameKo": "애질런트 테크놀로지스"
  },
  "ABBV": {
-  "updated": "2026-12-12T22:24:57.150Z",
+  "updated": "2026-12-13T22:27:08.924Z",
   "items": [
+   {
+    "title": "Viking Therapeutics Has Rebounded 41% in Recent Weeks. Here's My Honest Take on Whether the Stock Is Still a Buy.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/viking-therapeutics-rebounded-41-recent-182002268.html",
+    "date": "2026-12-13",
+    "publisher": "Motley Fool",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "AbbVie : Epcoritamab-Lenalidomide Combo Cuts Risk Of DLBCL Progression By Up To 60% In Phase 3 Trial",
     "url": "https://www.nasdaq.com/articles/abbvie-epcoritamab-lenalidomide-combo-cuts-risk-dlbcl-progression-60-phase-3-trial",
     "date": "2026-12-12",
     "publisher": "RTTNews",
     "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+    "url": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-significantly-reduced-130000252.html",
+    "date": "2026-12-12",
+    "publisher": "GlobeNewswire",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+    "url": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-reduced-risk-130000524.html",
+    "date": "2026-12-12",
+    "publisher": "PR Newswire",
+    "via": "Yahoo",
     "paywall": false,
     "isNew": true
    },
@@ -3286,15 +3385,6 @@
     "url": "https://finance.yahoo.com/healthcare/articles/international-biotechnology-trust-apogee-agrees-143000830.html",
     "date": "2026-12-11",
     "publisher": "Proactive",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/vktx-stock-cools-overnight-abbvie-012655554.html",
-    "date": "2026-12-11",
-    "publisher": "Stocktwits",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -3336,28 +3426,10 @@
     "isNew": false
    },
    {
-    "title": "New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant",
-    "url": "https://finance.yahoo.com/news/canadian-real-world-evidence-ehc-180000558.html",
-    "date": "2026-12-10",
-    "publisher": "CNW Group",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
     "url": "https://www.nasdaq.com/articles/abbv-vs-jnj-which-drugmaker-has-edge-heading-2027",
     "date": "2026-12-09",
     "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "3 ETFs That Put Warren Buffett's Timeless Investing Lessons to Work",
-    "url": "https://www.nasdaq.com/articles/3-etfs-put-warren-buffetts-timeless-investing-lessons-work",
-    "date": "2026-12-08",
-    "publisher": "MarketBeat",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
@@ -3409,9 +3481,9 @@
    }
   ],
   "sources": {
-   "nasdaq": 8,
+   "nasdaq": 7,
    "cnbc": 8,
-   "yahoo": 5,
+   "yahoo": 6,
    "sec": 8,
    "kr": 7
   },
@@ -3424,42 +3496,42 @@
      "broker": "신한투자증권",
      "title": "[애브비 (NYS:ABBV)] 면역이 밀고 항암제가 끄는 상승세",
      "summary": "- 2022년까지 매출 35% 이상을 차지한 휴미라의 특허 만료로 23~24년간 실적 역성장, 우려 확대- 스카이리치, 린버크는 빠르게 적응증을 확대하고 있어 향후 수요 기반이 넓어질 가능성 높은 상황- ADC 항암제, 이중항체 면역항암제 등 차세대 모달리티에서 긍정적인 초기 성과 입증",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqilllqgixkkgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqilllqgixkkgcgxegek.pdf"
     },
     {
      "date": "2026-11-02",
      "broker": "한화증권",
      "title": "[애브비 (NYS:ABBV)] Earnings Flash",
      "summary": "- 매출액 174억 달러(YoY +10.3%), 조정 EPS 3.82달러(YOY +115.3%)로 예상치 각각 0.4%, 2.2% 상회. EPS 급증은 전년 동기 인수 관련 연구개발비(IPR&D) 1.5달러 반영에 따른 낮은 기저 영향.- 3분기 말 현금 108억 달러, 1~3분기 누적",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizmlileimeecgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizmlileimeecgcgxegek.pdf"
     },
     {
      "date": "2026-10-19",
      "broker": "대신증권",
      "title": "[애브비 (NYS:ABBV)] [Issue & News] 스카이리지·린보크 장기 관해율 데이터 공개 - 경쟁 압력 속 처방 지속성 근거 강화",
      "summary": "- 스카이리지 궤양성대장염 96주 관해율 54.0~73.1% 공개- 린보크 크론병 144주 관해율 78.9~86.6% 공개- IBD 경쟁 심화 속 장기 처방 지속성 근거로 해석",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgililecliigcgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgililecliigcgcgxegek.pdf"
     },
     {
      "date": "2026-09-09",
      "broker": "대신증권",
      "title": "[애브비 (NYS:ABBV)] [Issue & News] 피하주사 크론병 치료제 4분기 승인 기대 - IBD 프랜차이즈 성장 둔화 방어 카드",
      "summary": "- 애브비, 4분기 피하주사 크론병 치료제 FDA 승인 기대 발언- Skyrizi 성장률 둔화(65%→29%) 속 경쟁 심화 국면- 승인시 투약 편의성 강화, 주가 영향은 제한적",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmccizilzqxlxgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmccizilzqxlxgcgxegek.pdf"
     },
     {
      "date": "2026-09-03",
      "broker": "대신증권",
      "title": "[애브비 (NYS:ABBV)] [Issue & News] Apogee Therapeutics 인수 완료 - 2032년까지 이어지는 EPS 희석 부담",
      "summary": "- 애브비, Apogee Therapeutics 인수 완료- EPS 희석 2026년 0.14달러, 2027년 0.46달러- 이익 가산 전환은 2032년부터 시작",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllklglzlqllzigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllklglzlqllzigcgxegek.pdf"
     }
    ]
   },
   "nameKo": "애브비"
  },
  "KRYS": {
-  "updated": "2026-12-12T22:24:58.541Z",
+  "updated": "2026-12-13T22:27:12.362Z",
   "items": [
    {
     "title": "JPMorgan Initiates Krystal Biotech at Overweight With $385 Price Target",
@@ -3576,7 +3648,7 @@
   "nameKo": "크리스탈 바이오테크"
  },
  "CHKP": {
-  "updated": "2026-12-12T22:24:59.727Z",
+  "updated": "2026-12-13T22:27:16.084Z",
   "items": [
    {
     "title": "Fortinet Rises 3% as Palo Alto CEO Says Updating Cryptography Will Be “Like a Y2K Event”",
@@ -3684,7 +3756,7 @@
   "nameKo": "체크 포인트 소프트웨어 테크놀로지스"
  },
  "NPK": {
-  "updated": "2026-12-12T22:25:06.880Z",
+  "updated": "2026-12-13T22:27:21.328Z",
   "items": [
    {
     "title": "National Presto Industries, Inc. Reports Director Resignation",
@@ -3756,8 +3828,62 @@
   "nameKo": "내셔널 프레스토 인더스트리스"
  },
  "PANW": {
-  "updated": "2026-12-12T22:25:08.927Z",
+  "updated": "2026-12-13T22:27:25.671Z",
   "items": [
+   {
+    "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+    "url": "https://www.nasdaq.com/articles/nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-profit-fear-heading-2027",
+    "date": "2026-12-13",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Jefferies Just Upgraded Cloudflare With a $500 Target. Here’s What Changed",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-just-upgraded-cloudflare-500-215028939.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "AI Supervision “Could Be Bigger Than Cybersecurity,” Says Palo Alto’s CEO. Michael Burry Is Short. Who’s Right?",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ai-supervision-could-bigger-cybersecurity-174119912.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+    "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html",
+    "date": "2026-12-12",
+    "publisher": "Barchart",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Palo Alto’s CEO Sees “$1 Trillion Tech Debt” Paid Down in the Next Few Years. Michael Burry Is Short. Who’s Right?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-ceo-sees-1-043400421.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Palo Alto Networks Heads These 3 Top Cybersecurity Stocks To Watch",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-heads-3-021213319.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Zscaler's Security for AI Gains Traction: Can it Scale Quickly?",
     "url": "https://www.nasdaq.com/articles/zscalers-security-ai-gains-traction-can-it-scale-quickly",
@@ -3799,24 +3925,6 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-201624908.html",
     "date": "2026-12-11",
     "publisher": "Simply Wall St.",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Fortinet Rises 3% as Palo Alto CEO Says Updating Cryptography Will Be “Like a Y2K Event”",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-rises-3-palo-alto-194548042.html",
-    "date": "2026-12-11",
-    "publisher": "TIKR",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Thoma Bravo Cashed Out $636 Million of SailPoint Stock on Earnings Day",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/thoma-bravo-cashed-636-million-172823092.html",
-    "date": "2026-12-11",
-    "publisher": "24/7 Wall St.",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -3903,15 +4011,6 @@
     "isNew": false
    },
    {
-    "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
-    "url": "https://www.nasdaq.com/articles/big-short-investor-michael-burry-betting-against-years-hottest-cybersecurity-stocks-should",
-    "date": "2026-12-08",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Where to invest in cybersecurity beyond CrowdStrike and Palo Alto Networks",
     "url": "https://www.cnbc.com/2026/12/08/cybersecurity-stocks-post-quantum-upgrades.html",
     "date": "2026-12-08",
@@ -3933,7 +4032,7 @@
   "sources": {
    "nasdaq": 6,
    "cnbc": 8,
-   "yahoo": 3,
+   "yahoo": 6,
    "sec": 8,
    "kr": 8
   },
@@ -3946,42 +4045,42 @@
      "broker": "키움증권",
      "title": "[팔로 알토 네트웍스 (NAS:PANW)] AI는 AI로 막는다",
      "summary": "- 팰로 앨토 네트웍스는 토털 보안 플랫폼을 제공하는 글로벌 사이버 보안 기업- FY1Q27 실적은 AI발 취약점 대응 수요로 본업이 성장하며 가이던스를 상회- 구조적 수요 전환은 긍정적이나 AI 모델 투자에 따른 FCF 부담은 확인 필요",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxegek.pdf"
     },
     {
      "date": "2026-11-18",
      "broker": "대신증권",
      "title": "[팔로 알토 네트웍스 (NAS:PANW)] [27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
      "summary": "- 실적: 매출 34.5억달러로 컨센서스 4.2% 상회, 성장률 세 분기 연속 상승- 이익 구성: 조정 순이익 33.1% 증가가 주당 12.9%로 축소- 사업과 가이던스: 차세대 보안 ARR 97.3억달러로 66% 증가, FY27 전 항목 상향- 주가와 밸류에이션: 선행 PER 70.5",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegek.pdf"
     },
     {
      "date": "2026-11-03",
      "broker": "대신증권",
      "title": "[팰로 앨토 네트웍스 (NAS:PANW)] [27Q1 Preview] 컨센서스 상회보다 FY27 가이던스 상향 여부에 주목, 투자의견 중립 유지",
      "summary": "- 이번 발표에서는 90배 밸류에이션을 정당화할 선행지표가 관건- 선행 PER 91.85배가 성장률 둔화 설정과 맞물려 있음- 구독·지원이 성장을 견인했으나 분리 공시 중단으로 자체 성장은 확인되지 않음",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxkmceqzegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxkmceqzegcgxegek.pdf"
     },
     {
      "date": "2026-09-11",
      "broker": "키움증권",
      "title": "[팰로 앨토 네트웍스 (NAS:PANW)] FY2030E 장기 성장 목표 상회 여지가 주요 포인트",
      "summary": "- FY4Q26 실적과 다음 분기, 연간 가이던스는 시장 컨센서스를 상회- 연간 ARR과 RPO 가이던스가 시장 기대치에 다소 미치지 못해 주가 하락- AI Agent 시대에 연간 ARR 성장률이 가속화될 수 있을지 여부에 주목해야",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmcleeczzqeqlgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmcleeczzqeqlgcgxegek.pdf"
     },
     {
      "date": "2026-09-01",
      "broker": "대신증권",
      "title": "[팰로 앨토 네트웍스 (NAS:PANW)] [4Q26 Review] 선행지표는 최고, 밸류는 90배, 투자의견 중립 유지",
      "summary": "- Q4 매출 34.1억 달러·EPS 1.02달러로 가이던스 상회- FY27 밴드는 컨센서스 위, NGS ARR은 22~23%로 감속- NTM PER 91.9배, 목표가 평균까지 여유 3%",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllieeexmexmxcgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllieeexmexmxcgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "팔로 알토 네트웍스"
  },
  "VRSN": {
-  "updated": "2026-12-12T22:25:08.944Z",
+  "updated": "2026-12-13T22:27:29.345Z",
   "items": [
    {
     "title": "The Internet Has a Landlord. The Rent Is Due Every Time a .com Renews.",
@@ -4089,7 +4188,7 @@
   "nameKo": "베리사인"
  },
  "WWD": {
-  "updated": "2026-12-12T22:25:10.506Z",
+  "updated": "2026-12-13T22:27:34.979Z",
   "items": [
    {
     "title": "Here's Why Woodward (WWD) is a Strong Momentum Stock",
@@ -4296,8 +4395,17 @@
   "nameKo": "우드워드"
  },
  "R": {
-  "updated": "2026-12-12T22:25:12.424Z",
+  "updated": "2026-12-13T22:27:39.506Z",
   "items": [
+   {
+    "title": "Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ryder-system-r-stock-looks-221357942.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Ryder Raises Record $1.18 Million in 2026 United Way Campaign",
     "url": "https://www.nasdaq.com/articles/ryder-raises-record-118-million-2026-united-way-campaign",
@@ -4419,7 +4527,7 @@
   "sources": {
    "nasdaq": 11,
    "cnbc": 1,
-   "yahoo": 3,
+   "yahoo": 4,
    "sec": 8,
    "kr": 0
   },
@@ -4431,7 +4539,7 @@
   "nameKo": "라이더 시스템"
  },
  "ITT": {
-  "updated": "2026-12-12T22:25:13.647Z",
+  "updated": "2026-12-13T22:27:43.833Z",
   "items": [
    {
     "title": "ITT (ITT) Stock May Be 22% Undervalued Despite Loan Extension",
@@ -4602,49 +4710,67 @@
   "nameKo": "ITT"
  },
  "TECH": {
-  "updated": "2026-12-12T22:25:15.518Z",
+  "updated": "2026-12-13T22:27:47.828Z",
   "items": [
    {
-    "title": "Warren Buffett Wrote in March 2000 That He Had &quot;No Insights&quot; Into Tech Stocks. His Berkshire Hathaway Then Gained 65% While the Nasdaq Lost 78%.",
-    "url": "https://www.nasdaq.com/articles/warren-buffett-wrote-march-2000-he-had-no-insights-tech-stocks-his-berkshire-hathaway-then",
-    "date": "2026-12-12",
+    "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
+    "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-13-bitcoin-hovers-near-48000-historic-10-week-losing-streak-looms",
+    "date": "2026-12-13",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": true
    },
    {
-    "title": "Sugar Prices Close Higher Despite the Plunge in Crude Oil Prices",
-    "url": "https://www.nasdaq.com/articles/sugar-prices-close-higher-despite-plunge-crude-oil-prices",
-    "date": "2026-12-12",
-    "publisher": "Barchart",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Soybeans Fading Lower on Friday",
-    "url": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
-    "date": "2026-12-12",
+    "title": "Cocoa Pressured by Rising ICE Inventories",
+    "url": "https://www.nasdaq.com/articles/cocoa-pressured-rising-ice-inventories",
+    "date": "2026-12-13",
     "publisher": "Barchart",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": true
    },
    {
-    "title": "Corn Slipping Lower into the Weekend",
-    "url": "https://www.nasdaq.com/articles/corn-slipping-lower-weekend",
-    "date": "2026-12-12",
+    "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling",
+    "url": "https://www.nasdaq.com/articles/coffee-prices-pressured-report-lagging-brazilian-selling",
+    "date": "2026-12-13",
     "publisher": "Barchart",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": true
    },
    {
-    "title": "3 Social Security Changes Taking Effect in 2027 That Could Shrink Your Check, and 1 That Could Boost It",
-    "url": "https://www.nasdaq.com/articles/3-social-security-changes-taking-effect-2027-could-shrink-your-check-and-1-could-boost-it",
-    "date": "2026-12-12",
-    "publisher": "The Motley Fool",
+    "title": "Cotton Shrugging Off Outside Pressure for Midday Gains",
+    "url": "https://www.nasdaq.com/articles/cotton-shrugging-outside-pressure-midday-gains",
+    "date": "2026-12-13",
+    "publisher": "Barchart",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Hogs Rally into the Weekend",
+    "url": "https://www.nasdaq.com/articles/hogs-rally-weekend-1",
+    "date": "2026-12-13",
+    "publisher": "Barchart",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Cattle Falls into the Weekend as Cash Weakness Adds Pressure",
+    "url": "https://www.nasdaq.com/articles/cattle-falls-weekend-cash-weakness-adds-pressure",
+    "date": "2026-12-13",
+    "publisher": "Barchart",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Hogs Rallying into the Weekend",
+    "url": "https://www.nasdaq.com/articles/hogs-rallying-weekend",
+    "date": "2026-12-13",
+    "publisher": "Barchart",
     "via": "Nasdaq",
     "paywall": false,
     "isNew": true
@@ -4696,7 +4822,7 @@
    }
   ],
   "sources": {
-   "nasdaq": 5,
+   "nasdaq": 7,
    "cnbc": 0,
    "yahoo": 3,
    "sec": 8,
@@ -4710,7 +4836,7 @@
   "nameKo": "바이오 테크네"
  },
  "LLYVK": {
-  "updated": "2026-12-12T22:25:16.323Z",
+  "updated": "2026-12-13T22:27:53.120Z",
   "items": [],
   "sources": {
    "nasdaq": 6,
@@ -4727,8 +4853,17 @@
   "nameKo": "리버티 라이브 C"
  },
  "LYV": {
-  "updated": "2026-12-12T22:25:18.300Z",
+  "updated": "2026-12-13T22:27:56.899Z",
   "items": [
+   {
+    "title": "Live Nation: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.nasdaq.com/articles/live-nation-3-key-takeaways-long-term-investors",
+    "date": "2026-12-12",
+    "publisher": "The Motley Fool",
+    "via": "Nasdaq",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "How Hard Was It To Hold Live Nation Stock?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/hard-hold-live-nation-stock-124930233.html",
@@ -4881,21 +5016,12 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Live Nation (LYV) Reports Next Week: Wall Street Expects Earnings Growth",
-    "url": "https://www.nasdaq.com/articles/live-nation-lyv-reports-next-week-wall-street-expects-earnings-growth",
-    "date": "2026-10-29",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
    "nasdaq": 9,
    "cnbc": 4,
-   "yahoo": 5,
+   "yahoo": 6,
    "sec": 8,
    "kr": 4
   },
@@ -4908,35 +5034,35 @@
      "broker": "키움증권",
      "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 견조한 공연 수요, 공연장 투자로 성장 기반 확대",
      "summary": "- 3Q26 Review: 해외 관객과 선판매 호조가 이끈 실적 성장- 북미 및 해외 고른 성장으로 3분기 실적 시장 기대치 상회- 중장기 이익 기반 확대를 위한 대규모 공연장 투자 사이클 시작, 회수 속도가 관건",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkiqlikqqmlzgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkiqlikqqmlzgcgxegek.pdf"
     },
     {
      "date": "2026-07-23",
      "broker": "iM증권",
      "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 공연 업황 호조로 하반기 실적 기대감 유효",
      "summary": "- 라이브네이션은 세계 최대 라이브 엔터테인먼트 기업으로, 공연 기획·공연장 운영, 티켓 판매 플랫폼(Ticketmaster) 운영, 스폰서십 사업을 영위한다- 2026년 1분기 매출액은 38억달러(+12% YoY), 일회성 비용을 제거한 조정 영업이익은 3.7억달러(+9%)로 견조한 ",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkqxcicemegmkgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkqxcicemegmkgcgxegek.pdf"
     },
     {
      "date": "2026-04-20",
      "broker": "키움증권",
      "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 독점 금지법 패소, 단기적 영향은 제한적",
      "summary": "- 독점금지법 패소로 최대 21억 달러 배상 및 강제 분할 리스크 가시화- 2026년 호실적이 예상되며, 항소 기간 소요로 단기 재무 충격은 제한적일 전망- BTS, 해리 스타일스, 브루노 마스 등 최정상급 아티스트들의 2026 년 월드 투어 라인업 확대로 역대 최대 실적 경신이 확실시",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxxilxkmlzcxcgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxxilxkmlzcxcgcgxegek.pdf"
     },
     {
      "date": "2026-03-12",
      "broker": "키움증권",
      "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 규제리스크 해소 및 2026년 외형 성장에 집중",
      "summary": "- FY25 매출 252억달러 최대 실적 달성, 공연장, 티켓 수익 모두 성장세- 우려하던 반독점 소송은 잠정 합의로 리스크 해소 국면에 진입- 2026년 공연장 예약률 80% 돌파, 신규 베뉴 확대로 성장세 확대될 것",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqigxmkcxqeiqigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqigxmkcxqeiqigcgxegek.pdf"
     }
    ]
   },
   "nameKo": "라이브 네이션 엔터테인먼트"
  },
  "SLAB": {
-  "updated": "2026-12-12T22:25:19.158Z",
+  "updated": "2026-12-13T22:28:00.343Z",
   "items": [
    {
     "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
@@ -5080,7 +5206,7 @@
   "nameKo": "실리콘 래브러토리스"
  },
  "SN": {
-  "updated": "2026-12-12T22:25:21.128Z",
+  "updated": "2026-12-13T22:28:13.167Z",
   "items": [
    {
     "title": "SharkNinja’s CEO Just Sold $190 Million of Stock in 3 Days",
@@ -5278,7 +5404,7 @@
   "nameKo": "샤크닌자"
  },
  "ARGX": {
-  "updated": "2026-12-12T22:25:21.438Z",
+  "updated": "2026-12-13T22:28:16.731Z",
   "items": [
    {
     "title": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
@@ -5395,7 +5521,7 @@
   "nameKo": "아제닉스(ADR)"
  },
  "PI": {
-  "updated": "2026-12-12T22:25:23.094Z",
+  "updated": "2026-12-13T22:28:21.790Z",
   "items": [
    {
     "title": "Asset Tracking Market Forecast to Grow from $30.57 Billion (2026) to $71.12 Billion by 2032, Profiling Zebra Technologies, Honeywell, Samsara, Trimble, Impinj & 24 Other Key Players",
@@ -5477,24 +5603,6 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Impinj (PI) Q3 Earnings and Revenues Beat Estimates",
-    "url": "https://www.nasdaq.com/articles/impinj-pi-q3-earnings-and-revenues-beat-estimates",
-    "date": "2026-10-28",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1114995/000119312526436184/pi-20261028.htm",
-    "date": "2026-10-28",
-    "publisher": "SEC",
-    "via": "SEC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
@@ -5512,7 +5620,7 @@
   "nameKo": "임핀지"
  },
  "LNG": {
-  "updated": "2026-12-12T22:25:25.151Z",
+  "updated": "2026-12-13T22:28:25.665Z",
   "items": [
    {
     "title": "Why Is Venture Global (VG) Down 9.5% Since Last Earnings Report?",
@@ -5560,6 +5668,15 @@
     "isNew": false
    },
    {
+    "title": "Can Williams Afford Its Spending Bill?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/williams-afford-spending-bill-162023156.html",
+    "date": "2026-12-08",
+    "publisher": "Trefis",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
     "title": "Chord Energy Corporation (CHRD) Down 2.8% Since Last Earnings Report: Can It Rebound?",
     "url": "https://www.nasdaq.com/articles/chord-energy-corporation-chrd-down-28-last-earnings-report-can-it-rebound",
     "date": "2026-12-04",
@@ -5599,7 +5716,7 @@
   "sources": {
    "nasdaq": 6,
    "cnbc": 1,
-   "yahoo": 0,
+   "yahoo": 4,
    "sec": 8,
    "kr": 2
   },
@@ -5612,22 +5729,40 @@
      "broker": "iM증권",
      "title": "[셰니어 에너지 (NYS:LNG)] 꾸준한 증설에 자사주 매입으로 중장기 현금흐름 성장",
      "summary": "- 미국산 LNG의 전략적 가치 상승, 미국 최대 수출업체인 동사에 주목- 27년 LNG 변동성 완화 예상: 고정마진으로 장기계약 비중 높은 업체 유리- 꾸준한 증설에 자사주 매입까지 더해지며 중장기 현금흐름 성장 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxlzzxigegieigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxlzzxigegieigcgxegek.pdf"
     },
     {
      "date": "2026-12-09",
      "broker": "키움증권",
      "title": "[셰니어 에너지 (NYS:LNG)] 2027년 실적 확보 성공, 다음 주가 동력은 자사주 한도 증액",
      "summary": "- 3Q26 매출 +39%·연간 가이던스 3차 상향, 선판매로 2027년 EBITDA 약 $9B 방어- 2026년 신규 계약 약 10MTPA로 잔존기간 약 17년 확대, QE까지 고객 확보- 정상화 후 주당 DCF $30 달성을 위한 핵심 변수는 자사주 한도 증액",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxlzkmqcicmeigcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxlzkmqcicmeigcgxegek.pdf"
     }
    ]
   },
   "nameKo": "셰니어 에너지"
  },
  "UPS": {
-  "updated": "2026-12-12T22:25:33.886Z",
+  "updated": "2026-12-13T22:28:30.203Z",
   "items": [
+   {
+    "title": "A $400,000 Portfolio in Americold Realty Trust, Eastman Chemical and UPS Pays $23,913 a Year in Dividends. Here’s What Happens if One Cuts",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/400-000-portfolio-americold-realty-175211363.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "United Parcel Service (UPS) Heads Into Early Teamsters Contract Talks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Zohran Mamdani's Amazon Delivery Bill Nears Passage as Voting Set for Dec. 17 After Deal With NYC Council Speaker: Report",
     "url": "https://finance.yahoo.com/economy/policy/articles/zohran-mamdanis-amazon-delivery-bill-160020515.html",
@@ -5669,24 +5804,6 @@
     "url": "https://finance.yahoo.com/technology/articles/deluxe-expands-dpx-support-outgoing-200249874.html",
     "date": "2026-12-10",
     "publisher": "MT Newswires",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
-    "url": "https://finance.yahoo.com/economy/articles/shippers-screaming-freight-capacity-crunch-194317007.html",
-    "date": "2026-12-10",
-    "publisher": "FreightWaves",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
-    "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html",
-    "date": "2026-12-10",
-    "publisher": "Yahoo Finance",
     "via": "Yahoo",
     "paywall": false,
     "isNew": false
@@ -5818,15 +5935,6 @@
     "isNew": false
    },
    {
-    "title": "UPS Likely to Gain From Smartways Logistics Buyout: More Upside Ahead?",
-    "url": "https://www.nasdaq.com/articles/ups-likely-gain-smartways-logistics-buyout-more-upside-ahead",
-    "date": "2026-11-18",
-    "publisher": "Zacks",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Big-ticket holiday items may be harder to find as shipping costs rise",
     "url": "https://www.cnbc.com/2026/11/16/holiday-big-ticket-inventory-shipping-costs.html",
     "date": "2026-11-16",
@@ -5846,7 +5954,7 @@
    }
   ],
   "sources": {
-   "nasdaq": 13,
+   "nasdaq": 12,
    "cnbc": 8,
    "yahoo": 7,
    "sec": 8,
@@ -5861,21 +5969,21 @@
      "broker": "신한투자증권",
      "title": "[UPS (NYS:UPS)] 일단은 체질 개선부터",
      "summary": "- 대형 고객인 아마존의 이탈 이후 성장에 대한 의문으로 물류 시가총액 1 위를 경쟁사 Fedex에 내준 상황. 강도 높은 구조조정(정규직 운전기사 7,500명 감축 예정)을 시행 중이나 체질 개선에는 시간 필요. 하반기 이후 아마존 물량 축소분을 고마진 물량으로 얼마나 대체할 수 있는",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzckzcgzzkqkgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzckzcgzzkqkgcgxegek.pdf"
     },
     {
      "date": "2026-01-29",
      "broker": "신한투자증권",
      "title": "[UPS (NYS:UPS)] 수익성 개선에 초점",
      "summary": "- 글로벌 종합물류 시가총액 1위 기업으로 미국 내 화물, 국제 화물, 공급망 솔루션 사업 영위. 대형 커머스 기업의 자체 물류망 투자로 레거시 물류 업체들의 미국 내 물동량 성장은 둔화.- Non-GAAP 기준 4Q25 매출 245억달러(-3.2% 이하 YoY), 영업이익 29 억달러",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmxkczcqcmimcgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmxkczcqcmimcgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "UPS"
  },
  "MSA": {
-  "updated": "2026-12-12T22:25:36.725Z",
+  "updated": "2026-12-13T22:28:34.360Z",
   "items": [
    {
     "title": "Lower Explosive Limit Monitor Market Forecast to Grow from $280.52 Million (2026) to $385.01 Million by 2032, Profiling MSA Safety, Honeywell, Industrial Scientific, Crowcon & 7 Other Key Players",
@@ -6020,15 +6128,6 @@
     "via": "SEC",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Notable Two Hundred Day Moving Average Cross - MSA",
-    "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-msa",
-    "date": "2026-10-28",
-    "publisher": "BNK Invest",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
@@ -6046,7 +6145,7 @@
   "nameKo": "MSA 세이프티"
  },
  "OGS": {
-  "updated": "2026-12-12T22:25:39.845Z",
+  "updated": "2026-12-13T22:28:43.982Z",
   "items": [
    {
     "title": "ONE Gas (OGS) Stock Could Be 31% Overvalued Despite Raised 2027 Guidance",
@@ -6244,7 +6343,7 @@
   "nameKo": "원 가스"
  },
  "EXPD": {
-  "updated": "2026-12-12T22:25:42.678Z",
+  "updated": "2026-12-13T22:28:48.012Z",
   "items": [
    {
     "title": "Norfolk Southern's Georgia Investments Strengthen Freight Operations",
@@ -6406,8 +6505,17 @@
   "nameKo": "익스피다이터스 인터내셔널 오브 워싱턴"
  },
  "SO": {
-  "updated": "2026-12-12T22:25:50.269Z",
+  "updated": "2026-12-13T22:28:51.314Z",
   "items": [
+   {
+    "title": "How Many Shares of Southern Company, Dominion or Public Service Enterprise Pay $1,000 a Month in Dividends?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-southern-company-dominion-132122662.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "How Many Shares of Alliant Energy, Southern Company or Dominion Pay $1,000 a Month in Dividends?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-alliant-energy-southern-110610981.html",
@@ -6547,7 +6655,7 @@
   "sources": {
    "nasdaq": 8,
    "cnbc": 1,
-   "yahoo": 6,
+   "yahoo": 7,
    "sec": 8,
    "kr": 3
   },
@@ -6560,28 +6668,28 @@
      "broker": "대신증권",
      "title": "[서던 (NYS:SO)] [3Q26 Preview] 성수기 매출 정상화 여부가 관건, 투자의견 매수 유지",
      "summary": "- 11월 5일 발표, 직전 분기 매출 정체가 성수기에 해소되는지가 초점- 이익 눈높이는 낮지 않으나 서프라이즈 폭은 좁아질 가능성- 전환사채 23.8억 달러 이후의 희석·이자 경로를 확인해야 한다",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmccekqlxegcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmccekqlxegcgxegek.pdf"
     },
     {
      "date": "2026-10-16",
      "broker": "대신증권",
      "title": "[서던 (NYS:SO)] [Issue & News] 니코르가스 기본요금 인상으로 연매출 8,200만 달러 증가 승인 - 가스 부문 매출 정체 일부 해소 기대",
      "summary": "- 일리노이주, 니코르가스 기본요금 연 8200만달러 인상 승인- 11월16일 적용, 작년 요금소송 항소는 취하 예정- 가스부문 매출 정체 속 4분기부터 일부 회복 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgeegmecxqigkgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgeegmecxqigkgcgxegek.pdf"
     },
     {
      "date": "2026-08-03",
      "broker": "대신증권",
      "title": "[서던 (NYS:SO)] [Issue & News] 전환사채 21억5천만 달러 발행(6.5억+15억) - CapEx 가속에 따른 외부자금조달 확대",
      "summary": "- 전환사채 21.5억달러 발행, 만기 2027·2029년 분산- CapEx 가속과 FCF 적자 확대에 따른 외부조달- 전환 시 지분 희석 가능성, 이자부담은 완화",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmecxlclzezgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmecxlclzezgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "서던"
  },
  "PVH": {
-  "updated": "2026-12-12T22:25:52.886Z",
+  "updated": "2026-12-13T22:28:56.049Z",
   "items": [
    {
     "title": "Here's Why PVH (PVH) is a Strong Momentum Stock",
@@ -6779,7 +6887,7 @@
   "nameKo": "필립스 반 휴센"
  },
  "BAH": {
-  "updated": "2026-12-12T22:25:56.113Z",
+  "updated": "2026-12-13T22:28:59.747Z",
   "items": [
    {
     "title": "Why CACI Stock And Defense Tech Contractors Merit A Closer Look",
@@ -6941,7 +7049,7 @@
   "nameKo": "부즈 알렌 해밀턴 홀딩"
  },
  "SAIC": {
-  "updated": "2026-12-12T22:25:56.128Z",
+  "updated": "2026-12-13T22:29:03.657Z",
   "items": [
    {
     "title": "Buy 3 Mid-Cap Technology Stocks That May Become Large-Cap in 2027",
@@ -7130,8 +7238,17 @@
   "nameKo": "사이언스 애플리케이션 인터내셔널"
  },
  "NXPI": {
-  "updated": "2026-12-12T22:25:58.805Z",
+  "updated": "2026-12-13T22:29:08.583Z",
   "items": [
+   {
+    "title": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
+    "date": "2026-12-13",
+    "publisher": "24/7 Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "NXP Semiconductors N.V. subsidiary entered into a guarantee agreement in connection with a financing arrangement for VisionPower Semiconductor Manufacturing Company Pte. Ltd.",
     "url": "https://www.nasdaq.com/articles/nxp-semiconductors-nv-subsidiary-entered-guarantee-agreement-connection-financing",
@@ -7284,15 +7401,24 @@
      "broker": "신한투자증권",
      "title": "[NXP 세미컨덕터스 (NAS:NXPI)] 견조한 본업과 새로운 성장 스토리",
      "summary": "- 실적발표 이후 +16% 상승. 차량 대수에 연동되는 구조→차량 전자구조 전환 수혜주로 재평가. 데이터센터 전력·냉각·제어 병목의 수혜 전망- 1Q26 매출액 31.8억달러(YoY+12.2%, 이하 전년동기대비), 영업이익 10.5억달러(+16.4%, OPM 33.1%)을 기록해 컨센",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "NXP 세미컨덕터스"
  },
  "NOC": {
-  "updated": "2026-12-12T22:26:01.998Z",
+  "updated": "2026-12-13T22:29:13.203Z",
   "items": [
+   {
+    "title": "Northrop Grumman (NOC) Stock Trades At A Discount To Fair Value",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-stock-trades-070932465.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Northrop Grumman (NOC) Marks 75 Years On The NYSE",
     "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-marks-75-071249176.html",
@@ -7341,15 +7467,6 @@
    {
     "title": "Missile Guidance System Market Forecast to Grow from $3.62 Billion (2026) to $4.79 Billion by 2030, Profiling RTX, Lockheed Martin, Boeing, Northrop Grumman & 24 Other Key Players",
     "url": "https://finance.yahoo.com/technology/articles/missile-guidance-system-market-forecast-143600968.html",
-    "date": "2026-12-10",
-    "publisher": "GlobeNewswire",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Ground-Based Aircraft and Missile Defense Systems Market Forecast to Grow from $20.75 Billion (2026) to $27.19 Billion by 2030, Profiling RTX, Lockheed Martin, Northrop Grumman & 22 Other Key Players",
-    "url": "https://finance.yahoo.com/markets/articles/ground-based-aircraft-missile-defense-143500581.html",
     "date": "2026-12-10",
     "publisher": "GlobeNewswire",
     "via": "Yahoo",
@@ -7499,21 +7616,21 @@
      "broker": "하나증권",
      "title": "[노스롭 그루만 (NYS:NOC)] 1Q26리뷰: 기대치 부합. 사업은 순항 중",
      "summary": "- 기대치 부합하는 실적 기록. 주가는 하락세- 1Q26 매출액 98.8억달러(YoY +4.4%), 영업이익 9.9억달러(YoY +72.0%)- 2026년 연간 실적 가이던스 유지",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxmlexgiglzqqgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxmlexgiglzqqgcgxegek.pdf"
     },
     {
      "date": "2026-01-22",
      "broker": "유진투자증권",
      "title": "[노스롭 그루만 (NYS:NOC)] 항공우주·방산 분야 대기업",
      "summary": "- 1939년 설립된 미국의 글로벌 항공우주·방위산업 기업. 뉴욕증권거래소 상장(NOC). 버지니아 폴스처치에 본사. 위성, 발사체, 우주선, 미사일 시스템 등 종합 우주·방산 솔루션 제공- 발사체 라인업으로는 ISS 화물 발사용 중형 로켓 Antares, 퇴역 ICBM을 재활용한 Mi",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmcxqzeekeixzgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmcxqzeekeixzgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "노스롭 그루만"
  },
  "CR": {
-  "updated": "2026-12-12T22:26:03.728Z",
+  "updated": "2026-12-13T22:29:17.949Z",
   "items": [
    {
     "title": "This circuit board maker has serious room to run",
@@ -7523,6 +7640,15 @@
     "via": "CNBC",
     "paywall": false,
     "isNew": false
+   },
+   {
+    "title": "How Investors Are Reacting To Crane Stock As Earnings Estimates Improve",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-crane-stock-earnings-121611540.html",
+    "date": "2026-12-04",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
    },
    {
     "title": "Best Growth Stocks to Buy for November 17th",
@@ -7546,7 +7672,7 @@
   "sources": {
    "nasdaq": 1,
    "cnbc": 2,
-   "yahoo": 0,
+   "yahoo": 1,
    "sec": 8,
    "kr": 0
   },
@@ -7558,7 +7684,7 @@
   "nameKo": "크레인 홀딩스"
  },
  "IBM": {
-  "updated": "2026-12-12T22:26:05.785Z",
+  "updated": "2026-12-13T22:29:21.543Z",
   "items": [
    {
     "title": "IBM Just Put a $30 Billion Number on Quantum Computing. Here’s What It Means for Investors.",
@@ -7566,6 +7692,51 @@
     "date": "2026-12-12",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
+    "paywall": false,
+    "isNew": false
+   },
+   {
+    "title": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-sees-30-billion-annual-135035114.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "IBM's quantum pitch now comes with a number",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ibms-quantum-pitch-now-comes-120300431.html",
+    "date": "2026-12-12",
+    "publisher": "TheStreet",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "The quantum threat to the internet is also a gold rush for the companies building it",
+    "url": "https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html",
+    "date": "2026-12-12",
+    "publisher": "Yahoo Personal Finance",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "IBM (IBM) Stock Gets Fair Value Bump As Quantum And Security Views Split Analysts",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-stock-gets-fair-041758613.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-broadridge-financial-solutions-002059084.html",
+    "date": "2026-12-12",
+    "publisher": "TIKR",
+    "via": "Yahoo",
     "paywall": false,
     "isNew": true
    },
@@ -7584,69 +7755,6 @@
     "date": "2026-12-11",
     "publisher": "CNBC",
     "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Tech, Media & Telecom Roundup: Market Talk",
-    "url": "https://finance.yahoo.com/m/56a0f08c-5391-39bd-9702-3ccfcddca4e8/tech%2C-media-%26-telecom.html",
-    "date": "2026-12-11",
-    "publisher": "The Wall Street Journal",
-    "via": "Yahoo",
-    "paywall": true,
-    "isNew": false
-   },
-   {
-    "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ceo-calls-30-billion-201246307.html",
-    "date": "2026-12-11",
-    "publisher": "TIKR",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Bank of America sends strong signal to IBM stock investors",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-strong-signal-184700295.html",
-    "date": "2026-12-11",
-    "publisher": "TheStreet",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "IBM Stock Could Get Post-Quantum Security Boost In 2027, Goldman Says Amid Slew Of Bullish Calls From Wall Street",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-stock-could-post-quantum-182420130.html",
-    "date": "2026-12-11",
-    "publisher": "Stocktwits",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "IBM Seen Positioned for Long-Term Quantum Computing Growth, Oppenheimer Says",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-seen-positioned-long-term-165248461.html",
-    "date": "2026-12-11",
-    "publisher": "MT Newswires",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "IBM's quantum push draws praise and scepticism from analysts after Quantum Day",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ibms-quantum-push-draws-praise-162000839.html",
-    "date": "2026-12-11",
-    "publisher": "Proactive",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "IBM Sees Quantum Computing as a Potential $30 Billion Annual Revenue Business, RBC Says",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-sees-quantum-computing-potential-160027786.html",
-    "date": "2026-12-11",
-    "publisher": "MT Newswires",
-    "via": "Yahoo",
     "paywall": false,
     "isNew": false
    },
@@ -7732,15 +7840,6 @@
     "isNew": false
    },
    {
-    "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
-    "url": "https://www.nasdaq.com/articles/palantir-vs-ibm-heres-ai-software-stock-i-think-better-set-2027",
-    "date": "2026-12-07",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
     "url": "https://www.nasdaq.com/articles/international-business-machines-vs-servicenow-which-tech-stock-better-buy-2027",
     "date": "2026-12-07",
@@ -7759,15 +7858,6 @@
     "isNew": false
    },
    {
-    "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
-    "url": "https://www.nasdaq.com/articles/1-reason-ibm-could-be-best-quantum-computing-stock-buy-2027",
-    "date": "2026-12-06",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "SEC 8-K · 재무제표·첨부",
     "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465926130189/tm2630132d1_8k.htm",
     "date": "2026-11-19",
@@ -7778,9 +7868,9 @@
    }
   ],
   "sources": {
-   "nasdaq": 8,
+   "nasdaq": 6,
    "cnbc": 8,
-   "yahoo": 7,
+   "yahoo": 6,
    "sec": 8,
    "kr": 2
   },
@@ -7793,21 +7883,21 @@
      "broker": "키움증권",
      "title": "[IBM (NYS:IBM)] AI 예산 재배분 충격과 소프트웨어 옥석 가리기",
      "summary": "- 2Q 실적은 잠정치 부합, AI HW 예산 쏠림에 따른 대형 계약 지연으로 주가 급락- 실적 부진은 수요 소멸이 아닌 이연, 타격은 구독형이 아닌 CapEx성 SW에 국한됨- 단기 낙폭은 최악을 선반영, 이연 계약 회수와 예산 재배분 진정이 리레이팅 조건",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlklkxeckilxqzgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlklkxeckilxqzgcgxegek.pdf"
     },
     {
      "date": "2026-07-16",
      "broker": "키움증권",
      "title": "[IBM (NYS:IBM)] 2Q26 잠정실적 쇼크 - 단순 해프닝인가, SW 예산 잠식의 서막인가",
      "summary": "- 소프트웨어 유기적 성장률 0%대 추정, 2분기 잠정 실적 쇼크로 주가 급락(-25%)- 고객 예산이 메모리 등에 우선 배정되며 소프트웨어 계약과 메인프레임 구매 지연- 소프트웨어 매출 부진이 업계 전반으로 확산되는지 확인 필요",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezxelkglelggcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezxelkglelggcgxegek.pdf"
     }
    ]
   },
   "nameKo": "IBM"
  },
  "TDY": {
-  "updated": "2026-12-12T22:26:07.813Z",
+  "updated": "2026-12-13T22:29:25.561Z",
   "items": [
    {
     "title": "Axon Gains From Strength in Connected Devices Unit: Can It Sustain?",
@@ -7988,14 +8078,14 @@
      "broker": "키움증권",
      "title": "[텔레다인 테크놀로지스 (NYS:TDY)] 첨단 산업 무인 자동화 수혜주",
      "summary": "- 첨단 산업 관련 정보를 감지, 전송 및 분석하는 기술을 제공하는 시스템 장비 기업- FY4Q25 실적 컨센서스 대비 매출액 +2.7%, 영업이익률 +1.6%p, EPS +8.0%- 매출, 순이익, 영업이익률 모두 분기 사상 최고치 기록했으며 FY26 가이던스 긍정적",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmeemmmxzgxgmgcgxegei.pdf"
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmeemmmxzgxgmgcgxegek.pdf"
     }
    ]
   },
   "nameKo": "텔레다인 테크놀로지스"
  },
  "HEI.A": {
-  "updated": "2026-12-12T22:26:09.808Z",
+  "updated": "2026-12-13T22:29:28.765Z",
   "items": [],
   "sources": {
    "nasdaq": 8,
@@ -8012,8 +8102,26 @@
   "nameKo": "헤이코 A"
  },
  "MLM": {
-  "updated": "2026-12-12T22:26:11.496Z",
+  "updated": "2026-12-13T22:29:31.769Z",
   "items": [
+   {
+    "title": "3 Industrial Stocks Riding U.S. Onshoring Demand Including Eaton Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-industrial-stocks-riding-u-060912481.html",
+    "date": "2026-12-13",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
+   {
+    "title": "Martin Marietta Materials (MLM) Stock Looks Reasonable After Its 33% Five Year Run",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/martin-marietta-materials-mlm-stock-111150621.html",
+    "date": "2026-12-12",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "MLM Crosses Above Key Moving Average Level",
     "url": "https://www.nasdaq.com/articles/mlm-crosses-above-key-moving-average-level",
@@ -8153,7 +8261,7 @@
   "sources": {
    "nasdaq": 10,
    "cnbc": 2,
-   "yahoo": 4,
+   "yahoo": 6,
    "sec": 8,
    "kr": 0
   },
@@ -8165,7 +8273,7 @@
   "nameKo": "마틴 마리에타 머티리얼스"
  },
  "LDOS": {
-  "updated": "2026-12-12T22:26:18.295Z",
+  "updated": "2026-12-13T22:29:35.479Z",
   "items": [
    {
     "title": "Reminder - Leidos Holdings (LDOS) Goes Ex-Dividend Soon",
@@ -8363,7 +8471,7 @@
   "nameKo": "레이도스 홀딩스"
  },
  "GATX": {
-  "updated": "2026-12-12T22:26:20.429Z",
+  "updated": "2026-12-13T22:29:39.170Z",
   "items": [
    {
     "title": "GATX Corporation (GATX) Nearly Doubles North American Railcar Fleet via Wells Fargo Portfolio Deal",
@@ -8480,7 +8588,7 @@
   "nameKo": "GATX"
  },
  "DOCU": {
-  "updated": "2026-12-12T22:26:23.394Z",
+  "updated": "2026-12-13T22:29:43.694Z",
   "items": [
    {
     "title": "Docusign vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
@@ -8633,7 +8741,7 @@
   "nameKo": "도큐사인"
  },
  "CVLT": {
-  "updated": "2026-12-12T22:26:31.652Z",
+  "updated": "2026-12-13T22:29:47.088Z",
   "items": [
    {
     "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
@@ -8831,7 +8939,7 @@
   "nameKo": "컴볼트 시스템스"
  },
  "XPO": {
-  "updated": "2026-12-12T22:26:33.451Z",
+  "updated": "2026-12-13T22:29:50.489Z",
   "items": [
    {
     "title": "Deutsche Bank downgrades 2 transportation stocks ahead of 2027",
@@ -9029,7 +9137,7 @@
   "nameKo": "엑스포"
  },
  "WDFC": {
-  "updated": "2026-12-12T22:26:35.566Z",
+  "updated": "2026-12-13T22:29:55.569Z",
   "items": [
    {
     "title": "WD-40 Company Increases Quarterly Dividend and Schedules First Quarter 2027 Earnings Conference Call",
@@ -9065,7 +9173,7 @@
   "nameKo": "WD 40"
  },
  "MZTI": {
-  "updated": "2026-12-12T22:26:37.503Z",
+  "updated": "2026-12-13T22:29:59.504Z",
   "items": [
    {
     "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
@@ -9110,7 +9218,7 @@
   "nameKo": "마제티"
  },
  "QSR": {
-  "updated": "2026-12-12T22:26:39.458Z",
+  "updated": "2026-12-13T22:30:03.466Z",
   "items": [
    {
     "title": "Popeyes’ Comeback, Like Burger King, Will Start with Operations",
@@ -9308,8 +9416,17 @@
   "nameKo": "레스토랑 브랜즈 인터내셔널"
  },
  "NDAQ": {
-  "updated": "2026-12-12T22:26:41.807Z",
+  "updated": "2026-12-13T22:30:07.951Z",
   "items": [
+   {
+    "title": "You Can Now Trade Stocks at 3 a.m. Please Don't.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/now-trade-stocks-3-m-193502210.html",
+    "date": "2026-12-12",
+    "publisher": "Motley Fool",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Nasdaq, Inc. Discloses Compensation Details for Laura DeLorenzo",
     "url": "https://www.nasdaq.com/articles/nasdaq-inc-discloses-compensation-details-laura-delorenzo",
@@ -9317,7 +9434,7 @@
     "publisher": "Fintel",
     "via": "Nasdaq",
     "paywall": false,
-    "isNew": true
+    "isNew": false
    },
    {
     "title": "Nasdaq Insider Sold Shares Worth $258,885, According to a Recent SEC Filing",
@@ -9374,15 +9491,6 @@
     "isNew": false
    },
    {
-    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-    "date": "2026-12-10",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Attention Anthropic Stock Fans: ANT’s December 21 Nasdaq-100 Entry May Spark $12.7 Billion Buying Wave",
     "url": "https://finance.yahoo.com/markets/stocks/articles/attention-anthropic-stock-fans-ant-174014076.html",
     "date": "2026-12-10",
@@ -9410,15 +9518,6 @@
     "isNew": false
    },
    {
-    "title": "Nasdaq (NDAQ) On Its Software Push Looks Fully Valued",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-ndaq-software-push-looks-151955073.html",
-    "date": "2026-12-10",
-    "publisher": "Simply Wall St.",
-    "via": "Yahoo",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Can NDAQ's Market Technology & Data Businesses Drive Long-Term Growth?",
     "url": "https://www.nasdaq.com/articles/can-ndaqs-market-technology-data-businesses-drive-long-term-growth",
     "date": "2026-12-09",
@@ -9428,56 +9527,11 @@
     "isNew": false
    },
    {
-    "title": "Markets will be going 24/7 soon, now that exchanges have extended trading hours",
-    "url": "https://www.cnbc.com/video/2026/12/08/markets-will-be-going-245-soon-if-not-247-moomoo-us.html",
-    "date": "2026-12-08",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
     "title": "Prediction: Dec. 15 Will Be a Massive Day for the Stock Market (Hint: Anthropic Is Why)",
     "url": "https://www.nasdaq.com/articles/prediction-dec-15-will-be-massive-day-stock-market-hint-anthropic-why",
     "date": "2026-12-07",
     "publisher": "The Motley Fool",
     "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-    "date": "2026-12-07",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Final Trade: CAT, HOOD, IBM, NDAQ",
-    "url": "https://www.cnbc.com/video/2026/12/07/final-trade-cat-hood-ibm-ndaq.html",
-    "date": "2026-12-07",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "23/5 trading is here. What to know",
-    "url": "https://www.cnbc.com/video/2026/12/07/overnight-stock-trading.html",
-    "date": "2026-12-07",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "U.S. stock exchanges begin 23/5 trading, moving closer to continuous market",
-    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-    "date": "2026-12-06",
-    "publisher": "CNBC",
-    "via": "CNBC",
     "paywall": false,
     "isNew": false
    },
@@ -9552,29 +9606,11 @@
     "via": "SEC",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Nasdaq falls more than 2%, extending slide to third day as Nvidia drags down AI trade",
-    "url": "https://www.cnbc.com/2026/11/15/stock-market-today-live-updates.html",
-    "date": "2026-11-15",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Nasdaq drops into correction territory — here’s what typically happens next",
-    "url": "https://www.cnbc.com/2026/11/05/nasdaq-drops-into-correction-territory-heres-what-typically-happens-next.html",
-    "date": "2026-11-05",
-    "publisher": "CNBC",
-    "via": "CNBC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
    "nasdaq": 11,
-   "cnbc": 8,
+   "cnbc": 0,
    "yahoo": 9,
    "sec": 8,
    "kr": 0
@@ -9587,7 +9623,7 @@
   "nameKo": "나스닥"
  },
  "H": {
-  "updated": "2026-12-12T22:26:44.668Z",
+  "updated": "2026-12-13T22:30:24.135Z",
   "items": [
    {
     "title": "Hyatt Hotels Insider Sold Shares Worth $1,056,315, According to a Recent SEC Filing",
@@ -9812,7 +9848,7 @@
   "nameKo": "하얏트 호텔"
  },
  "OC": {
-  "updated": "2026-12-12T22:26:47.252Z",
+  "updated": "2026-12-13T22:30:28.998Z",
   "items": [
    {
     "title": "Is Trending Stock Owens Corning Inc (OC) a Buy Now?",
@@ -10037,7 +10073,7 @@
   "nameKo": "오웬스 코닝"
  },
  "LH": {
-  "updated": "2026-12-12T22:26:49.186Z",
+  "updated": "2026-12-13T22:30:33.290Z",
   "items": [
    {
     "title": "Labcorp (LH) Stock Still Looks Cheap As Its 75% Run Continues",
@@ -10200,33 +10236,6 @@
     "via": "Nasdaq",
     "paywall": false,
     "isNew": false
-   },
-   {
-    "title": "Labcorp (LH) Q3 2026 Earnings Call Transcript",
-    "url": "https://www.nasdaq.com/articles/labcorp-lh-q3-2026-earnings-call-transcript",
-    "date": "2026-10-28",
-    "publisher": "The Motley Fool",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "Labcorp Q3 Earnings Call Highlights",
-    "url": "https://www.nasdaq.com/articles/labcorp-q3-earnings-call-highlights",
-    "date": "2026-10-28",
-    "publisher": "MarketBeat",
-    "via": "Nasdaq",
-    "paywall": false,
-    "isNew": false
-   },
-   {
-    "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-    "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000213/lh-20261028.htm",
-    "date": "2026-10-28",
-    "publisher": "SEC",
-    "via": "SEC",
-    "paywall": false,
-    "isNew": false
    }
   ],
   "sources": {
@@ -10244,8 +10253,17 @@
   "nameKo": "랩코프"
  },
  "FWONA": {
-  "updated": "2026-12-12T22:26:56.021Z",
+  "updated": "2026-12-13T22:30:37.749Z",
   "items": [
+   {
+    "title": "Formula One Group (FWON.K) Draws Fresh Takeover Speculation",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-210802743.html",
+    "date": "2026-12-13",
+    "publisher": "Simply Wall St.",
+    "via": "Yahoo",
+    "paywall": false,
+    "isNew": true
+   },
    {
     "title": "Citi says F1 business may be sold, cuts rating amid ’a significant M&A premium’",
     "url": "https://finance.yahoo.com/markets/stocks/articles/citi-says-f1-business-may-131145194.html",
@@ -10358,7 +10376,7 @@
   "sources": {
    "nasdaq": 11,
    "cnbc": 3,
-   "yahoo": 6,
+   "yahoo": 7,
    "sec": 8,
    "kr": 0
   },
@@ -10370,7 +10388,7 @@
   "nameKo": "리버티 포뮬러 원 A"
  },
  "VAC": {
-  "updated": "2026-12-12T22:26:58.778Z",
+  "updated": "2026-12-13T22:30:43.510Z",
   "items": [
    {
     "title": "Why Marriott Vacations Worldwide (VAC) is a Top Momentum Stock for the Long-Term",

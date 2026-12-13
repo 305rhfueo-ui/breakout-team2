@@ -73,41 +73,34 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 76,
+     "n": 79,
      "d5": {
-      "n": 76,
+      "n": 79,
       "win": 59,
-      "med": 2.3,
-      "avg": 4.7
+      "med": 2.2,
+      "avg": 4.6
      },
      "d20": {
-      "n": 73,
-      "win": 59,
-      "med": 4.7,
-      "avg": 7.1
+      "n": 76,
+      "win": 57,
+      "med": 3.6,
+      "avg": 6.7
      },
      "d60": {
-      "n": 50,
-      "win": 64,
+      "n": 53,
+      "win": 62,
       "med": 12.2,
-      "avg": 15.8
+      "avg": 15.9
      },
      "rule": {
-      "n": 76,
-      "win": 37,
-      "med": -2.5,
-      "avg": 2.8
+      "n": 79,
+      "win": 35,
+      "med": -3,
+      "avg": 2.9
      },
-     "stopRate": 38
+     "stopRate": 39
     },
     "ticker": [
-     {
-      "d": "2025-08-01",
-      "rs2": false,
-      "r20": 3.91,
-      "r60": 10.95,
-      "rule": -4.48
-     },
      {
       "d": "2025-09-03",
       "rs2": false,
@@ -125,7 +118,7 @@
      {
       "d": "2026-10-29",
       "rs2": false,
-      "r20": null,
+      "r20": -22.69,
       "r60": null,
       "rule": -2.87
      }
@@ -190,32 +183,32 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 76,
+     "n": 79,
      "d5": {
-      "n": 76,
+      "n": 79,
       "win": 59,
-      "med": 2.3,
-      "avg": 4.7
+      "med": 2.2,
+      "avg": 4.6
      },
      "d20": {
-      "n": 73,
-      "win": 59,
-      "med": 4.7,
-      "avg": 7.1
+      "n": 76,
+      "win": 57,
+      "med": 3.6,
+      "avg": 6.7
      },
      "d60": {
-      "n": 50,
-      "win": 64,
+      "n": 53,
+      "win": 62,
       "med": 12.2,
-      "avg": 15.8
+      "avg": 15.9
      },
      "rule": {
-      "n": 76,
-      "win": 37,
-      "med": -2.5,
-      "avg": 2.8
+      "n": 79,
+      "win": 35,
+      "med": -3,
+      "avg": 2.9
      },
-     "stopRate": 38
+     "stopRate": 39
     },
     "ticker": [
      {
@@ -256,8 +249,8 @@
     ]
    },
    "headlines": [
+    "2026-12-12 Simply Wall St.: Sphere Entertainment (SPHR) Stock Looks Like A Bargain On Cash Flow",
     "2026-12-08 Insider Monkey: Expansion Beyond Las Vegas Unlocks Sphere Entertainment’s (SPHR) Long-Term Earnings",
-    "2026-11-28 Simply Wall St.: Sphere Entertainment (SPHR) Stock Looks Reasonable As Its 333% Five Year Run Continues",
     "2026-11-08 MarketBeat: What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
     "2026-11-05 The Motley Fool: Sphere Ent (SPHR) Q1 2027 Earnings Call Transcript",
     "2026-11-05 Zacks: Sphere Entertainment (SPHR) Reports Q3 Loss, Beats Revenue Estimates",
@@ -320,32 +313,32 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3595,
+     "n": 3619,
      "d5": {
-      "n": 3557,
-      "win": 54,
+      "n": 3602,
+      "win": 53,
       "med": 0.4,
       "avg": 0.6
      },
      "d20": {
-      "n": 3446,
+      "n": 3515,
       "win": 54,
-      "med": 1,
-      "avg": 1.8
+      "med": 0.8,
+      "avg": 1.6
      },
      "d60": {
-      "n": 2960,
+      "n": 2982,
       "win": 58,
       "med": 3.1,
-      "avg": 6.3
+      "avg": 6.1
      },
      "rule": {
-      "n": 3512,
-      "win": 37,
+      "n": 3563,
+      "win": 36,
       "med": -1.9,
-      "avg": 0.7
+      "avg": 0.6
      },
-     "stopRate": 43
+     "stopRate": 44
     },
     "ticker": [
      {
@@ -372,13 +365,14 @@
      {
       "d": "2026-11-10",
       "rs2": false,
-      "r20": null,
+      "r20": 2.85,
       "r60": null,
       "rule": -0.99
      }
     ]
    },
    "headlines": [
+    "2026-12-13 Simply Wall St.: Mesa Laboratories (MLAB) Stock Sees Fair Value Lift After Analysts Back Revenue Guidance",
     "2026-11-27 BNK Invest: Ex-Div Reminder for Mesa Laboratories (MLAB)",
     "2026-11-24 Fintel: Mesa Laboratories Consensus Price Target Increased by 20% to $153.00",
     "2026-11-10 The Motley Fool: Mesa Labs (MLAB) Q2 2027 Earnings Call Transcript",
@@ -439,32 +433,32 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3595,
+     "n": 3619,
      "d5": {
-      "n": 3557,
-      "win": 54,
+      "n": 3602,
+      "win": 53,
       "med": 0.4,
       "avg": 0.6
      },
      "d20": {
-      "n": 3446,
+      "n": 3515,
       "win": 54,
-      "med": 1,
-      "avg": 1.8
+      "med": 0.8,
+      "avg": 1.6
      },
      "d60": {
-      "n": 2960,
+      "n": 2982,
       "win": 58,
       "med": 3.1,
-      "avg": 6.3
+      "avg": 6.1
      },
      "rule": {
-      "n": 3512,
-      "win": 37,
+      "n": 3563,
+      "win": 36,
       "med": -1.9,
-      "avg": 0.7
+      "avg": 0.6
      },
-     "stopRate": 43
+     "stopRate": 44
     },
     "ticker": [
      {
@@ -484,6 +478,7 @@
     ]
    },
    "headlines": [
+    "2026-12-13 Motley Fool: Is Self-Improving AI an Investment Risk or Opportunity?",
     "2026-12-12 The Motley Fool: Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
     "2026-12-12 Simply Wall St.: Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
     "2026-12-12 Simply Wall St.: Holiday Sales Surge Could Change The Case For Shopify Stock",
@@ -492,8 +487,7 @@
     "2026-12-09 Zacks: SPT or SHOP: Which Is the Better Value Stock Right Now?",
     "2026-12-08 The Motley Fool: DoorDash vs. Shopify: Which Stock Is a Better Buy for 2027?",
     "2026-12-06 The Motley Fool: Shopify Merchants Sold $18.1 Billion Over Black Friday Weekend. Here's Why That Matters for Investors.",
-    "2026-12-05 CNBC: 'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-    "2026-12-04 Zacks: Here is What to Know Beyond Why Shopify Inc. (SHOP) is a Trending Stock"
+    "2026-12-05 CNBC: 'Granny core' is the hobby economy's hottest new trend as 'funflation' bites"
    ]
   },
   {
@@ -550,32 +544,32 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3595,
+     "n": 3619,
      "d5": {
-      "n": 3557,
-      "win": 54,
+      "n": 3602,
+      "win": 53,
       "med": 0.4,
       "avg": 0.6
      },
      "d20": {
-      "n": 3446,
+      "n": 3515,
       "win": 54,
-      "med": 1,
-      "avg": 1.8
+      "med": 0.8,
+      "avg": 1.6
      },
      "d60": {
-      "n": 2960,
+      "n": 2982,
       "win": 58,
       "med": 3.1,
-      "avg": 6.3
+      "avg": 6.1
      },
      "rule": {
-      "n": 3512,
-      "win": 37,
+      "n": 3563,
+      "win": 36,
       "med": -1.9,
-      "avg": 0.7
+      "avg": 0.6
      },
-     "stopRate": 43
+     "stopRate": 44
     },
     "ticker": [
      {

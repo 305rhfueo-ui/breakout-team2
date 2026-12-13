@@ -43,7 +43,7 @@
    "session": "2026-12-11",
    "ticker": "MLAB",
    "codeRank": 3,
-   "changed": true,
+   "changed": false,
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
@@ -54,9 +54,22 @@
   },
   {
    "session": "2026-12-11",
+   "ticker": "SHOP",
+   "codeRank": 4,
+   "changed": false,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 5.7,
+    "realRiskPct": 1.42
+   }
+  },
+  {
+   "session": "2026-12-11",
    "ticker": "ESLT",
    "codeRank": 5,
-   "changed": true,
+   "changed": false,
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
