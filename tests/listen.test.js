@@ -28,3 +28,15 @@ ok('매도 알림: 팔 날만 알리고 손절선을 적는다', () => {
   assert.ok(m.includes('보유분 전부') && m.includes('$84.33'));
 });
 console.log(`listen: ${pass} 통과 · ${fail} 실패`); if (fail) process.exit(1);
+
+// 체결 기록 명령 (2026-12-09)
+{
+  const { parse: P } = require('../scripts/listen');
+  const A = require('assert');
+  A.deepStrictEqual(P('DOCU 88.25 10주 샀어'), { kind: 'fill', T: 'DOCU', px: 88.25, qty: 10 });
+  A.deepStrictEqual(P('docu $88.25에 10주'), { kind: 'fill', T: 'DOCU', px: 88.25, qty: 10 });
+  A.deepStrictEqual(P('DOCU 88달러 3주 매수했어'), { kind: 'fill', T: 'DOCU', px: 88, qty: 3 });
+  A.strictEqual(P('DOCU 0 10주').kind, 'usage');
+  A.deepStrictEqual(P('DOCU 매수할게'), { kind: 'buy', T: 'DOCU' });
+  console.log('fill parse ok');
+}

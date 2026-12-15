@@ -198,7 +198,15 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, 'data', 'news.js'), `window.NEWS2=${JSON.stringify(news)};\n`);
   U.say('SYSTEM', `팀2 마무리: ${session} · 돌파 ${today.items.length} · 실장 추천 ${chief.picks.length} · 모의투자 ${books.main.total.n}건(보유 ${books.main.total.open}) · 새 S/A ${newSA.length}`);
 
-  if (tg) { const r = await req('lib/notify').notify(message({ session, cands: cin.session === session ? cin.candidates : [], regime: today.regime, today: ranked.concat(today.items.filter((x) => !ranked.some((y) => y.ticker === x.ticker))), track: track.items, chief, newSA, news })); if (!r.ok) U.say('WARN', `텔레그램: ${r.error}`); }
+  if (tg) {
+    const text = message({ session, cands: cin.session === session ? cin.candidates : [], regime: today.regime, today: ranked.concat(today.items.filter((x) => !ranked.some((y) => y.ticker === x.ticker))), track: track.items, chief, newSA, news });
+    const r = await req('lib/notify').notify(text); if (!r.ok) U.say('WARN', `텔레그램: ${r.error}`);
+    // 친구와 보는 그룹방에도 같은 아침 메시지 (금액·수량 없음 — 개인 알림은 listen.js 가 1:1 방에만)
+    const g = U.readJson(path.join(U.paths.cacheDir, 'team2-group.json'), null);
+    // 그룹방에는 '오늘 저녁 매수 종목' 칸만 (2026-12-09 사용자: 그 외엔 그룹에 안 알림)
+    const buyBlock = (text.match(/🛒 오늘 저녁 매수 종목[^]*?(?=\n다음 날 시가 매수 기준|\n\n|$)/) || [''])[0].replace(/\n  사실 거면 이 봇에[^\n]*/, '').replace(/\n  비중 [^\n]*/, '');
+    if (g && g.id && buyBlock) { const r2g = await req('lib/notify').notify(`🅱️ 브레이크아웃팀2 — ${session} 장\n${buyBlock}\n판단 보조이며 최종 결정은 각자 하세요.`, { chat: g.id }); if (!r2g.ok) U.say('WARN', `그룹 텔레그램: ${r2g.error}`); }
+  }
   if (git) { const g = gitPublish(`팀2: ${session} 돌파 ${today.items.length} · 실장 ${chief.picks.length}`); if (!g.ok) U.say('WARN', `깃: ${g.error}`); }
   return { ok: true };
 }

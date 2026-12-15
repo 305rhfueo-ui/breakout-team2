@@ -20,11 +20,14 @@ const STATE = path.join(U.paths.cacheDir, 'team2-listen.json');
 const SITE1 = 'https://305rhfueo-ui.github.io/breakout-team/';
 const TK = /^[A-Z]{1,5}([.-][A-Z]{1,2})?$/;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const USAGE = '사용법\n· DOCU 심층분석 — 지우 심층분석 + 티스토리 점검 글 링크\n· DOCU 매수할게 — 개장 시가로 살지 말지 알려 드림\n· DOCU 취소 — 매수·매도 알림 끝내기 (직접 다 팔았거나 안 샀을 때)\n· 어사이드로 로그인했어 — 못 올린 티스토리 글 다시 올리기';
+const USAGE = '사용법\n· DOCU 심층분석 — 지우 심층분석 + 티스토리 점검 글 링크\n· DOCU 매수할게 — 개장 시가로 살지 말지 알려 드림\n· DOCU 88.25 10주 샀어 — 실제 체결가·주식 수 (손절가·매도 주식 수를 이걸로 계산)\n· DOCU 취소 — 매수·매도 알림 끝내기 (직접 다 팔았거나 안 샀을 때)\n· 어사이드로 로그인했어 — 못 올린 티스토리 글 다시 올리기';
 
 function parse(text) {
   const s = String(text || '').trim().replace(/\s+/g, ' ');
   if (/로그인/.test(s)) return { kind: 'login' };
+  // 실제 체결 알려 주기: "DOCU 88.25 10주 샀어" · "DOCU $88.25에 10주" (2026-12-09 사용자: 몇 주를 얼마에 샀는지 알려 줘야 손절가 계산)
+  const f = s.match(/^\$?([A-Za-z.-]{1,8})\s+\$?(\d+(?:\.\d+)?)\s*(?:달러|불)?\s*(?:에)?\s*(\d+)\s*주(?:\s*(?:샀어요?|샀음|매수했어요?|체결))?[.!]?$/);
+  if (f && TK.test(f[1].toUpperCase()) && +f[2] > 0 && +f[3] > 0) return { kind: 'fill', T: f[1].toUpperCase(), px: +f[2], qty: +f[3] };
   const m = s.match(/^\$?([A-Za-z.-]{1,8})\s*(심층\s*분석|분석|매수\s*할게요?|살게요?|매수|취소|안\s*살게요?)[.!]?$/);
   if (!m || !TK.test(m[1].toUpperCase())) return { kind: 'usage' };
   const T = m[1].toUpperCase();
@@ -54,7 +57,28 @@ function openKst(session) {   // 그 장 09:30 ET 를 한국 시각으로 (서�
   return `${session} 09:30 ET`;
 }
 
+const GROUP_FILE = path.join(U.paths.cacheDir, 'team2-group.json');
 const load = () => U.readJson(STATE, { offset: 0, buys: {} });
+// 친구와 보는 그룹방 (2026-12-09 사용자): 매수할 종목 · "매수하세요" · 손절/익절하세요 만. 주식 수·금액·뉴스·분석은 1:1 방에만.
+const group = (t) => { const g = U.readJson(GROUP_FILE, null); return g && g.id ? notify(t, { chat: g.id }) : Promise.resolve(null); };
+// 매도 알림을 그룹용 한 줄 머리 + 주식 수 뺀 본문으로
+const headOf = (T, pd) => (/손절/.test(pd.why) ? `📣 ${T} 손절하세요` : pd.frac >= 1 ? `📣 ${T} 전부 매도하세요` : `📣 ${T} 일부 익절(매도)하세요`);
+// 그룹 참여자마다 각자 체결가·주식 수로 다시 계산 (2026-12-09 사용자: 인규·경호 각자에 맞춰 몇 주)
+// ponytail: 사다리(신고가·이평선)는 가격과 무관해 모두 같고, 손절선만 사람마다 다르다
+const groupExit = (pos, bars) => {
+  const last = bars[bars.length - 1], hs = Object.values(pos.holders || {});
+  if (!hs.length) {
+    const p = exitPlan(pos, bars); if (!p || (p.open && !p.pending)) return null;
+    return p.open ? `${headOf(pos.T, p.pending)} — 다음 장 시가\n${exitMsg({ ...pos, qty: null }, p, last)}` : exitMsg(pos, p, last);
+  }
+  const out = [];
+  for (const h of hs) {
+    const p = exitPlan({ ...pos, px: h.px }, bars); if (!p || !p.open || !p.pending) continue;
+    const n = Math.round(h.qty * p.left * Math.min(1, p.pending.frac));
+    out.push(`${headOf(pos.T, p.pending).replace('📣 ', `📣 ${h.name}님 `)} — 다음 장 시가에 ${n}주 매도`, `  이유: ${p.pending.why}${/손절/.test(p.pending.why) ? ` (손절선 $${p.stop})` : ''} · 매수 $${h.px} 대비 ${Math.round((last.c / h.px - 1) * 1000) / 10}%`);
+  }
+  return out.length ? [`📋 ${pos.T} 오늘(${last.__d}) 종가 $${last.c}`, ...out].join('\n') : null;
+};
 const save = (st) => U.writeJson(STATE, st);
 function team2() {
   const sb = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'data', 'team2.js'), 'utf8'), sb);
@@ -70,6 +94,7 @@ async function buy(T, st) {
   const late = cal.prevTradingDay(target) !== x.session;
   st.buys[T] = { T, target, cap, pivot: ref, adr: x.adr, catalyst: !!x.sa, weightPct: plan ? plan.weightPct : null, riskPct: plan ? plan.riskPct : null, signal: x.session, done: false };
   save(st);
+  await group([`📣 ${T} 매수 준비하세요 — ${openKst(target)} 개장`, `· 시가 $${cap} 이하면 매수 · 넘으면 사지 않음 (추격 금지)`, `· 손절: 종가가 매수가 −${x.adr}% 아래로 마감하면 다음 날 매도`, '개장 5분 뒤 시가를 보고 "매수하세요 / 사지 마세요" 를 다시 알려 드립니다.'].join('\n'));
   return notify([`🛒 ${T} 매수 계획 — ${openKst(target)} 개장 (미국 ${target})`,
     `· 시가가 $${cap} 이하 → 매수`, `· 시가가 $${cap} 초과 → 오늘은 안 삼 (추격 금지)`,
     `  상한 = ${pivot ? '횡보 고점' : '돌파일 종가'} $${ref} + 1 ADR ${x.adr}%`,
@@ -97,6 +122,7 @@ async function checkOpens(st) {
     b.done = true; b.open = open;
     if (open <= b.cap) (st.pos = st.pos || {})[b.T] = { T: b.T, signal: b.signal, entryDate: b.target, adr: b.adr, catalyst: !!b.catalyst, weightPct: b.weightPct };   // 매수 OK → 매도 알림 시작
     save(st);
+    await group((open <= b.cap ? `📣 ${b.T} 지금 매수하세요\n` : `📣 ${b.T} 오늘은 사지 마세요\n`) + decide(open, b).replace(/\n· 비중[^\n]*/, ''));
     await notify(decide(open, b) + (open <= b.cap ? '\n· 사셨다면 매일 장 마감 뒤 종가로 손절·매도를 판단해, 팔 날에만 다음 날 아침 알려 드립니다.' : ''));
   }
 }
@@ -108,14 +134,16 @@ function exitPlan(pos, bars) {
   const i0 = bars.findIndex((b) => b.__d === pos.entryDate);
   if (i0 < 1) return null;
   const hi52 = Math.max(...bars.slice(Math.max(0, i0 - 252), i0).map((b) => b.h));
-  let p = newPos({ ticker: pos.T, session: pos.signal, adr: pos.adr, weightPct: pos.weightPct || 0, hi52, catalyst: pos.catalyst }, bars[i0], 'adrClose');
+  // 실제 체결가를 알려 주셨으면 그 값을 매수가로 (없으면 그날 시가로 가정)
+  let p = newPos({ ticker: pos.T, session: pos.signal, adr: pos.adr, weightPct: pos.weightPct || 0, hi52, catalyst: pos.catalyst }, pos.px ? { ...bars[i0], o: pos.px } : bars[i0], 'adrClose');
   for (let k = i0; k < bars.length && p.open; k++) p = step(p, bars, k, pos.catalyst);
   return p;
 }
 const exitMsg = (pos, p, last) => {
   if (!p.open) return `🏁 ${pos.T} 규칙상 전부 정리됐습니다 — 매수 $${p.entry} · 최종 ${p.steps.map((x) => `${x.date} ${x.why}`).join(' → ')}. 알림을 끝냅니다.`;
   if (!p.pending) return `✅ ${pos.T} 종가 $${last.c} · 매수 $${p.entry} 대비 ${Math.round((last.c / p.entry - 1) * 1000) / 10}% · ${!p.s1 && !p.s20 ? `손절선 $${p.stop}` : '이동평균선 사다리 단계'} → 오늘은 할 일 없음 (보유 유지)`;
-  const sell = p.pending.frac >= 1 ? '보유분 전부' : `보유분의 ${p.pending.frac < 0.5 ? '1/3' : '2/3'}`;
+  const n = pos.qty ? Math.round(pos.qty * p.left * Math.min(1, p.pending.frac)) : null;
+  const sell = (p.pending.frac >= 1 ? '보유분 전부' : `보유분의 ${p.pending.frac < 0.5 ? '1/3' : '2/3'}`) + (n != null ? ` = ${n}주` : '');
   return [`${/손절/.test(p.pending.why) ? '🔻' : '📤'} ${pos.T} — 오늘(${last.__d}) 종가 $${last.c}`, `→ 다음 장 시가에 ${sell} 매도`, `이유: ${p.pending.why}${/손절/.test(p.pending.why) ? ` (손절선 $${p.stop})` : ''}`, `매수 $${p.entry} 대비 ${Math.round((last.c / p.entry - 1) * 1000) / 10}% · 남은 양 ${Math.round(p.left * 100)}%`].join('\n');
 };
 async function checkExits(st) {
@@ -132,6 +160,7 @@ async function checkExits(st) {
     if (p && !p.open) delete st.pos[pos.T];
     save(st);
     if (msg) lines.push('', msg);
+    const gm = p && groupExit(pos, bars); if (gm) await group(gm);
   }
   await notify(lines.join('\n'));
   // 보유 종목 소식 — 1팀 보유 소식 에이전트(뉴스·CNBC·8-K 공시·국내 증권사 리포트 + 한 줄 요약)를 팀2 종목으로 부른다
@@ -160,12 +189,32 @@ async function deep(T) {
   if (!r.ok) return notify([head, site, `⚠️ 티스토리 글은 올리지 못했습니다 — ${String(r.error).slice(0, 150)}`, tail].join('\n'));
 }
 
-async function handle(text, st) {
+function fill(c, st, who = null) {
+  const say = who && who.group ? group : notify;
+  st.pos = st.pos || {};
+  let pos = st.pos[c.T];
+  const b = st.buys[c.T];
+  if (!pos && b) pos = st.pos[c.T] = { T: c.T, signal: b.signal, entryDate: b.target, adr: b.adr, catalyst: !!b.catalyst, weightPct: b.weightPct };   // 봇이 ⛔ 였어도 직접 사셨으면 추적
+  if (!pos) return say(`ℹ️ ${c.T}: 아직 매수 알림이 걸린 종목이 아닙니다 — 인규님이 1:1 방에서 "${c.T} 매수할게" 를 먼저 보내야 손절가를 계산합니다.`);
+  if (!who || who.me) { pos.px = c.px; pos.qty = c.qty; }
+  if (who) (pos.holders = pos.holders || {})[who.id] = { name: who.name, px: c.px, qty: c.qty };
+  save(st);
+  if (who && who.group) {
+    const stop = Math.round(c.px * (1 - pos.adr / 100) * 100) / 100;
+    return group(`📝 ${who.name}님 ${c.T} $${c.px} × ${c.qty}주 기록 — 손절선 $${stop} (매수가 −${pos.adr}%). 팔 날 아침 이 방에 몇 주 팔지 알려 드립니다.`);
+  }
+  const stop = Math.round(c.px * (1 - pos.adr / 100) * 100) / 100, loss = Math.round((c.px - stop) * c.qty);
+  return notify([`📝 ${c.T} 체결 기록 — $${c.px} × ${c.qty}주`, `· 손절선 $${stop} (매수가 −${pos.adr}%) — 종가가 이 아래로 마감하면 다음 날 시가에 ${c.qty}주 전부 매도`,
+    `· 손절 시 계획 손실 약 $${loss} (갭이 나면 더 커질 수 있음)`, '· 매일 아침 종가로 판단해 "할 일 없음 / 몇 주 매도" 를 알려 드립니다. 주문은 직접 하셔야 합니다.'].join('\n'));
+}
+
+async function handle(text, st, who = null) {
   const c = parse(text);
   if (c.kind === 'usage') return notify(USAGE);
   if (c.kind === 'login') { await notify('🔁 못 올린 티스토리 글을 다시 올립니다.'); return execFile('node', [path.join(BT, 'scripts/lib/tistory.js'), 'retry'], { cwd: BT, env: process.env, timeout: 15 * 60e3 }, () => {}); }
-  if (c.kind === 'cancel') { const had = !!(st.buys[c.T] || (st.pos || {})[c.T]); delete st.buys[c.T]; if (st.pos) delete st.pos[c.T]; save(st); return notify(had ? `🗑 ${c.T} 매수·매도 알림을 끝냈습니다.` : `${c.T}: 걸어 둔 알림이 없습니다.`); }
+  if (c.kind === 'cancel') { const had = !!(st.buys[c.T] || (st.pos || {})[c.T]); delete st.buys[c.T]; if (st.pos) delete st.pos[c.T]; save(st); if (had) await group(`🗑 ${c.T} 매수·매도 알림을 끝냅니다.`); return notify(had ? `🗑 ${c.T} 매수·매도 알림을 끝냈습니다.` : `${c.T}: 걸어 둔 알림이 없습니다.`); }
   if (c.kind === 'buy') return buy(c.T, st);
+  if (c.kind === 'fill') return fill(c, st, who);
   queue.push(c.T);
   await notify(`🔎 ${c.T} 심층분석을 시작합니다 — 지우 분석 약 15분 + 티스토리 글${busy() || running ? ' (다른 작업이 끝나면 바로)' : ''}.`);
   drain();
@@ -183,12 +232,27 @@ async function main() {
     if (r.ok) for (const u of r.result) {
       st.offset = u.update_id + 1; save(st);   // 먼저 전진 — 한 메시지가 죽여도 재시작 뒤 같은 일을 또 하지 않는다
       const m = u.message;
+      // 친구와 보는 그룹방 등록 (2026-12-09): 사장님 본인이 그룹에 봇을 넣거나 /start 하면 그 방 번호를 저장 — 아침 ★ 메시지만 그 방에도 보낸다. 그룹에서 온 명령은 받지 않는다.
+      if (m && m.chat && /group/.test(m.chat.type) && String(m.from && m.from.id) === CHAT && (/^\/start/.test(m.text || '') || (m.new_chat_members || []).length || m.group_chat_created)) {
+        U.writeJson(GROUP_FILE, { id: m.chat.id, title: m.chat.title || '' });
+        await notify(`👥 "${m.chat.title || '그룹'}" 방을 연결했습니다 — 이 방에는 ① 오늘 저녁 매수할 종목 ② 매수하세요/사지 마세요 ③ 손절·익절하세요 만 갑니다. 나머지(분석·뉴스·주식 수)는 1:1 방에만 갑니다.`, { chat: m.chat.id });
+        continue;
+      }
+      const G = U.readJson(GROUP_FILE, null), name = m && m.from ? [m.from.first_name, m.from.last_name].filter(Boolean).join(' ') : '';
+      if (m && G && String(m.chat.id) === String(G.id) && m.from) {   // 그룹방: 각자 체결 기록과 자기 기록 지우기만. 다른 말은 조용히 무시
+        const c = parse(m.text || '');
+        try {
+          if (c.kind === 'fill') await fill(c, st, { id: String(m.from.id), name, group: true, me: String(m.from.id) === CHAT });
+          else if (c.kind === 'cancel' && st.pos && st.pos[c.T] && (st.pos[c.T].holders || {})[m.from.id]) { delete st.pos[c.T].holders[m.from.id]; save(st); await group(`🗑 ${name}님 ${c.T} 기록을 지웠습니다.`); }
+        } catch (e) { U.say('ERROR', e.stack || e.message); }
+        continue;
+      }
       if (!m || String(m.chat && m.chat.id) !== CHAT) continue;
-      try { await handle(m.text, st); } catch (e) { U.say('ERROR', e.stack || e.message); }
+      try { await handle(m.text, st, { id: CHAT, name: name || '인규', me: true }); } catch (e) { U.say('ERROR', e.stack || e.message); }
     } else await sleep(5000);
     try { await checkOpens(st); await checkExits(st); } catch (e) { U.say('ERROR', e.stack || e.message); }
   }
 }
 
-module.exports = { parse, capOf, decide, nextOpenSession, exitPlan, exitMsg };
+module.exports = { GROUP_FILE, groupExit, parse, capOf, decide, nextOpenSession, exitPlan, exitMsg };
 if (require.main === module) main();
