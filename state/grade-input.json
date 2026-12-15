@@ -1,563 +1,602 @@
 {
- "session": "2026-12-14",
+ "session": "2026-12-15",
  "rubric": "docs/catalysts-v3.md",
  "items": [
   {
-   "ticker": "CASY",
+   "ticker": "MANE",
    "why": "new",
-   "session": "2026-12-14",
-   "sector": "Consumer Cyclical",
-   "industry": "Specialty Retail",
-   "price": 757.4,
+   "session": "2026-12-15",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 147.17,
    "ret": {
-    "m1": 6.36,
-    "m3": 26.89,
-    "m6": -5.32
+    "m1": 14.93,
+    "m3": 30.47,
+    "m6": 23.29
    },
    "rsTop": {
-    "m1": 8.9,
-    "m3": 4.3,
-    "m6": 54.1
+    "m1": 3.8,
+    "m3": 2.2,
+    "m6": 14.5
    },
-   "quarters": [
-    {
-     "end": "2026-07-31",
-     "revenue": 5678336000,
-     "profit": 347030000,
-     "margin": 6.1,
-     "yoy": {
-      "revenue": 24.3,
-      "profit": 24.6,
-      "netIncome": 27.1,
-      "priorEnd": "2025-07-31"
-     },
-     "label": "세전이익"
-    },
-    {
-     "end": "2026-04-30",
-     "revenue": 4571779000,
-     "profit": null,
-     "margin": null,
-     "yoy": {
-      "revenue": 14.5,
-      "profit": null,
-      "netIncome": 65.5,
-      "priorEnd": "2025-04-30"
-     },
-     "label": "세전이익"
-    },
-    {
-     "end": "2026-01-31",
-     "revenue": 3916132000,
-     "profit": 171447000,
-     "margin": 4.4,
-     "yoy": {
-      "revenue": 0.3,
-      "profit": 59.1,
-      "netIncome": 49.3,
-      "priorEnd": "2025-01-31"
-     },
-     "label": "세전이익"
-    },
-    {
-     "end": "2025-10-31",
-     "revenue": 4506084000,
-     "profit": 273993000,
-     "margin": 6.1,
-     "yoy": {
-      "revenue": 14.2,
-      "profit": 14.3,
-      "netIncome": 14,
-      "priorEnd": "2024-10-31"
-     },
-     "label": "세전이익"
-    },
-    {
-     "end": "2025-07-31",
-     "revenue": 4567106000,
-     "profit": 278457000,
-     "margin": 6.1,
-     "yoy": {
-      "revenue": 11.5,
-      "profit": 17.3,
-      "netIncome": 19.5,
-      "priorEnd": "2024-07-31"
-     },
-     "label": "세전이익"
-    },
-    {
-     "end": "2025-04-30",
-     "revenue": 3992758000,
-     "profit": null,
-     "margin": null,
-     "yoy": {
-      "revenue": 10.9,
-      "profit": null,
-      "netIncome": 13,
-      "priorEnd": "2024-04-30"
-     },
-     "label": "세전이익"
-    }
-   ],
+   "quarters": null,
    "quartersNote": null,
    "estimates": {
-    "ticker": "CASY",
-    "url": "https://finance.yahoo.com/quote/CASY/analysis/",
-    "fetchedAt": "2026-12-14",
+    "ticker": "MANE",
+    "url": "https://finance.yahoo.com/quote/MANE/analysis/",
+    "fetchedAt": "2026-12-16",
     "source": "Yahoo Finance",
     "periods": [
      {
       "period": "0q",
-      "endDate": "2027-01-31",
-      "eps": 5.73,
-      "epsLow": 5.42,
-      "epsHigh": 6.18,
-      "epsYearAgo": 3.49,
-      "epsAnalysts": 18,
-      "epsGrowth": 64.3,
+      "endDate": "2026-12-31",
+      "eps": -0.62,
+      "epsLow": -0.72,
+      "epsHigh": -0.51,
+      "epsYearAgo": -104.54,
+      "epsAnalysts": 6,
+      "epsGrowth": 99.4,
       "epsCur": "USD",
-      "rev": 5604605080,
-      "revAnalysts": 18,
-      "revYearAgo": 4506084000,
-      "revGrowth": 24.4,
+      "rev": 0,
+      "revAnalysts": 6,
+      "revYearAgo": 0,
+      "revGrowth": 0,
       "revCur": "USD"
      },
      {
       "period": "+1q",
-      "endDate": "2027-04-30",
-      "eps": 4.31,
-      "epsLow": 3.91,
-      "epsHigh": 4.75,
-      "epsYearAgo": 4.37,
-      "epsAnalysts": 16,
-      "epsGrowth": -1.3,
+      "endDate": "2027-03-31",
+      "eps": -0.54,
+      "epsLow": -0.56,
+      "epsHigh": -0.53,
+      "epsYearAgo": null,
+      "epsAnalysts": 3,
+      "epsGrowth": null,
       "epsCur": "USD",
-      "rev": 5007353900,
-      "revAnalysts": 18,
-      "revYearAgo": 4571779000,
-      "revGrowth": 9.5,
+      "rev": 0,
+      "revAnalysts": 4,
+      "revYearAgo": null,
+      "revGrowth": null,
       "revCur": "USD"
      },
      {
       "period": "0y",
-      "endDate": "2027-04-30",
-      "eps": 21.93,
-      "epsLow": 21.61,
-      "epsHigh": 22.5,
-      "epsYearAgo": 19.16,
-      "epsAnalysts": 17,
-      "epsGrowth": 14.5,
+      "endDate": "2026-12-31",
+      "eps": -2.74,
+      "epsLow": -3,
+      "epsHigh": -2.61,
+      "epsYearAgo": -111.91,
+      "epsAnalysts": 7,
+      "epsGrowth": 97.6,
       "epsCur": "USD",
-      "rev": 21302367430,
-      "revAnalysts": 22,
-      "revYearAgo": 17561101000,
-      "revGrowth": 21.3,
+      "rev": 0,
+      "revAnalysts": 6,
+      "revYearAgo": 0,
+      "revGrowth": 0,
       "revCur": "USD"
      },
      {
       "period": "+1y",
-      "endDate": "2028-04-30",
-      "eps": 23.98,
-      "epsLow": 22.93,
-      "epsHigh": 25.28,
-      "epsYearAgo": 21.93,
-      "epsAnalysts": 18,
-      "epsGrowth": 9.4,
+      "endDate": "2027-12-31",
+      "eps": -2.46,
+      "epsLow": -2.96,
+      "epsHigh": -2,
+      "epsYearAgo": -2.74,
+      "epsAnalysts": 7,
+      "epsGrowth": 10.5,
       "epsCur": "USD",
-      "rev": 21327101230,
-      "revAnalysts": 22,
-      "revYearAgo": 21302367430,
-      "revGrowth": 0.1,
+      "rev": 8905120,
+      "revAnalysts": 7,
+      "revYearAgo": 0,
+      "revGrowth": 0,
       "revCur": "USD"
      }
     ],
     "changes": [
      {
       "period": "0q",
-      "endDate": "2027-01-31",
+      "endDate": "2026-12-31",
       "cur": "USD",
-      "now": 5.73,
-      "d7": -0.8,
-      "d30": -1.5,
-      "d90": -9.1,
-      "ago90": 6.31,
+      "now": -0.62,
+      "d7": 7,
+      "d30": -1.7,
+      "d90": -2.4,
+      "ago90": -0.61,
       "up7": 0,
       "up30": 0,
-      "down7": 4,
-      "down30": 7
+      "down7": 1,
+      "down30": 1
      },
      {
       "period": "+1q",
-      "endDate": "2027-04-30",
+      "endDate": "2027-03-31",
       "cur": "USD",
-      "now": 4.31,
-      "d7": 3.3,
-      "d30": 4.1,
-      "d90": 4,
-      "ago90": 4.15,
-      "up7": 3,
-      "up30": 5,
+      "now": -0.54,
+      "d7": -2.5,
+      "d30": -2.5,
+      "d90": -2.5,
+      "ago90": -0.53,
+      "up7": 0,
+      "up30": 0,
       "down7": 0,
-      "down30": 2
+      "down30": 0
      },
      {
       "period": "0y",
-      "endDate": "2027-04-30",
+      "endDate": "2026-12-31",
       "cur": "USD",
-      "now": 21.93,
-      "d7": 2.8,
-      "d30": 2.8,
-      "d90": 2.7,
-      "ago90": 21.36,
-      "up7": 1,
-      "up30": 3,
-      "down7": 3,
-      "down30": 4
+      "now": -2.74,
+      "d7": 3.2,
+      "d30": 2,
+      "d90": 6.7,
+      "ago90": -2.94,
+      "up7": 0,
+      "up30": 0,
+      "down7": 1,
+      "down30": 1
      },
      {
       "period": "+1y",
-      "endDate": "2028-04-30",
+      "endDate": "2027-12-31",
       "cur": "USD",
-      "now": 23.98,
-      "d7": 1.9,
-      "d30": 2.3,
-      "d90": 2.6,
-      "ago90": 23.37,
-      "up7": 2,
-      "up30": 4,
-      "down7": 2,
-      "down30": 2
+      "now": -2.46,
+      "d7": 1.4,
+      "d30": 4.5,
+      "d90": 8.6,
+      "ago90": -2.69,
+      "up7": 0,
+      "up30": 0,
+      "down7": 1,
+      "down30": 1
      }
     ],
     "surprises": [
      {
-      "quarter": "2026-10-31",
-      "actual": 5.95,
-      "estimate": 5.73,
-      "surprisePct": 3.8,
+      "quarter": "2026-09-30",
+      "actual": -0.5,
+      "estimate": -0.62,
+      "surprisePct": 18.8,
       "cur": "USD"
      },
      {
-      "quarter": "2026-07-31",
-      "actual": 7.37,
-      "estimate": 6.82,
-      "surprisePct": 8.1,
+      "quarter": "2026-06-30",
+      "actual": -0.58,
+      "estimate": -0.64,
+      "surprisePct": 9.6,
       "cur": "USD"
      },
      {
-      "quarter": "2026-04-30",
-      "actual": 4.37,
-      "estimate": 3.31,
-      "surprisePct": 32.1,
-      "cur": "USD"
-     },
-     {
-      "quarter": "2026-01-31",
-      "actual": 3.49,
-      "estimate": 2.99,
-      "surprisePct": 16.9,
-      "cur": "USD"
-     },
-     {
-      "quarter": "2025-10-31",
-      "actual": 5.53,
-      "estimate": 5.15,
-      "surprisePct": 7.4,
+      "quarter": "2025-12-31",
+      "actual": -104.54,
+      "estimate": -18.24,
+      "surprisePct": -473.1,
       "cur": "USD"
      }
     ],
-    "beats": 5,
+    "beats": 2,
     "ratings": {
-     "upgrades": 1,
+     "upgrades": 0,
      "downgrades": 0,
      "initiations": 2,
-     "ptRaised": 5,
-     "ptLowered": 2,
-     "total": 11,
+     "ptRaised": 4,
+     "ptLowered": 0,
+     "total": 7,
      "recent": [
       {
-       "date": "2026-12-10",
-       "firm": "UBS",
-       "action": "main",
-       "from": "Neutral",
-       "to": "Neutral",
-       "ptAction": "Raises",
-       "pt": 770,
-       "ptPrior": 720
-      },
-      {
-       "date": "2026-12-10",
-       "firm": "Stephens & Co.",
-       "action": "main",
-       "from": "Overweight",
+       "date": "2026-12-11",
+       "firm": "Piper Sandler",
+       "action": "init",
+       "from": null,
        "to": "Overweight",
-       "ptAction": "Raises",
-       "pt": 800,
-       "ptPrior": 750
+       "ptAction": "Announces",
+       "pt": 230,
+       "ptPrior": null
       },
       {
-       "date": "2026-12-10",
-       "firm": "Stifel",
+       "date": "2026-12-08",
+       "firm": "BTIG",
+       "action": "init",
+       "from": null,
+       "to": "Buy",
+       "ptAction": "Announces",
+       "pt": 191,
+       "ptPrior": null
+      },
+      {
+       "date": "2026-11-10",
+       "firm": "Citigroup",
        "action": "main",
        "from": "Buy",
        "to": "Buy",
        "ptAction": "Raises",
-       "pt": 810,
-       "ptPrior": 790
+       "pt": 175,
+       "ptPrior": 160
       },
       {
-       "date": "2026-12-10",
-       "firm": "Wells Fargo",
+       "date": "2026-11-09",
+       "firm": "Leerink Partners",
        "action": "main",
-       "from": "Overweight",
-       "to": "Overweight",
-       "ptAction": "Raises",
-       "pt": 790,
-       "ptPrior": 750
-      },
-      {
-       "date": "2026-12-09",
-       "firm": "RBC Capital",
-       "action": "reit",
        "from": "Outperform",
        "to": "Outperform",
-       "ptAction": "Maintains",
-       "pt": 825,
-       "ptPrior": 825
+       "ptAction": "Raises",
+       "pt": 150,
+       "ptPrior": 135
       },
       {
-       "date": "2026-12-02",
-       "firm": "Stephens & Co.",
-       "action": "reit",
-       "from": "Overweight",
-       "to": "Overweight",
-       "ptAction": "Maintains",
-       "pt": 750,
-       "ptPrior": 750
-      },
-      {
-       "date": "2026-12-01",
-       "firm": "B of A Securities",
+       "date": "2026-10-22",
+       "firm": "B. Riley Securities",
        "action": "main",
        "from": "Buy",
        "to": "Buy",
-       "ptAction": "Lowers",
-       "pt": 825,
-       "ptPrior": 875
-      },
-      {
-       "date": "2026-11-30",
-       "firm": "Morgan Stanley",
-       "action": "init",
-       "from": null,
-       "to": "Equal-Weight",
-       "ptAction": "Announces",
-       "pt": 780,
-       "ptPrior": null
-      },
-      {
-       "date": "2026-11-23",
-       "firm": "JP Morgan",
-       "action": "main",
-       "from": "Neutral",
-       "to": "Neutral",
        "ptAction": "Raises",
-       "pt": 709,
-       "ptPrior": 687
+       "pt": 204,
+       "ptPrior": 170
       },
       {
-       "date": "2026-11-17",
-       "firm": "Stifel",
-       "action": "init",
-       "from": null,
-       "to": "Buy",
-       "ptAction": "Announces",
-       "pt": 800,
+       "date": "2026-10-19",
+       "firm": "Cantor Fitzgerald",
+       "action": "reit",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": null,
+       "pt": null,
        "ptPrior": null
+      },
+      {
+       "date": "2026-10-19",
+       "firm": "Needham",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 172,
+       "ptPrior": 164
       }
      ]
     },
     "nextEarnings": {
-     "date": "2027-03-08",
+     "date": "2027-03-29",
      "upcoming": true,
      "estimated": true
     }
    },
    "news": [
     {
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "via": "Yahoo",
-     "publisher": "Trefis",
-     "title": "How Bad Would Fewer Gallons Be For Casey's Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bad-fewer-gallons-caseys-stock-161236912.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-14",
-     "via": "Yahoo",
-     "publisher": "C-Store Dive",
-     "title": "How 6 major c-store chains revamped leadership in 2026",
-     "url": "https://finance.yahoo.com/small-business/articles/6-major-c-store-chains-145531452.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-13",
-     "via": "Yahoo",
-     "publisher": "Simply Wall St.",
-     "title": "What Casey's General Stores Doubters Missed",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/caseys-general-stores-doubters-missed-000912363.html",
-     "paywall": false
+     "publisher": "Investor's Business Daily",
+     "title": "Absci Plummets On Mixed Hair-Loss Data, Sending Rival Veradermics Flying",
+     "url": "https://finance.yahoo.com/m/6abee3c6-6918-3f2f-9a38-d2c5242958d9/absci-plummets-on-mixed.html",
+     "paywall": true
     },
     {
      "date": "2026-12-11",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Here's Why Casey's General Stores (CASY) is a Strong Growth Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-caseys-general-stores-casy-strong-growth-stock",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Piper Sandler Initiates Veradermics at Overweight With $230 Price Target",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-initiates-veradermics-overweight-105619900.html",
      "paywall": false
     },
     {
-     "date": "2026-12-11",
-     "via": "Nasdaq",
-     "publisher": "Fintel",
-     "title": "Casey's General Stores, Inc. Announces 401(k) Plan Blackout Period Beginning December 2, 2026",
-     "url": "https://www.nasdaq.com/articles/caseys-general-stores-inc-announces-401k-plan-blackout-period-beginning-december-2-2026",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-11",
+     "date": "2026-12-09",
      "via": "CNBC",
      "publisher": "CNBC",
-     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions",
-     "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "title": "This hair loss stock is up 600% since its IPO. Why Cramer sees more upside",
+     "url": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
      "paywall": false
     },
     {
-     "date": "2026-12-11",
-     "via": "Yahoo",
-     "publisher": "Trefis",
-     "title": "What Did Casey's Quarter Change For Shareholders?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/did-caseys-quarter-change-shareholders-112336724.html",
+     "date": "2026-12-09",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Jim Cramer on Veradermics: I wish I had found my way to this story earlier",
+     "url": "https://www.cnbc.com/video/2026/12/09/jim-cramer-on-veradermics-i-wish-i-had-found-my-way-to-this-story-earlier.html",
      "paywall": false
     },
     {
-     "date": "2026-12-10",
-     "via": "Nasdaq",
-     "publisher": "MarketBeat",
-     "title": "Why Casey’s Growth Story Is Increasingly About Pizza, Not Gasoline",
-     "url": "https://www.nasdaq.com/articles/why-caseys-growth-story-increasingly-about-pizza-not-gasoline",
+     "date": "2026-12-09",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "I'm willing to bless Veradermics as a spec position here, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/12/09/im-willing-to-bless-veradermics-as-a-spec-position-here-says-jim-cramer.html",
      "paywall": false
     },
     {
-     "date": "2026-12-10",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Casey's Q2 Earnings Call Highlights Raised Outlook and Food Growth",
-     "url": "https://www.nasdaq.com/articles/caseys-q2-earnings-call-highlights-raised-outlook-and-food-growth",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-10",
-     "via": "Nasdaq",
-     "publisher": "The Motley Fool",
-     "title": "Casey's: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/caseys-3-key-takeaways-long-term-investors",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-10",
+     "date": "2026-12-08",
      "via": "Yahoo",
      "publisher": "MT Newswires",
-     "title": "Casey's Demonstrates Inside Sales Strength Amid Tougher Fuel Compares, UBS Says",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/casey-apos-demonstrates-inside-sales-195228185.html",
+     "title": "BTIG Initiates Veradermics at Buy With $191 Price Target",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/btig-initiates-veradermics-buy-191-123248882.html",
      "paywall": false
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-07",
+     "via": "Yahoo",
+     "publisher": "Insider Monkey",
+     "title": "Is Veradermics Among the Best New Stocks to Buy for 2027?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/veradermics-among-best-stocks-buy-224242073.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-04",
+     "via": "Yahoo",
+     "publisher": "Investor's Business Daily",
+     "title": "IPO Stock Of The Week: Veradermics Hovers In Buy Zone Amid Promising Trial Results",
+     "url": "https://finance.yahoo.com/m/95e2058e-3c72-3ab7-8330-90842b4e403e/ipo-stock-of-the-week%3A.html",
+     "paywall": true
+    },
+    {
+     "date": "2026-12-03",
      "via": "Yahoo",
      "publisher": "MT Newswires",
-     "title": "UBS Adjusts Price Target on Casey's General Stores to $770 From $720, Maintains Neutral Rating",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-casey-143701556.html",
+     "title": "Veradermics Insider Sold Shares Worth $2,986,455, According to a Recent SEC Filing",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/veradermics-insider-sold-shares-worth-222437809.html",
      "paywall": false
     },
     {
-     "date": "2026-12-10",
-     "via": "SEC",
-     "publisher": "SEC",
-     "title": "SEC 8-K · 5.04, 재무제표·첨부",
-     "url": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027429/casey-8k_121026.htm",
+     "date": "2026-12-03",
+     "via": "Yahoo",
+     "publisher": "MT Newswires",
+     "title": "Veradermics Insider Sold Shares Worth $1,356,557, According to a Recent SEC Filing",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/veradermics-insider-sold-shares-worth-221946495.html",
      "paywall": false
     },
     {
-     "date": "2026-12-09",
-     "via": "Nasdaq",
-     "publisher": "The Motley Fool",
-     "title": "Casey's (CASY) Q2 2027 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/caseys-casy-q2-2027-earnings-call-transcript",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-09",
-     "via": "Nasdaq",
-     "publisher": "MarketBeat",
-     "title": "What Casey's General Stores (CASY) Said on Its Q2 Earnings Call",
-     "url": "https://www.nasdaq.com/articles/what-caseys-general-stores-casy-said-its-q2-earnings-call",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-09",
-     "via": "Nasdaq",
-     "publisher": "Fintel",
-     "title": "Casey's General Stores, Inc. Reports Second Quarter Diluted EPS of $5.95 and Updates Fiscal 2027 Outlook",
-     "url": "https://www.nasdaq.com/articles/caseys-general-stores-inc-reports-second-quarter-diluted-eps-595-and-updates-fiscal-2027",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-08",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Casey's (CASY) Reports Q2 Earnings: What Key Metrics Have to Say",
-     "url": "https://www.nasdaq.com/articles/caseys-casy-reports-q2-earnings-what-key-metrics-have-say",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-08",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Casey's General Stores (CASY) Q2 Earnings and Revenues Surpass Estimates",
-     "url": "https://www.nasdaq.com/articles/caseys-general-stores-casy-q2-earnings-and-revenues-surpass-estimates",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-08",
-     "via": "Nasdaq",
-     "publisher": "RTTNews",
-     "title": "Casey`s General Stores Inc. Announces Climb In Q2 Income",
-     "url": "https://www.nasdaq.com/articles/caseys-general-stores-inc-announces-climb-q2-income",
-     "paywall": false
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-11-10",
      "via": "SEC",
      "publisher": "SEC",
      "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-     "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/casy-20261208.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/mane-20261110.htm",
      "paywall": false
     },
     {
-     "date": "2026-12-03",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "What Analyst Projections for Key Metrics Reveal About Casey's (CASY) Q2 Earnings",
-     "url": "https://www.nasdaq.com/articles/what-analyst-projections-key-metrics-reveal-about-caseys-casy-q2-earnings",
+     "date": "2026-11-09",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · Reg FD 공시, 기타 중요사건, 재무제표·첨부",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/mane-20261109.htm",
      "paywall": false
+    }
+   ]
+  },
+  {
+   "ticker": "HEI.A",
+   "why": "earnings 2026-12-15",
+   "session": "2026-12-15",
+   "quarters": [
+    {
+     "end": "2026-07-31",
+     "revenue": 1413050000,
+     "profit": 355197000,
+     "margin": 25.1,
+     "yoy": {
+      "revenue": 23.1,
+      "profit": 34,
+      "netIncome": 32.8,
+      "priorEnd": "2025-07-31"
+     },
+     "label": "영업이익"
     },
     {
-     "date": "2026-12-03",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Kroger (KR) Q3 Earnings and Revenues Top Estimates",
-     "url": "https://www.nasdaq.com/articles/kroger-kr-q3-earnings-and-revenues-top-estimates",
+     "end": "2026-04-30",
+     "revenue": 1375713000,
+     "profit": 350437000,
+     "margin": 25.5,
+     "yoy": {
+      "revenue": 25.3,
+      "profit": 41.2,
+      "netIncome": 49.1,
+      "priorEnd": "2025-04-30"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-01-31",
+     "revenue": 1178582000,
+     "profit": 259899000,
+     "margin": 22.1,
+     "yoy": {
+      "revenue": 14.4,
+      "profit": 14.6,
+      "netIncome": 13.2,
+      "priorEnd": "2025-01-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-10-31",
+     "revenue": 1209411000,
+     "profit": 279022000,
+     "margin": 23.1,
+     "yoy": {
+      "revenue": 19.3,
+      "profit": 27.6,
+      "netIncome": 34.8,
+      "priorEnd": "2024-10-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-07-31",
+     "revenue": 1147591000,
+     "profit": 265019000,
+     "margin": 23.1,
+     "yoy": {
+      "revenue": 15.7,
+      "profit": 22.4,
+      "netIncome": 29.8,
+      "priorEnd": "2024-07-31"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-04-30",
+     "revenue": 1097820000,
+     "profit": 248152000,
+     "margin": 22.6,
+     "yoy": {
+      "revenue": 14.9,
+      "profit": 18.6,
+      "netIncome": 27.3,
+      "priorEnd": "2024-04-30"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "HEI-A",
+    "url": "https://finance.yahoo.com/quote/HEI-A/analysis/",
+    "fetchedAt": "2026-12-15",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2026-10-31",
+      "eps": null,
+      "epsLow": null,
+      "epsHigh": null,
+      "epsYearAgo": null,
+      "epsAnalysts": null,
+      "epsGrowth": null,
+      "epsCur": null,
+      "rev": 1432464180,
+      "revAnalysts": 21,
+      "revYearAgo": 1209411000,
+      "revGrowth": 18.4,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-01-31",
+      "eps": null,
+      "epsLow": null,
+      "epsHigh": null,
+      "epsYearAgo": null,
+      "epsAnalysts": null,
+      "epsGrowth": null,
+      "epsCur": null,
+      "rev": 1383147890,
+      "revAnalysts": 9,
+      "revYearAgo": 1178582000,
+      "revGrowth": 17.4,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-10-31",
+      "eps": null,
+      "epsLow": null,
+      "epsHigh": null,
+      "epsYearAgo": null,
+      "epsAnalysts": null,
+      "epsGrowth": null,
+      "epsCur": null,
+      "rev": 5407909880,
+      "revAnalysts": 24,
+      "revYearAgo": 4485044000,
+      "revGrowth": 20.6,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-10-31",
+      "eps": null,
+      "epsLow": null,
+      "epsHigh": null,
+      "epsYearAgo": null,
+      "epsAnalysts": null,
+      "epsGrowth": null,
+      "epsCur": null,
+      "rev": 6025730600,
+      "revAnalysts": 23,
+      "revYearAgo": 5407909880,
+      "revGrowth": 11.4,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2026-10-31",
+      "cur": null,
+      "now": null,
+      "d7": null,
+      "d30": null,
+      "d90": null,
+      "ago90": null,
+      "up7": null,
+      "up30": null,
+      "down7": null,
+      "down30": null
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-01-31",
+      "cur": null,
+      "now": null,
+      "d7": null,
+      "d30": null,
+      "d90": null,
+      "ago90": null,
+      "up7": null,
+      "up30": null,
+      "down7": null,
+      "down30": null
+     },
+     {
+      "period": "0y",
+      "endDate": "2026-10-31",
+      "cur": null,
+      "now": null,
+      "d7": null,
+      "d30": null,
+      "d90": null,
+      "ago90": null,
+      "up7": null,
+      "up30": null,
+      "down7": null,
+      "down30": null
+     },
+     {
+      "period": "+1y",
+      "endDate": "2027-10-31",
+      "cur": null,
+      "now": null,
+      "d7": null,
+      "d30": null,
+      "d90": null,
+      "ago90": null,
+      "up7": null,
+      "up30": null,
+      "down7": null,
+      "down30": null
+     }
+    ],
+    "surprises": [],
+    "beats": 0,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 0,
+     "initiations": 0,
+     "ptRaised": 0,
+     "ptLowered": 0,
+     "total": 0,
+     "recent": []
+    },
+    "nextEarnings": {
+     "date": "2026-12-15",
+     "upcoming": true,
+     "estimated": false
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-15",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+     "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/hei-20261215.htm",
      "paywall": false
     }
    ]

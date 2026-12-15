@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T23:06:30.399Z",
- "session": "2026-12-14",
+ "updated": "2026-12-15T23:17:58.683Z",
+ "session": "2026-12-15",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 86.08000183105469,
-    "lastDate": "2026-12-14",
+    "last": 87.44999694824219,
+    "lastDate": "2026-12-15",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -63,10 +63,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 169.0800018310547,
-    "lastDate": "2026-12-14",
-    "retPct": 3.73,
-    "acctPct": 0.485
+    "last": 168.75,
+    "lastDate": "2026-12-15",
+    "retPct": 3.53,
+    "acctPct": 0.459
    },
    {
     "ticker": "NPK",
@@ -100,8 +100,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-09",
-    "last": 157.83999633789062,
-    "lastDate": "2026-12-14",
+    "last": 153.83999633789062,
+    "lastDate": "2026-12-15",
     "retPct": -3.63,
     "acctPct": -0.505
    },
@@ -136,10 +136,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 193.6199951171875,
-    "lastDate": "2026-12-14",
-    "retPct": 1.65,
-    "acctPct": 0.283
+    "last": 193.25999450683594,
+    "lastDate": "2026-12-15",
+    "retPct": 1.53,
+    "acctPct": 0.261
    },
    {
     "ticker": "EXPD",
@@ -150,15 +150,23 @@
     "adr": 3.097499584990626,
     "stop": 198.96,
     "hi": 209.3800048828125,
-    "left": 1,
-    "steps": [],
+    "left": 0.333333,
+    "steps": [
+     {
+      "date": "2026-12-15",
+      "why": "20일선 이탈 → 남은 것의 2/3 (촉매 있음)",
+      "frac": 0.6667,
+      "px": 199.35000610351562,
+      "retPct": -2.91
+     }
+    ],
     "s1": false,
     "s20": true,
-    "s50": false,
+    "s50": true,
     "open": true,
     "pending": {
      "frac": 0.6666666666666666,
-     "why": "20일선 이탈 → 남은 것의 2/3 (촉매 있음)"
+     "why": "50일선 이탈 → 남은 것의 2/3"
     },
     "catalyst": true,
     "mode": "adrClose",
@@ -167,10 +175,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 199.36000061035156,
-    "lastDate": "2026-12-14",
-    "retPct": -2.9,
-    "acctPct": -0.467
+    "last": 193.57000732421875,
+    "lastDate": "2026-12-15",
+    "retPct": -3.85,
+    "acctPct": -0.619
    },
    {
     "ticker": "SO",
@@ -193,9 +201,12 @@
     ],
     "s1": false,
     "s20": true,
-    "s50": false,
+    "s50": true,
     "open": true,
-    "pending": null,
+    "pending": {
+     "frac": 0.6666666666666666,
+     "why": "50일선 이탈 → 남은 것의 2/3"
+    },
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -203,10 +214,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 92.4000015258789,
-    "lastDate": "2026-12-14",
-    "retPct": -2.14,
-    "acctPct": -0.536
+    "last": 91.5,
+    "lastDate": "2026-12-15",
+    "retPct": -2.46,
+    "acctPct": -0.614
    },
    {
     "ticker": "PWR",
@@ -240,8 +251,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 589.1599731445312,
-    "lastDate": "2026-12-14",
+    "last": 581.3099975585938,
+    "lastDate": "2026-12-15",
     "retPct": -8.51,
     "acctPct": -0.783
    },
@@ -277,8 +288,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 227.33999633789062,
-    "lastDate": "2026-12-14",
+    "last": 231.75,
+    "lastDate": "2026-12-15",
     "retPct": -8.59,
     "acctPct": -0.653
    },
@@ -314,8 +325,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 574.489990234375,
-    "lastDate": "2026-12-14",
+    "last": 558.4099731445312,
+    "lastDate": "2026-12-15",
     "retPct": -3.52,
     "acctPct": -0.677
    },
@@ -351,8 +362,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-11",
-    "last": 217.63999938964844,
-    "lastDate": "2026-12-14",
+    "last": 214.5800018310547,
+    "lastDate": "2026-12-15",
     "retPct": -4.67,
     "acctPct": -0.687
    },
@@ -388,8 +399,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 647.1500244140625,
-    "lastDate": "2026-12-14",
+    "last": 641.4299926757812,
+    "lastDate": "2026-12-15",
     "retPct": -3.74,
     "acctPct": -0.613
    },
@@ -425,8 +436,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 100.13999938964844,
-    "lastDate": "2026-12-14",
+    "last": 96.52999877929688,
+    "lastDate": "2026-12-15",
     "retPct": -6.02,
     "acctPct": -0.614
    },
@@ -462,8 +473,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-11",
-    "last": 181.1300048828125,
-    "lastDate": "2026-12-14",
+    "last": 176.55999755859375,
+    "lastDate": "2026-12-15",
     "retPct": -5.77,
     "acctPct": -1.113
    },
@@ -500,8 +511,8 @@
     "star": true,
     "riskPct": 0.5,
     "exitDate": "2026-12-10",
-    "last": 80.69999694824219,
-    "lastDate": "2026-12-14",
+    "last": 79.08000183105469,
+    "lastDate": "2026-12-15",
     "retPct": -6.72,
     "acctPct": -0.807
    },
@@ -538,8 +549,8 @@
     "star": true,
     "riskPct": 0.5,
     "exitDate": "2026-12-14",
-    "last": 239,
-    "lastDate": "2026-12-14",
+    "last": 238.41000366210938,
+    "lastDate": "2026-12-15",
     "retPct": -5.34,
     "acctPct": -0.758
    },
@@ -566,10 +577,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 125.79000091552734,
-    "lastDate": "2026-12-14",
-    "retPct": 1.44,
-    "acctPct": 0.193
+    "last": 120.52999877929688,
+    "lastDate": "2026-12-15",
+    "retPct": -2.8,
+    "acctPct": -0.375
    },
    {
     "ticker": "SLAB",
@@ -579,14 +590,17 @@
     "weightPct": 25,
     "adr": 0.5034218717734851,
     "stop": 223.91,
-    "hi": 225.52000427246094,
+    "hi": 225.77999877929688,
     "left": 1,
     "steps": [],
-    "s1": false,
+    "s1": true,
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": null,
+    "pending": {
+     "frac": 0.3333333333333333,
+     "why": "신고가 · 상단 아래 마감 → 1/3"
+    },
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -594,10 +608,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 224.86000061035156,
-    "lastDate": "2026-12-14",
-    "retPct": -0.08,
-    "acctPct": -0.02
+    "last": 225.42999267578125,
+    "lastDate": "2026-12-15",
+    "retPct": 0.17,
+    "acctPct": 0.043
    },
    {
     "ticker": "IRTC",
@@ -623,10 +637,10 @@
     ],
     "star": true,
     "riskPct": 2,
-    "last": 112.43000030517578,
-    "lastDate": "2026-12-14",
-    "retPct": -1.64,
-    "acctPct": -0.409
+    "last": 113.9000015258789,
+    "lastDate": "2026-12-15",
+    "retPct": -0.35,
+    "acctPct": -0.087
    },
    {
     "ticker": "SPHR",
@@ -643,7 +657,10 @@
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": null,
+    "pending": {
+     "frac": 1,
+     "why": "손절(ADR 종가)"
+    },
     "catalyst": false,
     "mode": "adrClose",
     "agent": [
@@ -651,10 +668,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 144.9499969482422,
-    "lastDate": "2026-12-14",
-    "retPct": -4.17,
-    "acctPct": -1.043
+    "last": 142.88999938964844,
+    "lastDate": "2026-12-15",
+    "retPct": -5.53,
+    "acctPct": -1.383
    },
    {
     "ticker": "MLAB",
@@ -665,16 +682,21 @@
     "adr": 3.9979492238674608,
     "stop": 145.07,
     "hi": 155.11000061035156,
-    "left": 1,
-    "steps": [],
+    "left": 0.666667,
+    "steps": [
+     {
+      "date": "2026-12-15",
+      "why": "신고가 · 상단 아래 마감 → 1/3",
+      "frac": 0.3333,
+      "px": 151.8300018310547,
+      "retPct": 0.48
+     }
+    ],
     "s1": true,
     "s20": false,
     "s50": false,
     "open": true,
-    "pending": {
-     "frac": 0.3333333333333333,
-     "why": "신고가 · 상단 아래 마감 → 1/3"
-    },
+    "pending": null,
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
@@ -682,19 +704,19 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 150.52000427246094,
-    "lastDate": "2026-12-14",
-    "retPct": -0.39,
-    "acctPct": -0.098
+    "last": 145.9499969482422,
+    "lastDate": "2026-12-15",
+    "retPct": -2.12,
+    "acctPct": -0.529
    },
    {
     "ticker": "SHOP",
     "signal": "2026-12-11",
     "entryDate": "2026-12-14",
-    "entry": 161.01,
+    "entry": 161.25,
     "weightPct": 25,
     "adr": 5.665971460476109,
-    "stop": 151.89,
+    "stop": 152.11,
     "hi": 180.8800048828125,
     "left": 1,
     "steps": [],
@@ -710,19 +732,19 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 164.22999572753906,
-    "lastDate": "2026-12-14",
-    "retPct": 2,
-    "acctPct": 0.5
+    "last": 168.52000427246094,
+    "lastDate": "2026-12-15",
+    "retPct": 4.51,
+    "acctPct": 1.127
    },
    {
     "ticker": "ESLT",
     "signal": "2026-12-11",
     "entryDate": "2026-12-14",
-    "entry": 813.72,
+    "entry": 813.03,
     "weightPct": 25,
     "adr": 2.564344486067801,
-    "stop": 792.85,
+    "stop": 792.18,
     "hi": 1016.0599975585938,
     "left": 1,
     "steps": [],
@@ -738,10 +760,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 800.3900146484375,
-    "lastDate": "2026-12-14",
-    "retPct": -1.64,
-    "acctPct": -0.41
+    "last": 818.0700073242188,
+    "lastDate": "2026-12-15",
+    "retPct": 0.62,
+    "acctPct": 0.155
    }
   ],
   "skipped": [
@@ -832,7 +854,7 @@
    "open": 11,
    "closed": 11,
    "win": 0,
-   "acctPct": -8.86,
+   "acctPct": -8.9,
    "stopRate": 100
   },
   "rs": {
@@ -840,7 +862,7 @@
    "open": 2,
    "closed": 2,
    "win": 0,
-   "acctPct": -3.02,
+   "acctPct": -3.03,
    "stopRate": 100
   },
   "cat": {
@@ -848,7 +870,7 @@
    "open": 10,
    "closed": 11,
    "win": 0,
-   "acctPct": -7.82,
+   "acctPct": -7.52,
    "stopRate": 100
   },
   "star": {
@@ -856,26 +878,26 @@
    "open": 1,
    "closed": 2,
    "win": 0,
-   "acctPct": -1.97,
+   "acctPct": -1.65,
    "stopRate": 100
   },
-  "openRisk": 5.37
+  "openRisk": 5.24
  },
  "cmp": {
   "adrIntraday": {
    "n": 22,
-   "open": 9,
-   "closed": 13,
+   "open": 8,
+   "closed": 14,
    "win": 0,
-   "acctPct": -7.01,
+   "acctPct": -6.56,
    "stopRate": 100
   },
   "lod": {
-   "n": 18,
-   "open": 8,
-   "closed": 10,
+   "n": 21,
+   "open": 10,
+   "closed": 11,
    "win": 0,
-   "acctPct": -7.39,
+   "acctPct": -8.28,
    "stopRate": 100
   }
  },
@@ -884,7 +906,7 @@
   "open": 5,
   "closed": 1,
   "win": 0,
-  "acctPct": -0.86,
+  "acctPct": -0.74,
   "stopRate": 100
  }
 }
