@@ -250,6 +250,31 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "HAE",
+   "session": "2026-12-16",
+   "star": true,
+   "agent": [
+    "rs",
+    "cat"
+   ]
+  },
+  {
+   "ticker": "TXG",
+   "session": "2026-12-16",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "ORKA",
+   "session": "2026-12-16",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "session": "2026-12-15",
+ "session": "2026-12-16",
  "regime": {
   "green": false,
-  "ma10": 647.19,
-  "ma20": 647.2,
-  "ko": "🔴 10일선이 20일선 아래 0일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ma10": 644.46,
+  "ma20": 646.3,
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "verdict": "red"
  },
  "rule": {
@@ -18,5 +18,358 @@
   "riskRed": 0.5,
   "riskSum": 6
  },
- "candidates": []
+ "candidates": [
+  {
+   "codeRank": 1,
+   "ticker": "HAE",
+   "tier": "★ RS 2% + S/A",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "rsTop": {
+    "m1": 10.4,
+    "m3": 5.7,
+    "m6": 1.8
+   },
+   "ret": {
+    "m1": 8.39,
+    "m3": 20.78,
+    "m6": 69.58
+   },
+   "base": {
+    "days": 29,
+    "weeks": 5.8,
+    "depthPct": 11.6,
+    "priorPct": 53.3,
+    "pivot": 132,
+    "pivotDate": "2026-11-05",
+    "breakDate": null
+   },
+   "volX": 1.36,
+   "bbw": "0.097→0.108",
+   "checklist": "5/9",
+   "grades": [
+    "S1"
+   ],
+   "gradeSummary": "회사가 올해 벌 돈 목표를 두 분기 연속 올렸다",
+   "minus": [
+    "증권가 예상(+8.2%)보다 높지만 차이가 크지는 않다",
+    "인수한 회사 덕을 뺀 성장은 10%로 전체보다 조금 높은 정도다"
+   ],
+   "plus": [
+    "두 분기 연속으로 전망을 올렸다",
+    "100원 팔아 남기는 돈도 더 늘린다고 했다",
+    "매출 증가율이 마이너스에서 +9%로 돌아섰다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 18.6,
+    "capped": false,
+    "stopPct": 2.7,
+    "realRiskPct": 0.5
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 77,
+     "d5": {
+      "n": 76,
+      "win": 49,
+      "med": -0.1,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 70,
+      "win": 54,
+      "med": 1.5,
+      "avg": 4
+     },
+     "d60": {
+      "n": 59,
+      "win": 59,
+      "med": 6.4,
+      "avg": 11
+     },
+     "rule": {
+      "n": 72,
+      "win": 38,
+      "med": -3.5,
+      "avg": 0.6
+     },
+     "stopRate": 34
+    },
+    "ticker": [
+     {
+      "d": "2025-11-06",
+      "rs2": true,
+      "r20": 23.62,
+      "r60": -3.4,
+      "rule": 21.71
+     },
+     {
+      "d": "2026-08-18",
+      "rs2": true,
+      "r20": 2.28,
+      "r60": 16.64,
+      "rule": -1.32
+     },
+     {
+      "d": "2026-10-08",
+      "rs2": true,
+      "r20": 0.1,
+      "r60": null,
+      "rule": -3.6
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-14 Insider Monkey: Plasmapheresis Market Leadership and Increased R&D Positions Haemonetics (HAE) for Long-Term Growth",
+    "2026-12-06 Simply Wall St.: Haemonetics (HAE) Stock May Be 17% Undervalued As Cash Flow Holds Up",
+    "2026-11-27 Zacks: Here's Why Haemonetics (HAE) is a Strong Momentum Stock",
+    "2026-11-18 RTTNews: Haemonetics Reports First European Use Of Newly CE-Marked VASCADE MVP XL; Stock Down",
+    "2026-11-09 Zacks: International Markets and Haemonetics (HAE): A Deep Dive for Investors",
+    "2026-11-07 MarketBeat: Haemonetics Q2 Earnings Call Highlights",
+    "2026-11-05 The Motley Fool: Haemonetics (HAE) Q2 2027 Earnings Call Transcript",
+    "2026-11-05 Zacks: Haemonetics Corporation (HAE) Hits Fresh High: Is There Still Room to Run?",
+    "2026-11-05 Zacks: Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
+    "2026-11-05 RTTNews: Haemonetics Reports Q2 Fiscal 2027 Results; Raises Full-Year Revenue And Organic Growth Outlook"
+   ]
+  },
+  {
+   "codeRank": 2,
+   "ticker": "TXG",
+   "tier": "RS 2%",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "rsTop": {
+    "m1": 1.5,
+    "m3": 63.3,
+    "m6": 0.6
+   },
+   "ret": {
+    "m1": 27.3,
+    "m3": -11.19,
+    "m6": 95.02
+   },
+   "base": {
+    "days": 35,
+    "weeks": 7,
+    "depthPct": 41.6,
+    "priorPct": 97.8,
+    "pivot": 87.82,
+    "pivotDate": "2026-10-28",
+    "breakDate": null
+   },
+   "volX": 1.02,
+   "bbw": "0.187→0.266",
+   "checklist": "4/9",
+   "grades": [
+    "B1",
+    "D2"
+   ],
+   "gradeSummary": "새 장비 아테라를 팔기 시작하며 올해 매출 목표를 올렸다",
+   "minus": [
+    "매출이 1년 전과 거의 같다 (+1%)",
+    "아직 적자다",
+    "남는 돈이 늘어난 건 재고 손실이 줄어든 덕도 있다"
+   ],
+   "plus": [
+    "새 장비 아테라를 전 세계로 내보내기 시작했다",
+    "100원 팔아 남기는 돈이 1년 만에 8원 늘었다",
+    "올해 매출 목표를 올렸다"
+   ],
+   "nextEarnings": null,
+   "plan": null,
+   "watchOnly": true,
+   "odds": {
+    "sameRule": {
+     "n": 77,
+     "d5": {
+      "n": 76,
+      "win": 49,
+      "med": -0.1,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 70,
+      "win": 54,
+      "med": 1.5,
+      "avg": 4
+     },
+     "d60": {
+      "n": 59,
+      "win": 59,
+      "med": 6.4,
+      "avg": 11
+     },
+     "rule": {
+      "n": 72,
+      "win": 38,
+      "med": -3.5,
+      "avg": 0.6
+     },
+     "stopRate": 34
+    },
+    "ticker": [
+     {
+      "d": "2026-01-05",
+      "rs2": false,
+      "r20": 3.98,
+      "r60": 21.82,
+      "rule": 9.73
+     },
+     {
+      "d": "2026-02-26",
+      "rs2": false,
+      "r20": -9.73,
+      "r60": 14.09,
+      "rule": -12.09
+     },
+     {
+      "d": "2026-05-20",
+      "rs2": false,
+      "r20": 39.46,
+      "r60": 135.52,
+      "rule": 73.5
+     },
+     {
+      "d": "2026-08-07",
+      "rs2": true,
+      "r20": 26.37,
+      "r60": 25.78,
+      "rule": 33.37
+     },
+     {
+      "d": "2026-09-17",
+      "rs2": true,
+      "r20": -10.02,
+      "r60": null,
+      "rule": -2.38
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-16 TIKR: 10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+    "2026-12-16 MT Newswires: 10x Genomics, UC San Diego Team Up to Advance Cancer Diagnostics Research",
+    "2026-12-16 PR Newswire: 10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies Across Pancreatic, Kidney and Prostate Cancers",
+    "2026-12-15 GlobeNewswire: Spatial Genomics & Transcriptomics Market Forecast to Grow from $0.67 Billion (2026) to $1.23 Billion by 2031, Profiling 10x Genomics, Illumina, Bruker & 23 Other Key Players",
+    "2026-12-14 GlobeNewswire: Single-Cell Genome Sequencing Market Forecast to Grow from $1.5 Billion (2025) to $4.1 Billion by 2032, Profiling 10x Genomics, Illumina, BGI & 12 Other Key Players",
+    "2026-12-14 GlobeNewswire: Spatial Genomics and Transcriptomics Market Forecast to Grow from $176.5 Million (2025) to $367.5 Million by 2032, Profiling 10x Genomics, Illumina, NanoString & 7 Other Key Players",
+    "2026-12-14 Business Wire: CLISEQ and Weizmann Institute of Science Present Early Results Showing Potential of Single Cell Blood Test to Transform Hematological Disease Diagnostics",
+    "2026-11-28 The Motley Fool: 10x Genomics: 3 Key Takeaways for Long-Term Investors",
+    "2026-11-06 Zacks: TXG Q3 Earnings Call Highlights Atera Launch and Raised Outlook",
+    "2026-11-06 MarketBeat: What 10x Genomics (TXG) Said on Its Q3 Earnings Call"
+   ]
+  },
+  {
+   "codeRank": 3,
+   "ticker": "ORKA",
+   "tier": "RS 2%",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "rsTop": {
+    "m1": 1.7,
+    "m3": 2.7,
+    "m6": 7.4
+   },
+   "ret": {
+    "m1": 26.4,
+    "m3": 28.77,
+    "m6": 34.38
+   },
+   "base": null,
+   "volX": 4.88,
+   "bbw": "0.214→0.27",
+   "checklist": "2/9",
+   "grades": [
+    "B1"
+   ],
+   "gradeSummary": "건선 신약이 1년에 한 번만 맞아도 효과가 유지됐다",
+   "minus": [
+    "주식을 새로 찍어 기존 주주 몫이 줄어든다",
+    "아직 파는 약이 없어 매출이 없다",
+    "시험에 참여한 환자가 84명으로 적다"
+   ],
+   "plus": [
+    "1년에 한 번 맞는 약으로 갈 길이 열렸다",
+    "52주 동안 심한 부작용이 보고되지 않았다",
+    "2027년 1분기에 마지막 단계 시험을 시작한다"
+   ],
+   "nextEarnings": null,
+   "plan": null,
+   "watchOnly": true,
+   "odds": {
+    "sameRule": {
+     "n": 77,
+     "d5": {
+      "n": 76,
+      "win": 49,
+      "med": -0.1,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 70,
+      "win": 54,
+      "med": 1.5,
+      "avg": 4
+     },
+     "d60": {
+      "n": 59,
+      "win": 59,
+      "med": 6.4,
+      "avg": 11
+     },
+     "rule": {
+      "n": 72,
+      "win": 38,
+      "med": -3.5,
+      "avg": 0.6
+     },
+     "stopRate": 34
+    },
+    "ticker": [
+     {
+      "d": "2025-09-22",
+      "rs2": false,
+      "r20": 58.98,
+      "r60": 64.9,
+      "rule": -9.01
+     },
+     {
+      "d": "2026-03-13",
+      "rs2": true,
+      "r20": 62.37,
+      "r60": 55.04,
+      "rule": 31.99
+     },
+     {
+      "d": "2026-07-30",
+      "rs2": true,
+      "r20": -7.74,
+      "r60": -8.57,
+      "rule": 0.36
+     },
+     {
+      "d": "2026-10-26",
+      "rs2": false,
+      "r20": 17.54,
+      "r60": null,
+      "rule": 8.19
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-16 RTTNews: Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+    "2026-12-16 MT Newswires: Top Midday Gainers",
+    "2026-12-16 TIKR: Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
+    "2026-12-16 MT Newswires: Oruka Therapeutics Insider Sold Shares Worth $952,109, According to a Recent SEC Filing",
+    "2026-12-16 MT Newswires: Oruka Therapeutics Prices $800 Million Common Stock Offering",
+    "2026-12-16 GlobeNewswire: Oruka Therapeutics Announces Pricing of Upsized $800 Million Underwritten Public Offering",
+    "2026-12-15 RTTNews: Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+    "2026-12-15 TIKR: AbbVie’s Skyrizi Is Dosed Quarterly. Oruka’s Once-a-Year Data Is “A New Treatment Paradigm”",
+    "2026-12-14 RTTNews: Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+    "2026-12-14 Simply Wall St.: Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock"
+   ]
+  }
+ ]
 }

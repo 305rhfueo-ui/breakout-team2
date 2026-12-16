@@ -77,6 +77,19 @@
     "stopPct": 2.6,
     "realRiskPct": 0.64
    }
+  },
+  {
+   "session": "2026-12-16",
+   "ticker": "HAE",
+   "codeRank": 1,
+   "changed": false,
+   "plan": {
+    "riskPct": 0.5,
+    "weightPct": 18.6,
+    "capped": false,
+    "stopPct": 2.7,
+    "realRiskPct": 0.5
+   }
   }
  ]
 }
