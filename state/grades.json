@@ -4011,5 +4011,494 @@
     ]
    }
   ]
+ },
+ "SYRE": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [],
+  "summary": "새 임상 결과는 없고 현금이 넉넉해졌다는 소식뿐이다",
+  "evidence": [
+   {
+    "claim": "11월 3일 분기 발표에서 10월 증자까지 넣으면 현금 14.7억 달러로 2029년 하반기까지 쓸 수 있다고 했다. 분기 손실은 주당 0.94달러다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000132/spyre-20260930xexx991pd.htm",
+    "date": "2026-11-03",
+    "linkOk": true
+   },
+   {
+    "claim": "최근 증자로 8.1억 달러를 모아 쓸 돈이 늘었다. 류머티즘 쪽 약은 접고 장질환 조합 약에 집중하기로 했다.",
+    "url": "https://finance.yahoo.com/healthcare/articles/spyre-therapeutics-syre-flags-longer-131152429.html",
+    "date": "2026-12-05",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "약 개발비를 2029년 하반기까지 댈 현금이 있다"
+  ],
+  "minus": [
+   "파는 약이 없어 적자가 해마다 커진다",
+   "임원들이 12월 초에 주식을 여러 번 팔았다",
+   "증자로 주식 수가 늘어 기존 주주 몫이 줄었다"
+  ],
+  "next": [
+   "2027년 3분기 — 조합 약의 다음 임상 결과",
+   "2027-02-18 — 4분기 실적"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "염증성 장질환 같은 자가면역 질환을 치료하는 항체를 개발하는 신약 회사다. 아직 파는 약이 없어 매출이 없다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": []
+   }
+  ]
+ },
+ "MPWR": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1",
+   "D2"
+  ],
+  "summary": "AI 서버용 칩 매출이 1년 새 2.6배가 됐다",
+  "evidence": [
+   {
+    "claim": "10월 29일 분기 매출 12억 달러로 1년 전보다 63% 늘어 처음 10억 달러를 넘었다. 서버·데이터센터용이 165% 늘어 매출의 42%가 됐다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/mpwr-20260930xexx991.htm",
+    "date": "2026-10-29",
+    "linkOk": true
+   },
+   {
+    "claim": "12월 17일 7.7% 올랐지만 회사 발표는 없었다. 미국 칩의 중국 수출 규제가 풀릴 수 있다는 보도로 AI 서버 부품주가 같이 올랐다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-stocks-jump-175521045.html",
+    "date": "2026-12-17",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "서버용이 매출의 42%까지 커졌다",
+   "분기 매출이 처음 10억 달러를 넘었다",
+   "증권가 이익 예상이 한 달 새 17% 올랐다"
+  ],
+  "minus": [
+   "12월 17일 상승은 회사 재료가 아니라 업종이 같이 오른 것이다",
+   "자동차·저장장치용은 거의 안 늘었다"
+  ],
+  "next": [
+   "2027-02-04 — 4분기 실적에서 서버용이 더 늘었는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "전기를 칩이 쓸 수 있는 형태로 바꿔 주는 전력 관리 반도체를 설계해 판다. AI 서버·통신 장비·자동차에 들어간다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1",
+     "D2"
+    ]
+   }
+  ]
+ },
+ "KEYS": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1",
+   "A2"
+  ],
+  "summary": "AI 장비 시험 주문이 밀려 들어와 사상 최대 실적을 냈다",
+  "evidence": [
+   {
+    "claim": "11월 19일 발표한 분기 매출 19.9억 달러로 1년 전보다 40% 늘었고, 주당 이익은 1.91달러에서 3.61달러가 됐다. 주문은 53% 늘어 23.4억 달러다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/exhibit991-q426pressrelease.htm",
+    "date": "2026-11-19",
+    "linkOk": true
+   },
+   {
+    "claim": "주문이 매출보다 3.45억 달러 많다. AI 제품 공급이 모자라 밀린 주문이 2억~3억 달러 더 쌓였고, AI 수주는 1년 전의 2.5배다.",
+    "url": "https://finviz.com/news/425627/keysights-record-quarter-beats-forecasts-and-orders-keep-outrunning-supply-but-the-stock-still-trades-27-below-its-october-high",
+    "date": "2026-11-19",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "주문이 매출보다 많아 밀린 주문이 쌓이고 있다",
+   "통신 쪽 상업용 매출이 1년 새 73% 늘었다",
+   "증권가 이익 예상이 한 달 새 13% 올랐다"
+  ],
+  "minus": [
+   "공급이 모자라 들어온 주문을 다 못 채운다",
+   "골드만삭스가 12월 15일 목표가를 464달러에서 398달러로 내렸다"
+  ],
+  "next": [
+   "2027-02-23 — 다음 분기 실적에서 공급 부족이 풀렸는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "통신·반도체·자동차 회사가 제품이 제대로 작동하는지 시험할 때 쓰는 계측 장비와 소프트웨어를 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1",
+     "A2"
+    ]
+   }
+  ]
+ },
+ "SYNA": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "C"
+  ],
+  "summary": "온세미컨덕터가 주당 123달러 현금으로 인수하기로 했다",
+  "evidence": [
+   {
+    "claim": "10월 1일 온세미컨덕터가 주당 123달러 현금, 모두 57억 달러에 시냅틱스를 인수하기로 고쳐 합의했다. 2027년 중반 완료가 목표다.",
+    "url": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-synaptics-announce-revised-merger-agreement",
+    "date": "2026-10-01",
+    "linkOk": true
+   },
+   {
+    "claim": "12월 4일 공시에서 인수 때문에 임원 주식보상 받는 시점을 11월 30일·12월 2일로 앞당겼다고 밝혔다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm",
+    "date": "2026-12-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "인수 값이 주당 123달러 현금으로 정해져 있다"
+  ],
+  "minus": [
+   "123달러에 묶여 있어 더 오를 여지가 거의 없다",
+   "본업은 아직 영업적자다",
+   "규제 승인이 남아 있다"
+  ],
+  "next": [
+   "2027년 중반 — 인수 완료 예정 (정확한 날짜는 아직 없음)",
+   "규제 승인 통과 여부"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "스마트폰·노트북의 터치와 화면, 무선 연결에 쓰는 칩과 기기에 넣는 AI 칩을 설계해 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "C"
+    ]
+   }
+  ]
+ },
+ "ANET": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1",
+   "D2"
+  ],
+  "summary": "AI용 장비가 팔려 상장 뒤 가장 빠르게 매출이 늘었다",
+  "evidence": [
+   {
+    "claim": "11월 3일 분기 매출 36.6억 달러로 1년 전보다 58.5% 늘었다. 100원 팔아 44.9원이 영업이익으로 남았다. 다음 분기는 39억~40억 달러로 본다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+    "date": "2026-11-03",
+    "linkOk": true
+   },
+   {
+    "claim": "같이 내놓은 2027년 매출 목표 185억 달러는 증권가 예상 167.5억 달러보다 약 10% 높다. AI 장비 매출은 2배인 70억 달러로 본다.",
+    "url": "https://247wallst.com/investing/2026/11/04/arista-says-its-ai-business-will-double-to-7-billion/",
+    "date": "2026-11-04",
+    "linkOk": true
+   },
+   {
+    "claim": "12월 17일 4.5% 올랐지만 회사 발표는 없었다. 미국 칩의 중국 수출 규제 완화 보도로 AI 인프라주가 같이 올랐다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-stocks-climb-4-175532581.html",
+    "date": "2026-12-17",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "내년 매출 목표가 증권가 예상보다 10% 높다",
+   "AI 장비 매출을 1년 만에 2배로 보고 있다",
+   "100원 팔아 45원이 남을 만큼 이익률이 높다"
+  ],
+  "minus": [
+   "12월 17일 상승은 업종이 같이 오른 것이다",
+   "11월 4일 일부 증권사는 목표가를 내렸다"
+  ],
+  "next": [
+   "2027-02-09 — 4분기 실적과 2027년 목표 재확인"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "데이터센터에서 서버들을 잇는 고속 네트워크 장비와 그 운영 소프트웨어를 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1",
+     "D2"
+    ]
+   }
+  ]
+ },
+ "NTAP": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1"
+  ],
+  "summary": "AI 수요로 올해 벌 돈 목표를 크게 올렸다",
+  "evidence": [
+   {
+    "claim": "12월 1일 분기 매출 23.0억 달러로 1년 전보다 35% 늘어 사상 최대였다. 빠른 저장장치 매출은 14.8억 달러로 45% 늘었다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001002047/000119312526483686/ntap-ex99_1.htm",
+    "date": "2026-12-01",
+    "linkOk": true
+   },
+   {
+    "claim": "같은 발표에서 올해 매출 전망을 89.3억~91.8억 달러, 주당 이익을 11.10~11.40달러로 올렸다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-20261201.htm",
+    "date": "2026-12-01",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "매출·이익이 모두 사상 최대다",
+   "회사가 연간 전망을 올렸다",
+   "증권가 이익 예상이 한 달 새 13% 올랐다"
+  ],
+  "minus": [
+   "증권사 대부분이 아직 '중립' 의견을 유지한다",
+   "주가가 많이 오른 뒤라 기대가 이미 높다"
+  ],
+  "next": [
+   "2027-03-04 — 다음 분기 실적에서 올린 전망을 지키는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "기업이 쓰는 데이터 저장·관리 장비와 클라우드 저장 서비스를 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1"
+    ]
+   }
+  ]
+ },
+ "AVGO": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1"
+  ],
+  "summary": "AI 칩 매출이 1년 새 3.5배가 됐다",
+  "evidence": [
+   {
+    "claim": "12월 9일 분기 매출 354억 달러, 이 중 AI 반도체가 223억 달러로 1년 전보다 245% 늘었다. 다음 분기 매출은 387억 달러, AI 반도체는 260억 달러로 본다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "date": "2026-12-09",
+    "linkOk": true
+   },
+   {
+    "claim": "내년 AI 매출 목표를 1,150억 달러에서 1,250억 달러로 올렸다. 다만 100원 팔아 남는 돈은 73원에서 약 71원으로 줄어든다고 했다.",
+    "url": "https://finviz.com/news/432037/broadcom-beats-and-lifts-its-fy27-ai-target-to-125-billion-but-margin-erosion-and-ballooning-financing-exposure-complicate-the-story",
+    "date": "2026-12-09",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "AI 칩이 매출의 63%까지 커졌다",
+   "다음 분기 매출이 1년 전의 2배가 될 전망이다",
+   "내년 AI 매출 목표를 1,250억 달러로 올렸다"
+  ],
+  "minus": [
+   "맞춤 AI 칩 비중이 커지며 100원당 남는 돈이 줄어든다",
+   "큰 고객 다섯 곳에 매출이 쏠려 있다",
+   "발표 뒤 증권사 여럿이 목표가를 내렸다"
+  ],
+  "next": [
+   "2027-03-03 — 다음 분기 실적에서 이익률이 더 떨어지는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "통신·네트워크용 반도체와 큰 고객에 맞춘 AI 칩을 만들고, 기업용 소프트웨어도 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1"
+    ]
+   }
+  ]
+ },
+ "JBTM": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "B2"
+  ],
+  "summary": "매출은 제자리인데 이익률을 올리고 자사주를 더 사기로 했다",
+  "evidence": [
+   {
+    "claim": "11월 3일 분기 매출 9.94억 달러로 1% 줄었지만 이익률은 0.9%p 올랐다. 올해 주당 이익 전망을 8.10~8.40달러로 올리고, 자사주 매입 한도를 7억 달러로 늘렸다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433660/000162828026069128/a2026q3earningsexhibit9918k.htm",
+    "date": "2026-11-03",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "이익률이 좋아지고 연간 이익 전망을 올렸다",
+   "자사주 매입 한도를 5억 달러 늘렸다"
+  ],
+  "minus": [
+   "매출이 1년 전보다 줄었다",
+   "새로 받은 주문이 분기 매출보다 적다"
+  ],
+  "next": [
+   "2027-02-22 — 4분기 실적에서 매출이 다시 느는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "식품·음료 공장에 들어가는 가공·포장 장비와 부품·수리 서비스를 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "B2"
+    ]
+   }
+  ]
+ },
+ "FSS": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [],
+  "summary": "주문은 33% 늘었지만 납품이 밀려 매출 전망을 깎았다",
+  "evidence": [
+   {
+    "claim": "10월 29일 분기 매출 6.56억 달러로 18% 늘고 주문은 33% 늘었다. 연간 주당 이익 전망은 5.20~5.32달러로 올렸지만, 외부에서 받는 쓰레기차 납품이 늦어져 매출 전망 상단은 내렸다.",
+    "url": "https://finviz.com/news/411434/federal-signal-reports-record-third-quarter-results-including-18-net-sales-growth-19-operating-income-improvement-strong-cash-generation-and-33-increase-in-orders",
+    "date": "2026-10-29",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "새로 받은 주문이 1년 전보다 33% 늘었다",
+   "연간 이익 전망을 조금 올렸다"
+  ],
+  "minus": [
+   "외부 납품이 늦어져 매출 전망 상단을 내렸다",
+   "밀린 주문이 1년 전보다 줄었다"
+  ],
+  "next": [
+   "2027-02-24 — 4분기 실적에서 납품 지연이 풀렸는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "도로·하수관 청소차 같은 특수차량과 경광등·사이렌 같은 안전장비를 만든다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": []
+   }
+  ]
+ },
+ "GSAT": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "C"
+  ],
+  "summary": "아마존이 주당 90달러에 인수하기로 해 주가가 그 값에 묶였다",
+  "evidence": [
+   {
+    "claim": "4월 14일 아마존이 글로벌스타를 주당 90달러 현금 또는 아마존 주식 0.3210주로 인수하기로 합의했다. 완료 목표는 2027년이다.",
+    "url": "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network",
+    "date": "2026-04-14",
+    "linkOk": true
+   },
+   {
+    "claim": "11월 5일 분기 매출 7,090만 달러로 1년 전보다 4% 줄고 순손실 1,570만 달러였다. 인수가 진행 중이라 회사 전망 발표를 멈췄다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1366868/000136686826000045/gsat20260930-ex991.htm",
+    "date": "2026-11-05",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "인수 값이 주당 90달러로 정해져 있다"
+  ],
+  "minus": [
+   "90달러에 묶여 있어 더 오를 여지가 거의 없다",
+   "매출이 1년 전보다 줄었다",
+   "위성 배치 조건을 못 채우면 값이 최대 1.1억 달러 깎인다"
+  ],
+  "next": [
+   "2027년 — 인수 완료 예정 (정확한 날짜는 아직 없음)",
+   "규제 승인과 위성 배치 조건 충족 여부"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "저궤도 위성과 보유 주파수로 위성 통신과 사물인터넷 서비스를 한다. 아이폰 긴급 위성 문자가 이 회사 망을 쓴다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "C"
+    ]
+   }
+  ]
+ },
+ "CEG": {
+  "session": "2026-12-17",
+  "date": "2026-12-17",
+  "grades": [
+   "A1",
+   "D2"
+  ],
+  "summary": "구글·아마존과 20년 전력 계약을 맺고 올해 전망을 또 올렸다",
+  "evidence": [
+   {
+    "claim": "11월 9일 분기 조정 주당 이익 5.06달러로 1년 전 3.04달러보다 늘었다. 올해 전망을 12.50~12.80달러로 올렸다(올해 두 번째). 구글과 20년 계약으로 43억 달러를 들여 원전 11기에서 890MW를 더 만든다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+    "date": "2026-11-09",
+    "linkOk": true
+   },
+   {
+    "claim": "12월 17일 4.85% 올랐지만 회사 발표는 없었다. 미국 칩의 중국 수출 규제 완화 보도로 AI 전력주가 같이 올랐다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stocks-gain-4-175133998.html",
+    "date": "2026-12-17",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "구글·아마존과 20년짜리 전력 공급 계약을 맺었다",
+   "올해 이익 전망을 올해만 두 번 올렸다",
+   "에너지부가 최대 50억 달러 대출을 조건부로 승인했다"
+  ],
+  "minus": [
+   "12월 17일 상승은 업종이 같이 오른 것이다",
+   "4분기 이익 예상이 한 달 새 13% 내렸다",
+   "새 발전 용량은 2030년 이후에나 나온다"
+  ],
+  "next": [
+   "2027-02-24 — 4분기 실적과 2027년 전망"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "미국에서 원자력 발전을 가장 많이 하는 회사다. 발전소에서 만든 전기를 기업·가정에 판다.",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "grades": [
+     "A1",
+     "D2"
+    ]
+   }
+  ]
  }
 }

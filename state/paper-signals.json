@@ -275,6 +275,54 @@
    "agent": [
     "rs"
    ]
+  },
+  {
+   "ticker": "MPWR",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "KEYS",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "ANET",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "NTAP",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "CEG",
+   "session": "2026-12-17",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }
