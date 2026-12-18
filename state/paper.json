@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:16:42.695Z",
- "session": "2026-12-17",
+ "updated": "2026-12-18T23:24:38.339Z",
+ "session": "2026-12-18",
  "main": {
   "positions": [
    {
@@ -35,8 +35,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-11-23",
-    "last": 86.29000091552734,
-    "lastDate": "2026-12-17",
+    "last": 87.51000213623047,
+    "lastDate": "2026-12-18",
     "retPct": -0.71,
     "acctPct": -0.132
    },
@@ -71,10 +71,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 166.92999267578125,
-    "lastDate": "2026-12-17",
-    "retPct": 1.72,
-    "acctPct": 0.224
+    "last": 176.25,
+    "lastDate": "2026-12-18",
+    "retPct": 3.63,
+    "acctPct": 0.471
    },
    {
     "ticker": "NPK",
@@ -108,8 +108,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-09",
-    "last": 154.6199951171875,
-    "lastDate": "2026-12-17",
+    "last": 154.24000549316406,
+    "lastDate": "2026-12-18",
     "retPct": -3.63,
     "acctPct": -0.505
    },
@@ -144,10 +144,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 188.1199951171875,
-    "lastDate": "2026-12-17",
-    "retPct": -0.28,
-    "acctPct": -0.048
+    "last": 190.57000732421875,
+    "lastDate": "2026-12-18",
+    "retPct": 0.58,
+    "acctPct": 0.099
    },
    {
     "ticker": "EXPD",
@@ -187,10 +187,10 @@
     ],
     "star": false,
     "riskPct": 0.5,
-    "last": 199.3699951171875,
-    "lastDate": "2026-12-17",
+    "last": 199.4499969482422,
+    "lastDate": "2026-12-18",
     "retPct": -3.46,
-    "acctPct": -0.557
+    "acctPct": -0.556
    },
    {
     "ticker": "SO",
@@ -238,8 +238,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-17",
-    "last": 91.69999694824219,
-    "lastDate": "2026-12-17",
+    "last": 91.77999877929688,
+    "lastDate": "2026-12-18",
     "retPct": -2.66,
     "acctPct": -0.665
    },
@@ -275,8 +275,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 652.510009765625,
-    "lastDate": "2026-12-17",
+    "last": 658.010009765625,
+    "lastDate": "2026-12-18",
     "retPct": -8.51,
     "acctPct": -0.783
    },
@@ -312,8 +312,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 241.10000610351562,
-    "lastDate": "2026-12-17",
+    "last": 255.13999938964844,
+    "lastDate": "2026-12-18",
     "retPct": -8.59,
     "acctPct": -0.653
    },
@@ -349,8 +349,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 546.7100219726562,
-    "lastDate": "2026-12-17",
+    "last": 560.6699829101562,
+    "lastDate": "2026-12-18",
     "retPct": -3.52,
     "acctPct": -0.677
    },
@@ -386,8 +386,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-11",
-    "last": 222.63999938964844,
-    "lastDate": "2026-12-17",
+    "last": 224.83999633789062,
+    "lastDate": "2026-12-18",
     "retPct": -4.67,
     "acctPct": -0.687
    },
@@ -423,8 +423,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 658.510009765625,
-    "lastDate": "2026-12-17",
+    "last": 665.989990234375,
+    "lastDate": "2026-12-18",
     "retPct": -3.74,
     "acctPct": -0.613
    },
@@ -460,8 +460,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-08",
-    "last": 102.29000091552734,
-    "lastDate": "2026-12-17",
+    "last": 103.5,
+    "lastDate": "2026-12-18",
     "retPct": -6.02,
     "acctPct": -0.614
    },
@@ -497,8 +497,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-11",
-    "last": 175.11000061035156,
-    "lastDate": "2026-12-17",
+    "last": 175.5399932861328,
+    "lastDate": "2026-12-18",
     "retPct": -5.77,
     "acctPct": -1.113
    },
@@ -535,8 +535,8 @@
     "star": true,
     "riskPct": 0.5,
     "exitDate": "2026-12-10",
-    "last": 78.31999969482422,
-    "lastDate": "2026-12-17",
+    "last": 80.63999938964844,
+    "lastDate": "2026-12-18",
     "retPct": -6.72,
     "acctPct": -0.807
    },
@@ -573,8 +573,8 @@
     "star": true,
     "riskPct": 0.5,
     "exitDate": "2026-12-14",
-    "last": 238.7899932861328,
-    "lastDate": "2026-12-17",
+    "last": 243,
+    "lastDate": "2026-12-18",
     "retPct": -5.34,
     "acctPct": -0.758
    },
@@ -610,8 +610,8 @@
     "star": false,
     "riskPct": 0.5,
     "exitDate": "2026-12-17",
-    "last": 124.05000305175781,
-    "lastDate": "2026-12-17",
+    "last": 123.73999786376953,
+    "lastDate": "2026-12-18",
     "retPct": -3.49,
     "acctPct": -0.468
    },
@@ -646,10 +646,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 226,
-    "lastDate": "2026-12-17",
-    "retPct": 0.34,
-    "acctPct": 0.086
+    "last": 225.83999633789062,
+    "lastDate": "2026-12-18",
+    "retPct": 0.29,
+    "acctPct": 0.074
    },
    {
     "ticker": "IRTC",
@@ -675,10 +675,10 @@
     ],
     "star": true,
     "riskPct": 2,
-    "last": 114.43499755859375,
-    "lastDate": "2026-12-17",
-    "retPct": 0.12,
-    "acctPct": 0.03
+    "last": 117.73999786376953,
+    "lastDate": "2026-12-18",
+    "retPct": 3.01,
+    "acctPct": 0.752
    },
    {
     "ticker": "SPHR",
@@ -712,8 +712,8 @@
     "star": false,
     "riskPct": 2,
     "exitDate": "2026-12-16",
-    "last": 139.02999877929688,
-    "lastDate": "2026-12-17",
+    "last": 134.92999267578125,
+    "lastDate": "2026-12-18",
     "retPct": -2.98,
     "acctPct": -0.745
    },
@@ -725,7 +725,7 @@
     "weightPct": 25,
     "adr": 3.9979492238674608,
     "stop": 145.07,
-    "hi": 155.1999969482422,
+    "hi": 155.6999969482422,
     "left": 0.666667,
     "steps": [
      {
@@ -748,10 +748,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 154,
-    "lastDate": "2026-12-17",
-    "retPct": 1.43,
-    "acctPct": 0.358
+    "last": 152.30999755859375,
+    "lastDate": "2026-12-18",
+    "retPct": 0.69,
+    "acctPct": 0.172
    },
    {
     "ticker": "SHOP",
@@ -776,10 +776,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 166.6300048828125,
-    "lastDate": "2026-12-17",
-    "retPct": 3.34,
-    "acctPct": 0.834
+    "last": 165.7100067138672,
+    "lastDate": "2026-12-18",
+    "retPct": 2.77,
+    "acctPct": 0.691
    },
    {
     "ticker": "ESLT",
@@ -804,10 +804,10 @@
     ],
     "star": false,
     "riskPct": 2,
-    "last": 842.4500122070312,
-    "lastDate": "2026-12-17",
-    "retPct": 3.62,
-    "acctPct": 0.905
+    "last": 847.52001953125,
+    "lastDate": "2026-12-18",
+    "retPct": 4.24,
+    "acctPct": 1.061
    },
    {
     "ticker": "HAE",
@@ -817,7 +817,39 @@
     "weightPct": 18.5,
     "adr": 2.703783580116379,
     "stop": 129.63,
-    "hi": 134.4600067138672,
+    "hi": 134.94000244140625,
+    "left": 1,
+    "steps": [],
+    "s1": true,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": {
+     "frac": 0.3333333333333333,
+     "why": "신고가 · 상단 아래 마감 → 1/3"
+    },
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "rs",
+     "cat"
+    ],
+    "star": true,
+    "riskPct": 0.5,
+    "last": 133.0399932861328,
+    "lastDate": "2026-12-18",
+    "retPct": -0.14,
+    "acctPct": -0.026
+   },
+   {
+    "ticker": "MPWR",
+    "signal": "2026-12-17",
+    "entryDate": "2026-12-18",
+    "entry": 1511.2,
+    "weightPct": 7.9,
+    "adr": 6.312926635309288,
+    "stop": 1415.8,
+    "hi": 1714.0899658203125,
     "left": 1,
     "steps": [],
     "s1": false,
@@ -828,15 +860,126 @@
     "catalyst": true,
     "mode": "adrClose",
     "agent": [
-     "rs",
      "cat"
     ],
-    "star": true,
+    "star": false,
     "riskPct": 0.5,
-    "last": 133.6699981689453,
-    "lastDate": "2026-12-17",
-    "retPct": 0.33,
-    "acctPct": 0.061
+    "last": 1537.6700439453125,
+    "lastDate": "2026-12-18",
+    "retPct": 1.75,
+    "acctPct": 0.138
+   },
+   {
+    "ticker": "KEYS",
+    "signal": "2026-12-17",
+    "entryDate": "2026-12-18",
+    "entry": 326.36,
+    "weightPct": 12.5,
+    "adr": 3.9852940879171905,
+    "stop": 313.35,
+    "hi": 389.92999267578125,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 0.5,
+    "last": 332.7799987792969,
+    "lastDate": "2026-12-18",
+    "retPct": 1.97,
+    "acctPct": 0.246
+   },
+   {
+    "ticker": "ANET",
+    "signal": "2026-12-17",
+    "entryDate": "2026-12-18",
+    "entry": 217.41,
+    "weightPct": 8.9,
+    "adr": 5.6496875655455705,
+    "stop": 205.13,
+    "hi": 229.67999267578125,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 0.5,
+    "last": 226.1999969482422,
+    "lastDate": "2026-12-18",
+    "retPct": 4.04,
+    "acctPct": 0.36
+   },
+   {
+    "ticker": "NTAP",
+    "signal": "2026-12-17",
+    "entryDate": "2026-12-18",
+    "entry": 190.54,
+    "weightPct": 9.5,
+    "adr": 5.271825096697897,
+    "stop": 180.5,
+    "hi": 240.8699951171875,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 0.5,
+    "last": 198.07000732421875,
+    "lastDate": "2026-12-18",
+    "retPct": 3.95,
+    "acctPct": 0.375
+   },
+   {
+    "ticker": "AVGO",
+    "signal": "2026-12-17",
+    "entryDate": "2026-12-18",
+    "entry": 385.4,
+    "weightPct": 9.6,
+    "adr": 5.217896297540438,
+    "stop": 365.29,
+    "hi": 495,
+    "left": 1,
+    "steps": [],
+    "s1": false,
+    "s20": false,
+    "s50": false,
+    "open": true,
+    "pending": null,
+    "catalyst": true,
+    "mode": "adrClose",
+    "agent": [
+     "cat"
+    ],
+    "star": false,
+    "riskPct": 0.5,
+    "last": 391.04998779296875,
+    "lastDate": "2026-12-18",
+    "retPct": 1.47,
+    "acctPct": 0.141
    }
   ],
   "skipped": [
@@ -940,66 +1083,21 @@
     "why": "시장 빨간불 · 관망"
    },
    {
-    "ticker": "MPWR",
-    "session": "2026-12-17",
-    "star": false,
-    "agent": [
-     "cat"
-    ],
-    "why": "매수 대기 (다음 장 시가)"
-   },
-   {
-    "ticker": "KEYS",
-    "session": "2026-12-17",
-    "star": false,
-    "agent": [
-     "cat"
-    ],
-    "why": "매수 대기 (다음 장 시가)"
-   },
-   {
-    "ticker": "ANET",
-    "session": "2026-12-17",
-    "star": false,
-    "agent": [
-     "cat"
-    ],
-    "why": "매수 대기 (다음 장 시가)"
-   },
-   {
-    "ticker": "NTAP",
-    "session": "2026-12-17",
-    "star": false,
-    "agent": [
-     "cat"
-    ],
-    "why": "매수 대기 (다음 장 시가)"
-   },
-   {
-    "ticker": "AVGO",
-    "session": "2026-12-17",
-    "star": false,
-    "agent": [
-     "cat"
-    ],
-    "why": "매수 대기 (다음 장 시가)"
-   },
-   {
     "ticker": "CEG",
     "session": "2026-12-17",
     "star": false,
     "agent": [
      "cat"
     ],
-    "why": "매수 대기 (다음 장 시가)"
+    "why": "자리 없음 (위험 합계 5.61%)"
    }
   ],
   "total": {
-   "n": 23,
-   "open": 9,
+   "n": 28,
+   "open": 14,
    "closed": 14,
    "win": 0,
-   "acctPct": -7.33,
+   "acctPct": -5.22,
    "stopRate": 93
   },
   "rs": {
@@ -1007,15 +1105,15 @@
    "open": 2,
    "closed": 3,
    "win": 0,
-   "acctPct": -2.22,
+   "acctPct": -1.58,
    "stopRate": 100
   },
   "cat": {
-   "n": 22,
-   "open": 9,
+   "n": 27,
+   "open": 14,
    "closed": 13,
    "win": 0,
-   "acctPct": -6.58,
+   "acctPct": -4.48,
    "stopRate": 92
   },
   "star": {
@@ -1023,18 +1121,18 @@
    "open": 2,
    "closed": 2,
    "win": 0,
-   "acctPct": -1.47,
+   "acctPct": -0.84,
    "stopRate": 100
   },
-  "openRisk": 3.61
+  "openRisk": 5.61
  },
  "cmp": {
   "adrIntraday": {
-   "n": 23,
-   "open": 7,
+   "n": 29,
+   "open": 13,
    "closed": 16,
    "win": 0,
-   "acctPct": -6.85,
+   "acctPct": -5.18,
    "stopRate": 100
   },
   "lod": {
@@ -1042,16 +1140,16 @@
    "open": 10,
    "closed": 12,
    "win": 0,
-   "acctPct": -7.35,
+   "acctPct": -6.35,
    "stopRate": 100
   }
  },
  "chief": {
-  "n": 7,
-  "open": 4,
+  "n": 8,
+  "open": 5,
   "closed": 3,
   "win": 0,
-  "acctPct": 0.52,
+  "acctPct": 0.4,
   "stopRate": 67
  }
 }
