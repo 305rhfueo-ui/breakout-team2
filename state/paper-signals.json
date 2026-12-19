@@ -323,6 +323,22 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "TLN",
+   "session": "2026-12-18",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "RBRK",
+   "session": "2026-12-18",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }

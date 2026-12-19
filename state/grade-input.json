@@ -500,6 +500,19 @@
    },
    "quarters": [
     {
+     "end": "2026-10-31",
+     "revenue": 461514000,
+     "profit": -58409000,
+     "margin": -12.7,
+     "yoy": {
+      "revenue": 31.8,
+      "profit": 22.6,
+      "netIncome": 23.7,
+      "priorEnd": "2025-10-31"
+     },
+     "label": "영업이익"
+    },
+    {
      "end": "2026-07-31",
      "revenue": 427260000,
      "profit": -71902000,
@@ -561,19 +574,6 @@
       "profit": 43.9,
       "netIncome": 45.8,
       "priorEnd": "2024-07-31"
-     },
-     "label": "영업이익"
-    },
-    {
-     "end": "2025-04-30",
-     "revenue": 278481000,
-     "profit": -93091000,
-     "margin": -33.4,
-     "yoy": {
-      "revenue": 48.7,
-      "profit": 87.2,
-      "netIncome": 86.1,
-      "priorEnd": "2024-04-30"
      },
      "label": "영업이익"
     }
@@ -1933,22 +1933,6 @@
      "title": "Prediction: This Glorious Growth Stock Is Going to Soar in 2027",
      "url": "https://www.nasdaq.com/articles/prediction-glorious-growth-stock-going-soar-2027",
      "paywall": false
-    },
-    {
-     "date": "2026-11-03",
-     "via": "CNBC",
-     "publisher": "CNBC",
-     "title": "Stocks making the biggest moves after hours: Arista Networks, AMD, Super Micro",
-     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-after-hours-anet-amd-smci-swks.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-11-03",
-     "via": "SEC",
-     "publisher": "SEC",
-     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/duol-20261103.htm",
-     "paywall": false
     }
    ]
   },
@@ -2429,14 +2413,6 @@
      "publisher": "Zacks",
      "title": "ANI Pharmaceuticals (ANIP) Surpasses Q3 Earnings and Revenue Estimates",
      "url": "https://www.nasdaq.com/articles/ani-pharmaceuticals-anip-surpasses-q3-earnings-and-revenue-estimates",
-     "paywall": false
-    },
-    {
-     "date": "2026-11-03",
-     "via": "Nasdaq",
-     "publisher": "Zacks",
-     "title": "Beam Therapeutics Inc. (BEAM) Reports Q3 Loss, Misses Revenue Estimates",
-     "url": "https://www.nasdaq.com/articles/beam-therapeutics-inc-beam-reports-q3-loss-misses-revenue-estimates",
      "paywall": false
     }
    ]
@@ -3522,14 +3498,6 @@
      "publisher": "Barchart",
      "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/american-tower-believes-spacex-ai-230239620.html",
-     "paywall": false
-    },
-    {
-     "date": "2026-11-03",
-     "via": "SEC",
-     "publisher": "SEC",
-     "title": "SEC 8-K · 주주총회 표결, 재무제표·첨부",
-     "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540426000057/sats-20261030x8k.htm",
      "paywall": false
     }
    ]

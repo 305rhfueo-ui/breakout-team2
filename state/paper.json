@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:24:38.339Z",
+ "updated": "2026-12-19T22:40:00.135Z",
  "session": "2026-12-18",
  "main": {
   "positions": [
@@ -929,10 +929,10 @@
     "ticker": "NTAP",
     "signal": "2026-12-17",
     "entryDate": "2026-12-18",
-    "entry": 190.54,
+    "entry": 190.74,
     "weightPct": 9.5,
     "adr": 5.271825096697897,
-    "stop": 180.5,
+    "stop": 180.68,
     "hi": 240.8699951171875,
     "left": 1,
     "steps": [],
@@ -950,17 +950,17 @@
     "riskPct": 0.5,
     "last": 198.07000732421875,
     "lastDate": "2026-12-18",
-    "retPct": 3.95,
-    "acctPct": 0.375
+    "retPct": 3.84,
+    "acctPct": 0.365
    },
    {
     "ticker": "AVGO",
     "signal": "2026-12-17",
     "entryDate": "2026-12-18",
-    "entry": 385.4,
+    "entry": 385.59,
     "weightPct": 9.6,
     "adr": 5.217896297540438,
-    "stop": 365.29,
+    "stop": 365.47,
     "hi": 495,
     "left": 1,
     "steps": [],
@@ -978,8 +978,8 @@
     "riskPct": 0.5,
     "last": 391.04998779296875,
     "lastDate": "2026-12-18",
-    "retPct": 1.47,
-    "acctPct": 0.141
+    "retPct": 1.42,
+    "acctPct": 0.136
    }
   ],
   "skipped": [
@@ -1090,6 +1090,24 @@
      "cat"
     ],
     "why": "자리 없음 (위험 합계 5.61%)"
+   },
+   {
+    "ticker": "TLN",
+    "session": "2026-12-18",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
+   },
+   {
+    "ticker": "RBRK",
+    "session": "2026-12-18",
+    "star": false,
+    "agent": [
+     "cat"
+    ],
+    "why": "매수 대기 (다음 장 시가)"
    }
   ],
   "total": {
@@ -1097,7 +1115,7 @@
    "open": 14,
    "closed": 14,
    "win": 0,
-   "acctPct": -5.22,
+   "acctPct": -5.24,
    "stopRate": 93
   },
   "rs": {
@@ -1113,7 +1131,7 @@
    "open": 14,
    "closed": 13,
    "win": 0,
-   "acctPct": -4.48,
+   "acctPct": -4.49,
    "stopRate": 92
   },
   "star": {
@@ -1132,7 +1150,7 @@
    "open": 13,
    "closed": 16,
    "win": 0,
-   "acctPct": -5.18,
+   "acctPct": -5.2,
    "stopRate": 100
   },
   "lod": {

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T23:19:57.041Z",
- "label": "2026-12-18",
+ "updated": "2026-12-19T22:29:11.312Z",
+ "label": "2026-12-19",
  "session": "2026-12-18",
  "regime": {
   "green": false,
@@ -156,7 +156,7 @@
       "item": "거래량 배수 2배 이상 (그날 ÷ 직전 20거래일 평균)",
       "status": "ok",
       "icon": "✅",
-      "detail": "2026-12-18 돌파봉 2.68배"
+      "detail": "2026-12-18 돌파봉 2.69배"
      }
     ]
    },
@@ -189,7 +189,7 @@
     "FTNT",
     "AKAM"
    ],
-   "volX": 1.93,
+   "volX": 1.96,
    "bbwPrev": 0.242,
    "bbw": 0.29,
    "rows": [
@@ -227,7 +227,7 @@
      "no": "6",
      "item": "거래량 50일 평균 위",
      "ok": true,
-     "detail": "1.93배"
+     "detail": "1.96배"
     }
    ],
    "base": {
@@ -470,7 +470,7 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "price": 176.68,
-   "adr": 5.76,
+   "adr": 5.79,
    "ret": {
     "m1": 18.28,
     "m3": 19.58,
@@ -556,7 +556,7 @@
       "item": "ADR 4% 이상",
       "status": "ok",
       "icon": "✅",
-      "detail": "ADR 5.76%"
+      "detail": "ADR 5.79%"
      },
      {
       "no": "2-3",
@@ -624,7 +624,7 @@
    "sector": "Healthcare",
    "industry": "Diagnostics & Research",
    "price": 130.38,
-   "adr": 7.86,
+   "adr": 7.88,
    "ret": {
     "m1": 16.81,
     "m3": -29.15,
@@ -705,7 +705,7 @@
       "item": "ADR 4% 이상",
       "status": "ok",
       "icon": "✅",
-      "detail": "ADR 7.86%"
+      "detail": "ADR 7.88%"
      },
      {
       "no": "2-3",

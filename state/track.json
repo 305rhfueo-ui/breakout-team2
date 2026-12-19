@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:19:57.039Z",
+ "updated": "2026-12-19T22:29:11.310Z",
  "items": [
   {
    "ticker": "LNTH",
@@ -917,7 +917,7 @@
    "close": 166.93,
    "rs2": false,
    "status": "active",
-   "days": 1,
+   "days": 2,
    "volUpDays": 2,
    "retPct": 0.1,
    "above50": true,
@@ -1163,7 +1163,9 @@
    "above50": true,
    "above150": true,
    "lastSession": "2026-12-18",
-   "grades": []
+   "grades": [
+    "S1"
+   ]
   },
   {
    "ticker": "RBRK",
@@ -1178,7 +1180,7 @@
    "above150": true,
    "lastSession": "2026-12-18",
    "grades": [
-    "D2"
+    "S1"
    ]
   },
   {
@@ -1193,7 +1195,9 @@
    "above50": true,
    "above150": true,
    "lastSession": "2026-12-18",
-   "grades": []
+   "grades": [
+    "D1"
+   ]
   },
   {
    "ticker": "DUOL",
@@ -1207,7 +1211,9 @@
    "above50": true,
    "above150": true,
    "lastSession": "2026-12-18",
-   "grades": []
+   "grades": [
+    "D1"
+   ]
   },
   {
    "ticker": "TWST",
@@ -1221,7 +1227,9 @@
    "above50": true,
    "above150": true,
    "lastSession": "2026-12-18",
-   "grades": []
+   "grades": [
+    "C"
+   ]
   },
   {
    "ticker": "CHEF",
@@ -1263,7 +1271,10 @@
    "above50": true,
    "above150": true,
    "lastSession": "2026-12-18",
-   "grades": []
+   "grades": [
+    "B2",
+    "D1"
+   ]
   },
   {
    "ticker": "SAIC",
@@ -1818,7 +1829,7 @@
    "above150": true,
    "lastSession": "2026-12-07",
    "grades": [
-    "D2"
+    "S1"
    ],
    "endReason": "50일선 아래 마감",
    "endSession": "2026-12-07"
