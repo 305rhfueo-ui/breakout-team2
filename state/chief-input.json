@@ -71,27 +71,27 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3619,
+     "n": 3655,
      "d5": {
-      "n": 3602,
+      "n": 3627,
       "win": 53,
       "med": 0.4,
       "avg": 0.6
      },
      "d20": {
-      "n": 3515,
-      "win": 54,
+      "n": 3544,
+      "win": 53,
       "med": 0.8,
-      "avg": 1.6
+      "avg": 1.5
      },
      "d60": {
-      "n": 2982,
+      "n": 3038,
       "win": 58,
-      "med": 3.1,
-      "avg": 6.1
+      "med": 3,
+      "avg": 6
      },
      "rule": {
-      "n": 3563,
+      "n": 3611,
       "win": 36,
       "med": -1.9,
       "avg": 0.6
@@ -195,27 +195,27 @@
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3619,
+     "n": 3655,
      "d5": {
-      "n": 3602,
+      "n": 3627,
       "win": 53,
       "med": 0.4,
       "avg": 0.6
      },
      "d20": {
-      "n": 3515,
-      "win": 54,
+      "n": 3544,
+      "win": 53,
       "med": 0.8,
-      "avg": 1.6
+      "avg": 1.5
      },
      "d60": {
-      "n": 2982,
+      "n": 3038,
       "win": 58,
-      "med": 3.1,
-      "avg": 6.1
+      "med": 3,
+      "avg": 6
      },
      "rule": {
-      "n": 3563,
+      "n": 3611,
       "win": 36,
       "med": -1.9,
       "avg": 0.6
@@ -247,13 +247,13 @@
     ]
    },
    "headlines": [
+    "2026-12-20 Simply Wall St.: Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+    "2026-12-20 Simply Wall St.: Rubrik (RBRK) Stock May Be Near Fair Value As Cybersecurity Demand Lifts",
+    "2026-12-19 Simply Wall St.: Rubrik (RBRK) Launched Rubrik Virtual Vault For Software Defined Environments",
     "2026-12-18 Investor's Business Daily: IPO Stock Of The Week: Cybersecurity Leader Rubrik Hits Early Buy Point As Market Strengthens",
     "2026-12-17 Zacks: Rubrik, Inc. (RBRK) is a Top-Ranked Momentum Stock: Should You Buy?",
     "2026-12-17 GlobeNewswire: Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
     "2026-12-10 Trefis: What Triggered The Move In Rubrik Stock?",
-    "2026-12-10 MT Newswires: Rubrik Insider Sold Shares Worth $4,410,442, According to a Recent SEC Filing",
-    "2026-12-09 Insider Monkey: Accelerating Security Adoption Fuels Rubrik’s (RBRK) Outperformance",
-    "2026-12-09 PR Newswire: Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations' Cyber Resilience",
     "2026-12-04 The Motley Fool: Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
     "2026-12-03 The Motley Fool: Rubrik: 3 Key Takeaways for Long-Term Investors",
     "2026-12-01 The Motley Fool: Rubrik (RBRK) Q3 2027 Earnings Call Transcript"
