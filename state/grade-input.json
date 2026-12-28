@@ -1,6 +1,1033 @@
 {
- "session": "2026-12-24",
+ "session": "2026-12-28",
  "rubric": "docs/catalysts-v3.md",
- "items": [],
+ "items": [
+  {
+   "ticker": "ANF",
+   "why": "new",
+   "session": "2026-12-28",
+   "sector": "Consumer Cyclical",
+   "industry": "Apparel Retail",
+   "price": 193.04,
+   "ret": {
+    "m1": 4.67,
+    "m3": 41.57,
+    "m6": 122.19
+   },
+   "rsTop": {
+    "m1": 25.6,
+    "m3": 1.3,
+    "m6": 0.3
+   },
+   "quarters": [
+    {
+     "end": "2026-10-31",
+     "revenue": 1435441000,
+     "profit": 223174000,
+     "margin": 15.5,
+     "yoy": {
+      "revenue": 11.2,
+      "profit": 44,
+      "netIncome": 45.5,
+      "priorEnd": "2025-11-01"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-08-01",
+     "revenue": 1266689000,
+     "profit": 252700000,
+     "margin": 19.9,
+     "yoy": {
+      "revenue": 4.8,
+      "profit": 22.3,
+      "netIncome": 29.9,
+      "priorEnd": "2025-08-02"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-05-02",
+     "revenue": 1113821000,
+     "profit": 88797000,
+     "margin": 8,
+     "yoy": {
+      "revenue": 1.5,
+      "profit": -12.5,
+      "netIncome": -16.5,
+      "priorEnd": "2025-05-03"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-01-31",
+     "revenue": 1669802000,
+     "profit": 235931000,
+     "margin": 14.1,
+     "yoy": {
+      "revenue": 5.4,
+      "profit": -7.9,
+      "netIncome": -2.9,
+      "priorEnd": "2025-02-01"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-11-01",
+     "revenue": 1290619000,
+     "profit": 155021000,
+     "margin": 12,
+     "yoy": {
+      "revenue": 6.8,
+      "profit": -13.5,
+      "netIncome": -14.4,
+      "priorEnd": "2024-11-02"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-08-02",
+     "revenue": 1208560000,
+     "profit": 206658000,
+     "margin": 17.1,
+     "yoy": {
+      "revenue": 6.6,
+      "profit": 17.7,
+      "netIncome": 6.2,
+      "priorEnd": "2024-08-03"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "ANF",
+    "url": "https://finance.yahoo.com/quote/ANF/analysis/",
+    "fetchedAt": "2026-12-29",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2027-01-31",
+      "eps": 4.66,
+      "epsLow": 4.56,
+      "epsHigh": 4.78,
+      "epsYearAgo": 3.68,
+      "epsAnalysts": 5,
+      "epsGrowth": 26.5,
+      "epsCur": "USD",
+      "rev": 1794856040,
+      "revAnalysts": 9,
+      "revYearAgo": 1669802000,
+      "revGrowth": 7.5,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-04-30",
+      "eps": 1.74,
+      "epsLow": 1.67,
+      "epsHigh": 1.78,
+      "epsYearAgo": 1.47,
+      "epsAnalysts": 4,
+      "epsGrowth": 18.2,
+      "epsCur": "USD",
+      "rev": 1180764830,
+      "revAnalysts": 6,
+      "revYearAgo": 1113821000,
+      "revGrowth": 6,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2027-01-31",
+      "eps": 13.95,
+      "epsLow": 13.8,
+      "epsHigh": 14.1,
+      "epsYearAgo": 10.46,
+      "epsAnalysts": 7,
+      "epsGrowth": 33.3,
+      "epsCur": "USD",
+      "rev": 5608029230,
+      "revAnalysts": 11,
+      "revYearAgo": 5266292000,
+      "revGrowth": 6.5,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2028-01-31",
+      "eps": 13.79,
+      "epsLow": 13.1,
+      "epsHigh": 14.51,
+      "epsYearAgo": 13.95,
+      "epsAnalysts": 7,
+      "epsGrowth": -1.1,
+      "epsCur": "USD",
+      "rev": 5895504680,
+      "revAnalysts": 10,
+      "revYearAgo": 5608029230,
+      "revGrowth": 5.1,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2027-01-31",
+      "cur": "USD",
+      "now": 4.66,
+      "d7": 0,
+      "d30": -5.5,
+      "d90": -4.8,
+      "ago90": 4.89,
+      "up7": 0,
+      "up30": 0,
+      "down7": 5,
+      "down30": 5
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-04-30",
+      "cur": "USD",
+      "now": 1.74,
+      "d7": 0,
+      "d30": -0.9,
+      "d90": 3.4,
+      "ago90": 1.68,
+      "up7": 2,
+      "up30": 2,
+      "down7": 1,
+      "down30": 1
+     },
+     {
+      "period": "0y",
+      "endDate": "2027-01-31",
+      "cur": "USD",
+      "now": 13.95,
+      "d7": 0,
+      "d30": 3.6,
+      "d90": 3,
+      "ago90": 13.54,
+      "up7": 1,
+      "up30": 7,
+      "down7": 0,
+      "down30": 0
+     },
+     {
+      "period": "+1y",
+      "endDate": "2028-01-31",
+      "cur": "USD",
+      "now": 13.79,
+      "d7": 0,
+      "d30": 3,
+      "d90": 4.7,
+      "ago90": 13.18,
+      "up7": 2,
+      "up30": 7,
+      "down7": 0,
+      "down30": 0
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-10-31",
+      "actual": 3.82,
+      "estimate": 3.15,
+      "surprisePct": 21.4,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-07-31",
+      "actual": 4.17,
+      "estimate": 1.97,
+      "surprisePct": 111.9,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-04-30",
+      "actual": 1.47,
+      "estimate": 1.27,
+      "surprisePct": 15.7,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-01-31",
+      "actual": 3.68,
+      "estimate": 3.57,
+      "surprisePct": 3.1,
+      "cur": "USD"
+     }
+    ],
+    "beats": 4,
+    "ratings": {
+     "upgrades": 0,
+     "downgrades": 2,
+     "initiations": 1,
+     "ptRaised": 8,
+     "ptLowered": 0,
+     "total": 10,
+     "recent": [
+      {
+       "date": "2026-11-30",
+       "firm": "Jefferies",
+       "action": "down",
+       "from": "Buy",
+       "to": "Hold",
+       "ptAction": "Raises",
+       "pt": 185,
+       "ptPrior": 175
+      },
+      {
+       "date": "2026-11-27",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Raises",
+       "pt": 165,
+       "ptPrior": 150
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "UBS",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 220,
+       "ptPrior": 200
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "JP Morgan",
+       "action": "main",
+       "from": "Neutral",
+       "to": "Neutral",
+       "ptAction": "Raises",
+       "pt": 191,
+       "ptPrior": 161
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "BMO Capital",
+       "action": "down",
+       "from": "Outperform",
+       "to": "Market Perform",
+       "ptAction": "Raises",
+       "pt": 180,
+       "ptPrior": 170
+      },
+      {
+       "date": "2026-11-24",
+       "firm": "BTIG",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 205,
+       "ptPrior": 175
+      },
+      {
+       "date": "2026-11-24",
+       "firm": "Needham",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 190,
+       "ptPrior": 165
+      },
+      {
+       "date": "2026-11-11",
+       "firm": "UBS",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 200,
+       "ptPrior": 185
+      },
+      {
+       "date": "2026-10-22",
+       "firm": "Wolfe Research",
+       "action": "init",
+       "from": null,
+       "to": "Outperform",
+       "ptAction": "Announces",
+       "pt": 181,
+       "ptPrior": null
+      },
+      {
+       "date": "2026-10-07",
+       "firm": "BTIG",
+       "action": "reit",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Maintains",
+       "pt": 175,
+       "ptPrior": 175
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-03-03",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-24",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/abercrombie-anf-65-last-earnings-report-can-it-continue",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-23",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-anf-just-flashed-golden-cross-signal-do-you-buy",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-22",
+     "via": "Yahoo",
+     "publisher": "Trefis",
+     "title": "Who Gets Paid When You Buy An Anthropologie Dress?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gets-paid-buy-anthropologie-dress-145010493.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-17",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-company-anf-attracting-investor-attention-here-what-you-should-know-1",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-16",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Here's Why Abercrombie & Fitch (ANF) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-abercrombie-fitch-anf-strong-value-stock-0",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-16",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Are Retail-Wholesale Stocks Lagging  Abercrombie & Fitch (ANF) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-retail-wholesale-stocks-lagging-abercrombie-fitch-anf-year",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-16",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Here is Why Growth Investors Should Buy Abercrombie (ANF) Now",
+     "url": "https://www.nasdaq.com/articles/here-why-growth-investors-should-buy-abercrombie-anf-now",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-30",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+     "url": "https://www.cnbc.com/investingclub/2026/11/30/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-30",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
+     "url": "https://www.cnbc.com/video/2026/11/30/consumers-are-looking-for-the-right-time-to-buy-says-mastercards-michelle-meyer.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-27",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz",
+     "url": "https://www.cnbc.com/video/2026/11/27/black-friday-discounts-are-real-but-rarer-says-sw-retail-advisors-stacey-widlitz.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Cramer sizes up 6 retail stocks after earnings — names his 2 favorites",
+     "url": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Jim Cramer talks what led retail stocks higher Tuesday",
+     "url": "https://www.cnbc.com/video/2026/11/24/jim-cramer-talks-what-led-retail-stocks-higher-tuesday.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "I don't think Abercrombie's stock is done going higher, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/11/24/i-dont-think-abercrombies-stock-is-done-going-higher-says-jim-cramer.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 실적 발표, 재무제표·첨부 (실적 발표)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/anf-20261124.htm",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "ticker": "DLTR",
+   "why": "new",
+   "session": "2026-12-28",
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores",
+   "price": 153.58,
+   "ret": {
+    "m1": 3.4,
+    "m3": 34.21,
+    "m6": 24.25
+   },
+   "rsTop": {
+    "m1": 31.2,
+    "m3": 3.2,
+    "m6": 14.4
+   },
+   "quarters": [
+    {
+     "end": "2026-10-31",
+     "revenue": 5073700000,
+     "profit": 308600000,
+     "margin": 6.1,
+     "yoy": {
+      "revenue": 6.9,
+      "profit": -10.1,
+      "netIncome": -5.2,
+      "priorEnd": "2025-11-01"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-08-01",
+     "revenue": 4886500000,
+     "profit": 690100000,
+     "margin": 14.1,
+     "yoy": {
+      "revenue": 7,
+      "profit": 198.7,
+      "netIncome": 173.1,
+      "priorEnd": "2025-08-02"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-05-02",
+     "revenue": 4970500000,
+     "profit": 473300000,
+     "margin": 9.5,
+     "yoy": {
+      "revenue": 7.2,
+      "profit": 23.2,
+      "netIncome": 1.1,
+      "priorEnd": "2025-05-03"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2026-01-31",
+     "revenue": 5446100000,
+     "profit": 694700000,
+     "margin": 12.8,
+     "yoy": {
+      "revenue": 9,
+      "profit": 30.2,
+      "netIncome": 113.7,
+      "priorEnd": "2025-02-01"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-11-01",
+     "revenue": 4746300000,
+     "profit": 343300000,
+     "margin": 7.2,
+     "yoy": {
+      "revenue": 9.4,
+      "profit": 3.8,
+      "netIncome": 4.8,
+      "priorEnd": "2024-11-02"
+     },
+     "label": "영업이익"
+    },
+    {
+     "end": "2025-08-02",
+     "revenue": 4566800000,
+     "profit": 231000000,
+     "margin": 5.1,
+     "yoy": {
+      "revenue": 12.3,
+      "profit": 7,
+      "netIncome": 42.3,
+      "priorEnd": "2024-08-03"
+     },
+     "label": "영업이익"
+    }
+   ],
+   "quartersNote": null,
+   "estimates": {
+    "ticker": "DLTR",
+    "url": "https://finance.yahoo.com/quote/DLTR/analysis/",
+    "fetchedAt": "2026-12-28",
+    "source": "Yahoo Finance",
+    "periods": [
+     {
+      "period": "0q",
+      "endDate": "2027-01-31",
+      "eps": 2.59,
+      "epsLow": 2.47,
+      "epsHigh": 2.68,
+      "epsYearAgo": 2.56,
+      "epsAnalysts": 25,
+      "epsGrowth": 1.1,
+      "epsCur": "USD",
+      "rev": 5775573760,
+      "revAnalysts": 22,
+      "revYearAgo": 5450700000,
+      "revGrowth": 6,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-04-30",
+      "eps": 1.91,
+      "epsLow": 1.77,
+      "epsHigh": 2.01,
+      "epsYearAgo": 1.74,
+      "epsAnalysts": 15,
+      "epsGrowth": 10,
+      "epsCur": "USD",
+      "rev": 5275290630,
+      "revAnalysts": 14,
+      "revYearAgo": 4975800000,
+      "revGrowth": 6,
+      "revCur": "USD"
+     },
+     {
+      "period": "0y",
+      "endDate": "2027-01-31",
+      "eps": 8.16,
+      "epsLow": 7.76,
+      "epsHigh": 8.33,
+      "epsYearAgo": 5.75,
+      "epsAnalysts": 28,
+      "epsGrowth": 42,
+      "epsCur": "USD",
+      "rev": 20720918380,
+      "revAnalysts": 23,
+      "revYearAgo": 19411800000,
+      "revGrowth": 6.7,
+      "revCur": "USD"
+     },
+     {
+      "period": "+1y",
+      "endDate": "2028-01-31",
+      "eps": 7.98,
+      "epsLow": 6.87,
+      "epsHigh": 8.34,
+      "epsYearAgo": 8.16,
+      "epsAnalysts": 28,
+      "epsGrowth": -2.2,
+      "epsCur": "USD",
+      "rev": 21981678860,
+      "revAnalysts": 24,
+      "revYearAgo": 20720918380,
+      "revGrowth": 6.1,
+      "revCur": "USD"
+     }
+    ],
+    "changes": [
+     {
+      "period": "0q",
+      "endDate": "2027-01-31",
+      "cur": "USD",
+      "now": 2.59,
+      "d7": -0.2,
+      "d30": -0.9,
+      "d90": -1,
+      "ago90": 2.61,
+      "up7": 2,
+      "up30": 7,
+      "down7": 0,
+      "down30": 14
+     },
+     {
+      "period": "+1q",
+      "endDate": "2027-04-30",
+      "cur": "USD",
+      "now": 1.91,
+      "d7": 0,
+      "d30": -1.3,
+      "d90": -1,
+      "ago90": 1.93,
+      "up7": 8,
+      "up30": 7,
+      "down7": 6,
+      "down30": 6
+     },
+     {
+      "period": "0y",
+      "endDate": "2027-01-31",
+      "cur": "USD",
+      "now": 8.16,
+      "d7": 0,
+      "d30": 2.8,
+      "d90": 3.5,
+      "ago90": 7.89,
+      "up7": 2,
+      "up30": 22,
+      "down7": 0,
+      "down30": 1
+     },
+     {
+      "period": "+1y",
+      "endDate": "2028-01-31",
+      "cur": "USD",
+      "now": 7.98,
+      "d7": -0.1,
+      "d30": 1,
+      "d90": 1,
+      "ago90": 7.91,
+      "up7": 2,
+      "up30": 15,
+      "down7": 0,
+      "down30": 6
+     }
+    ],
+    "surprises": [
+     {
+      "quarter": "2026-10-31",
+      "actual": 1.16,
+      "estimate": 0.92,
+      "surprisePct": 25.4,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-07-31",
+      "actual": 2.7,
+      "estimate": 1.14,
+      "surprisePct": 136.1,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-04-30",
+      "actual": 1.74,
+      "estimate": 1.54,
+      "surprisePct": 12.9,
+      "cur": "USD"
+     },
+     {
+      "quarter": "2026-01-31",
+      "actual": 2.56,
+      "estimate": 2.53,
+      "surprisePct": 1.1,
+      "cur": "USD"
+     }
+    ],
+    "beats": 4,
+    "ratings": {
+     "upgrades": 1,
+     "downgrades": 1,
+     "initiations": 1,
+     "ptRaised": 13,
+     "ptLowered": 1,
+     "total": 16,
+     "recent": [
+      {
+       "date": "2026-11-25",
+       "firm": "BNP Paribas",
+       "action": "main",
+       "from": "Underperform",
+       "to": "Underperform",
+       "ptAction": "Raises",
+       "pt": 115,
+       "ptPrior": 101
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Bernstein",
+       "action": "main",
+       "from": "Market Perform",
+       "to": "Market Perform",
+       "ptAction": "Raises",
+       "pt": 145,
+       "ptPrior": 130
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Guggenheim",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 170,
+       "ptPrior": 145
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Morgan Stanley",
+       "action": "main",
+       "from": "Equal-Weight",
+       "to": "Equal-Weight",
+       "ptAction": "Raises",
+       "pt": 160,
+       "ptPrior": 145
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Goldman Sachs",
+       "action": "main",
+       "from": "Neutral",
+       "to": "Neutral",
+       "ptAction": "Raises",
+       "pt": 149,
+       "ptPrior": 131
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "UBS",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 180,
+       "ptPrior": 165
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Wells Fargo",
+       "action": "main",
+       "from": "Overweight",
+       "to": "Overweight",
+       "ptAction": "Raises",
+       "pt": 170,
+       "ptPrior": 155
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Stifel",
+       "action": "reit",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 180,
+       "ptPrior": 160
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "Truist Securities",
+       "action": "main",
+       "from": "Buy",
+       "to": "Buy",
+       "ptAction": "Raises",
+       "pt": 169,
+       "ptPrior": 147
+      },
+      {
+       "date": "2026-11-25",
+       "firm": "BMO Capital",
+       "action": "main",
+       "from": "Underperform",
+       "to": "Underperform",
+       "ptAction": "Raises",
+       "pt": 112,
+       "ptPrior": 98
+      }
+     ]
+    },
+    "nextEarnings": {
+     "date": "2027-03-15",
+     "upcoming": true,
+     "estimated": true
+    }
+   },
+   "news": [
+    {
+     "date": "2026-12-28",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Final Trades: Visa, AbbVie, Lockheed Martin and Dollar Tree",
+     "url": "https://www.cnbc.com/video/2026/12/28/final-trades-visa-abbvie-lockheed-martin-and-dollar-tree.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-26",
+     "via": "Yahoo",
+     "publisher": "Insider Monkey",
+     "title": "Dollar Tree (DLTR) Is Pulling in Shoppers. So What’s the Worry?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-dltr-pulling-shoppers-213028549.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+     "url": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-24",
+     "via": "Yahoo",
+     "publisher": "TheStreet",
+     "title": "Dollar Tree CEO reveals the $4 warning sign he watches",
+     "url": "https://finance.yahoo.com/economy/articles/dollar-tree-ceo-reveals-4-231700112.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-24",
+     "via": "Yahoo",
+     "publisher": "Associated Press",
+     "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+     "url": "https://finance.yahoo.com/economy/articles/retailers-cut-costs-avoid-holiday-013419703.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-23",
+     "via": "Yahoo",
+     "publisher": "Trefis",
+     "title": "Should One Number Scare You About Walmart Stock?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/one-number-scare-walmart-stock-163004074.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-23",
+     "via": "Yahoo",
+     "publisher": "Simply Wall St.",
+     "title": "Dollar Tree (DLTR), What Is Drawing Fresh Attention Now?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-dltr-drawing-fresh-060910516.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-23",
+     "via": "Yahoo",
+     "publisher": "Simply Wall St.",
+     "title": "Dollar Tree (DLTR) Stock Looks Reasonable Following Its 23% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-dltr-stock-looks-050956692.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-21",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
+     "url": "https://www.nasdaq.com/articles/dollar-trees-raised-fy26-guidance-signaling-stronger-growth",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-17",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "3 Discount Retail Stocks to Watch in 2027 as Shoppers Seek Value",
+     "url": "https://www.nasdaq.com/articles/3-discount-retail-stocks-watch-2027-shoppers-seek-value",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-14",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Can Dollar Tree's Store Investments Drive Sustainable Growth?",
+     "url": "https://www.nasdaq.com/articles/can-dollar-trees-store-investments-drive-sustainable-growth",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-09",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Is Costco Stock a Buy Ahead of Q1 Earnings?",
+     "url": "https://www.nasdaq.com/articles/costco-stock-buy-ahead-q1-earnings",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-09",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Can Dollar Tree's Consumables Strength Offset Discretionary Weakness?",
+     "url": "https://www.nasdaq.com/articles/can-dollar-trees-consumables-strength-offset-discretionary-weakness",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-08",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+     "url": "https://www.nasdaq.com/articles/dollar-tree-vs-ross-stores-which-retail-stock-has-edge",
+     "paywall": false
+    },
+    {
+     "date": "2026-12-07",
+     "via": "Nasdaq",
+     "publisher": "Zacks",
+     "title": "What's Ollie's Bargain's Probability of an Earnings Beat This Season?",
+     "url": "https://www.nasdaq.com/articles/whats-ollies-bargains-probability-earnings-beat-season",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-27",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Dollar Tree ranks with Walmart, Amazon this Black Friday as consumers seek value",
+     "url": "https://www.cnbc.com/video/2026/11/27/dollar-tree-among-top-black-friday-picks-as-consumers-seek-value.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Cramer sizes up 6 retail stocks after earnings — names his 2 favorites",
+     "url": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "Jim Cramer talks what led retail stocks higher Tuesday",
+     "url": "https://www.cnbc.com/video/2026/11/24/jim-cramer-talks-what-led-retail-stocks-higher-tuesday.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "CNBC",
+     "publisher": "CNBC",
+     "title": "TD Cowen's Jonna Kim talks what is behind the rebound in retail names",
+     "url": "https://www.cnbc.com/video/2026/11/24/td-cowens-jonna-kim-talks-what-is-behind-the-rebound-in-retail-names.html",
+     "paywall": false
+    },
+    {
+     "date": "2026-11-24",
+     "via": "SEC",
+     "publisher": "SEC",
+     "title": "SEC 8-K · 실적 발표, Reg FD 공시, 재무제표·첨부 (실적 발표)",
+     "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000136/dltr-20261124.htm",
+     "paywall": false
+    }
+   ]
+  }
+ ],
  "companyOnly": []
 }

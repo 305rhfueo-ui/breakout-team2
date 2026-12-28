@@ -339,6 +339,14 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "ANF",
+   "session": "2026-12-28",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
   }
  ]
 }

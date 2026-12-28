@@ -1,10 +1,10 @@
 {
- "session": "2026-12-24",
+ "session": "2026-12-28",
  "regime": {
   "green": true,
-  "ma10": 658.84,
-  "ma20": 657.03,
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "ma10": 662.65,
+  "ma20": 658.41,
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
   "verdict": "green"
  },
  "rule": {
@@ -18,5 +18,117 @@
   "riskRed": 0.5,
   "riskSum": 6
  },
- "candidates": []
+ "candidates": [
+  {
+   "codeRank": 1,
+   "ticker": "ANF",
+   "tier": "RS 2%",
+   "sector": "Consumer Cyclical",
+   "industry": "Apparel Retail",
+   "rsTop": {
+    "m1": 25.6,
+    "m3": 1.3,
+    "m6": 0.3
+   },
+   "ret": {
+    "m1": 4.67,
+    "m3": 41.57,
+    "m6": 122.19
+   },
+   "base": null,
+   "volX": 1.41,
+   "bbw": "0.098→0.112",
+   "checklist": "3/9",
+   "grades": [
+    "B2",
+    "D1"
+   ],
+   "gradeSummary": "두 브랜드가 다 잘 팔려 분기 매출이 사상 최대, 올해 이익 전망도 올렸다",
+   "minus": [
+    "분기 이익 중 주당 0.40달러는 돌려받은 관세다 — 다음엔 없다",
+    "4분기 이익 전망 4.40~4.60달러는 증권가 예상 4.66달러보다 낮다",
+    "11월에 제프리스와 BMO가 투자의견을 내렸다",
+    "증권가는 내년 주당 이익이 올해보다 1% 줄 것으로 본다"
+   ],
+   "plus": [
+    "같은 매장 매출이 6% 늘어 16분기 연속 성장했다",
+    "주당 이익이 증권가 예상을 21% 넘어 4분기 연속 상회",
+    "자사주를 사서 올해 주식 수를 9% 줄였다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 4.3,
+    "realRiskPct": 1.08
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 75,
+     "d5": {
+      "n": 75,
+      "win": 61,
+      "med": 2.7,
+      "avg": 5
+     },
+     "d20": {
+      "n": 71,
+      "win": 56,
+      "med": 2.6,
+      "avg": 7
+     },
+     "d60": {
+      "n": 59,
+      "win": 56,
+      "med": 5.2,
+      "avg": 12.3
+     },
+     "rule": {
+      "n": 74,
+      "win": 35,
+      "med": -3.4,
+      "avg": 2.8
+     },
+     "stopRate": 41
+    },
+    "ticker": [
+     {
+      "d": "2025-11-25",
+      "rs2": false,
+      "r20": 39.88,
+      "r60": 5.77,
+      "rule": 14.71
+     },
+     {
+      "d": "2026-08-03",
+      "rs2": false,
+      "r20": 29.36,
+      "r60": 48.27,
+      "rule": -4.1
+     },
+     {
+      "d": "2026-10-12",
+      "rs2": true,
+      "r20": 5.16,
+      "r60": null,
+      "rule": 8.44
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-24 Zacks: Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
+    "2026-12-23 Zacks: Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?",
+    "2026-12-22 Trefis: Who Gets Paid When You Buy An Anthropologie Dress?",
+    "2026-12-17 Zacks: Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
+    "2026-12-16 Zacks: Here's Why Abercrombie & Fitch (ANF) is a Strong Value Stock",
+    "2026-12-16 Zacks: Are Retail-Wholesale Stocks Lagging  Abercrombie & Fitch (ANF) This Year?",
+    "2026-12-16 Zacks: Here is Why Growth Investors Should Buy Abercrombie (ANF) Now",
+    "2026-11-30 CNBC: Jim Cramer's top 10 things to watch in the stock market Monday",
+    "2026-11-30 CNBC: Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
+    "2026-11-27 CNBC: Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz"
+   ]
+  }
+ ]
 }
