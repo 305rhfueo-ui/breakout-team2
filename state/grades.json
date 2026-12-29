@@ -4976,5 +4976,346 @@
     ]
    }
   ]
+ },
+ "INSW": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "A2",
+   "S2"
+  ],
+  "summary": "유조선 운임이 폭등해 분기 사상 최대 이익을 냈다",
+  "evidence": [
+   {
+    "claim": "3분기에 사상 최대 이익을 냈다. 가장 큰 배의 하루 벌이가 1년 전 3만 5천 달러에서 15만 5천 달러로 뛰었다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001679049/000110465926123058/tm2629068d1_ex99-1.htm",
+    "date": "2026-11-05",
+    "linkOk": true
+   },
+   {
+    "claim": "전쟁으로 배가 돌아가는 길이 길어지고 제재를 피해 다니던 배가 줄어 운임이 올랐다는 설명이다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-spot-rate-171325098.html",
+    "date": "2026-12-29",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "100원 팔아 남기는 돈이 1년 전 40원에서 73원으로 늘었다",
+   "번 돈의 85% 이상을 배당으로 돌려준다",
+   "빚이 거의 없다 — 배 값어치의 6%도 안 된다"
+  ],
+  "minus": [
+   "증권가는 2027년 주당 이익이 올해의 절반 이하로 줄 것으로 본다",
+   "이익이 전적으로 운임에 달려 있다",
+   "3분기 이익에 배를 판 차익이 섞여 있다"
+  ],
+  "next": [
+   "2027-02-25 4분기 실적 — 4분기 운임이 얼마나 반영됐는지",
+   "겨울이 지나고도 유조선 운임이 유지되는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "원유와 석유제품을 실어 나르는 유조선 69척을 운영한다. 운임이 오르면 바로 돈을 버는 회사다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "A2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "TNK": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "S1",
+   "A2"
+  ],
+  "summary": "4분기 운임을 역대 최고가로 미리 잡아 사상 최대 실적을 예고했다",
+  "evidence": [
+   {
+    "claim": "4분기 운임을 하루 27만 2천 달러에 미리 잡았다고 회사가 밝혔다. 3분기 10만 6천 달러의 두 배가 넘는다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001419945/000141994526000070/tnkq3-26erdocument.htm",
+    "date": "2026-11-11",
+    "linkOk": true
+   },
+   {
+    "claim": "4분기와 2026년 전체가 창사 이래 최고 실적이 될 것이라고 회사가 직접 말했다. 4분기 운항일의 약 58%는 이미 계약을 끝냈다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001419945/000141994526000070/tnkq3-26erdocument.htm",
+    "date": "2026-11-11",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "3분기 매출이 1년 전보다 61% 늘었다",
+   "빚이 사실상 없고 쌓아 둔 현금이 넉넉하다",
+   "정유 쪽이 돈을 잘 벌어 유조선 수요가 계속 늘고 있다"
+  ],
+  "minus": [
+   "증권가 2027년 주당 이익 전망은 올해의 절반 이하다",
+   "앞으로 3년간 새 배가 많이 나와 운임을 누를 수 있다",
+   "최근 일주일 새 다음 분기 이익 전망이 15% 내려갔다"
+  ],
+  "next": [
+   "2027-02-24 4분기 실적 — 예고한 역대 최고 실적이 숫자로 나오는지",
+   "1분기 운임을 얼마에 잡았다고 밝히는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "원유와 석유제품을 나르는 중형 유조선 41척을 운영한다. 대부분 그때그때 시세로 빌려줘 운임이 바로 실적이 된다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "S1",
+     "A2"
+    ]
+   }
+  ]
+ },
+ "NMM": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "A2",
+   "A1"
+  ],
+  "summary": "유조선 운임이 올라 이익이 3배가 됐고 받아 놓은 계약도 사상 최대다",
+  "evidence": [
+   {
+    "claim": "3분기 순이익이 1년 전의 3배가 넘었다. 유조선 하루 벌이가 1년 전보다 38% 늘었다.",
+    "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+    "date": "2026-11-04",
+    "linkOk": true
+   },
+   {
+    "claim": "2037년까지 받기로 한 계약 매출이 사상 최대인 50억 달러다. 이번 분기에만 7억 4천만 달러가 새로 들어왔다.",
+    "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+    "date": "2026-11-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "4분기 운항일의 80%는 이미 계약을 끝냈다",
+   "빚을 예정보다 앞당겨 갚고 있다",
+   "대표가 2026-12-15 자기 돈으로 주식을 샀다"
+  ],
+  "minus": [
+   "배당이 분기당 0.06달러로 벌이에 비해 매우 적다",
+   "컨테이너선 하루 벌이는 1년 전과 거의 같다",
+   "새 배 7척을 사기로 해 돈이 나간다"
+  ],
+  "next": [
+   "2027-02-18 4분기 실적 — 주주에게 돌려주는 몫을 늘리는지",
+   "유조선 운임이 2027년에도 유지되는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "벌크선·컨테이너선·유조선 182척을 가지고 긴 계약으로 빌려주는 해운사다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "A2",
+     "A1"
+    ]
+   }
+  ]
+ },
+ "NRP": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "B2"
+  ],
+  "summary": "빚을 다 갚고 분기 배당을 3배 넘게 올렸다",
+  "evidence": [
+   {
+    "claim": "남은 빚을 3분기에 모두 갚고, 분기 배당을 0.75달러에서 2.34달러로 3배 넘게 올렸다.",
+    "url": "https://finviz.com/news/415194/natural-resource-partners-lp-reports-third-quarter-2026-results-and-declares-third-quarter-2026-distribution-of-234-per-common-unit",
+    "date": "2026-11-04",
+    "linkOk": true
+   },
+   {
+    "claim": "이익은 1년 전보다 14% 줄었지만, 실제로 남은 현금은 7% 늘었다.",
+    "url": "https://finviz.com/news/415194/natural-resource-partners-lp-reports-third-quarter-2026-results-and-declares-third-quarter-2026-distribution-of-234-per-common-unit",
+    "date": "2026-11-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "빚을 다 갚아 번 돈을 배당에 쓸 수 있게 됐다",
+   "분기 배당이 3배 넘게 늘었다",
+   "실제로 남은 현금이 1년 전보다 늘었다"
+  ],
+  "minus": [
+   "이익이 1년 전보다 14% 줄었다",
+   "소다회 회사 지분에서 손실이 커졌고 배당도 못 받고 있다",
+   "회사는 2027년에도 석탄값이 나아지지 않을 것으로 본다"
+  ],
+  "next": [
+   "2027-02-25 4분기 실적 — 올린 배당이 유지되는지",
+   "소다회 회사에서 돈을 다시 받기 시작하는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "석탄과 산업용 광물이 나는 땅을 가지고 캐 가는 회사에서 사용료를 받는다. 소다회 만드는 회사 지분도 들고 있다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "B2"
+    ]
+   }
+  ]
+ },
+ "BCO": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "B1",
+   "C",
+   "D1"
+  ],
+  "summary": "영국 규제 장벽이 풀려 큰 인수가 1월 초 마무리된다",
+  "evidence": [
+   {
+    "claim": "영국 경쟁당국이 요구한 영국 ATM 사업 매각에 합의했고, 유럽연합은 2026-12-08 조건 없이 승인했다. 인수는 2027년 1월 초 끝날 예정이다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brink-agrees-sell-notemachine-testlink-120000633.html",
+    "date": "2026-12-18",
+    "linkOk": false
+   },
+   {
+    "claim": "3분기에 ATM·매장 현금관리 매출이 1년 전보다 16% 넘게 늘었고, 100원 팔아 남기는 돈이 0.9%p 늘었다.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000078890/000007889026000068/ex991q32026.htm",
+    "date": "2026-11-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "ATM·매장 현금관리 매출이 1년 전보다 16% 넘게 늘었다",
+   "유럽과 영국의 규제 승인이 사실상 끝났다",
+   "증권사 한 곳이 2026-12-29 목표가를 올렸다"
+  ],
+  "minus": [
+   "인수 대금을 빚으로 댔다 — 36억 달러어치 채권을 새로 찍었다",
+   "증권가의 올해 주당 이익 전망이 3개월 새 내려갔다",
+   "회계상 순이익은 인수 비용 때문에 1년 전보다 60% 줄었다"
+  ],
+  "next": [
+   "2027년 1월 초 — 인수가 실제로 끝나는지",
+   "2027-02-24 4분기 실적 — 회사가 내놓은 전망(주당 2.45~2.80달러) 달성 여부"
+  ],
+  "plain": true,
+  "eventDate": "2027-01-01",
+  "company": "현금과 귀중품을 실어 나르고 보관해 준다. 매장 현금 자동 입금 장비와 ATM 위탁 운영도 하며 51개국에서 일한다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "B1",
+     "C",
+     "D1"
+    ]
+   }
+  ]
+ },
+ "GRVY": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "A1",
+   "B1"
+  ],
+  "summary": "새로 낸 모바일 게임들이 매출을 1년 전보다 42% 끌어올렸다",
+  "evidence": [
+   {
+    "claim": "3분기 매출이 1년 전보다 42% 늘었다. 모바일 게임만 보면 55% 늘었다.",
+    "url": "https://finviz.com/news/422463/gravity-reports-third-quarter-of-2026-result-and-business-updates",
+    "date": "2026-11-13",
+    "linkOk": true
+   },
+   {
+    "claim": "새로 낸 '라그나로크: 더 뉴 월드' 등 신작이 매출을 끌어올렸다고 회사가 밝혔다. 영업이익은 1년 전보다 35% 늘었다.",
+    "url": "https://finviz.com/news/422463/gravity-reports-third-quarter-of-2026-result-and-business-updates",
+    "date": "2026-11-13",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "2027년에 내놓을 신작이 10개가 넘는다",
+   "영업이익이 1년 전보다 35% 늘었다",
+   "현금을 넉넉히 쌓아 두고 있다"
+  ],
+  "minus": [
+   "원가가 매출보다 빨리 늘었다 — 원가 60% 증가, 매출 42% 증가",
+   "순이익은 1년 전보다 7.7% 느는 데 그쳤다",
+   "예전부터 하던 온라인 게임 매출은 줄고 있다"
+  ],
+  "next": [
+   "2027-02-19 4분기 실적 — 신작 매출이 이어지는지",
+   "2027년 1월 '라그나로크 제로' 미주 출시"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "'라그나로크' 게임 지식재산으로 온라인·모바일 게임을 만들어 91개 지역에 파는 한국 게임사다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "A1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "SENEB": {
+  "session": "2026-12-29",
+  "date": "2026-12-29",
+  "grades": [
+   "C"
+  ],
+  "summary": "주식 1주를 5주로 쪼갰다 — 버는 돈이 좋아져서가 아니다",
+  "evidence": [
+   {
+    "claim": "주주총회에서 1주를 5주로 쪼개는 안이 통과됐고 2026-11-16 효력이 생겼다. 2026-11-17부터 쪼갠 가격으로 거래됐다.",
+    "url": "https://finviz.com/news/416014/seneca-foods-announces-shareholder-approval-of-five-for-one-forward-stock-split",
+    "date": "2026-11-04",
+    "linkOk": true
+   },
+   {
+    "claim": "같은 날 낸 실적에서 매출은 1년 전보다 7% 늘었지만, 100원 팔아 남기는 돈은 13.4원에서 12.5원으로 줄었다.",
+    "url": "https://finviz.com/news/415963/seneca-foods-reports-sales-and-earnings-for-the-quarter-and-six-months-ended-september-26-2026",
+    "date": "2026-11-04",
+    "linkOk": true
+   }
+  ],
+  "plus": [
+   "매출이 1년 전보다 7% 늘었다",
+   "재고 값 매기는 방식을 빼고 보면 세전 이익이 47% 늘었다고 회사가 밝혔다",
+   "연말 유통업체 판촉이 활발하다고 회사가 밝혔다"
+  ],
+  "minus": [
+   "주식 쪼개기는 회사가 버는 돈을 바꾸지 않는다",
+   "100원 팔아 남기는 돈이 1년 전보다 줄었다",
+   "영업이익이 1년 전보다 9% 줄었다"
+  ],
+  "next": [
+   "다음 분기 실적 — 남기는 돈이 회복되는지",
+   "겨울 수확량과 원재료 값"
+  ],
+  "plain": true,
+  "eventDate": "2026-11-16",
+  "company": "통조림·냉동 과일과 채소를 만들어 유통업체 자체 브랜드와 '그린자이언트'·'리비스' 등으로 판다. 미국 농장 1,100곳 이상에서 원료를 받는다.",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "grades": [
+     "C"
+    ]
+   }
+  ]
  }
 }

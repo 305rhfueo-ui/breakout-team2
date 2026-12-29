@@ -1,10 +1,10 @@
 {
- "session": "2026-12-28",
+ "session": "2026-12-29",
  "regime": {
   "green": true,
-  "ma10": 662.65,
-  "ma20": 658.41,
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
+  "ma10": 666.94,
+  "ma20": 659.24,
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
   "verdict": "green"
  },
  "rule": {
@@ -21,113 +21,482 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "ANF",
-   "tier": "RS 2%",
-   "sector": "Consumer Cyclical",
-   "industry": "Apparel Retail",
+   "ticker": "INSW",
+   "tier": "S/A 만",
+   "sector": "Energy",
+   "industry": "Oil & Gas Midstream",
    "rsTop": {
-    "m1": 25.6,
-    "m3": 1.3,
-    "m6": 0.3
+    "m1": 3.4,
+    "m3": 36.3,
+    "m6": 2.7
    },
    "ret": {
-    "m1": 4.67,
-    "m3": 41.57,
-    "m6": 122.19
+    "m1": 18.62,
+    "m3": 6.92,
+    "m6": 56.79
    },
-   "base": null,
-   "volX": 1.41,
-   "bbw": "0.098→0.112",
-   "checklist": "3/9",
+   "base": {
+    "days": 40,
+    "weeks": 8,
+    "depthPct": 21.7,
+    "priorPct": 32.8,
+    "pivot": 114.42,
+    "pivotDate": "2026-10-30",
+    "breakDate": "2026-12-29"
+   },
+   "volX": 1.14,
+   "bbw": "0.235→0.266",
+   "checklist": "5/9",
    "grades": [
-    "B2",
-    "D1"
+    "A2",
+    "S2"
    ],
-   "gradeSummary": "두 브랜드가 다 잘 팔려 분기 매출이 사상 최대, 올해 이익 전망도 올렸다",
+   "gradeSummary": "유조선 운임이 폭등해 분기 사상 최대 이익을 냈다",
    "minus": [
-    "분기 이익 중 주당 0.40달러는 돌려받은 관세다 — 다음엔 없다",
-    "4분기 이익 전망 4.40~4.60달러는 증권가 예상 4.66달러보다 낮다",
-    "11월에 제프리스와 BMO가 투자의견을 내렸다",
-    "증권가는 내년 주당 이익이 올해보다 1% 줄 것으로 본다"
+    "증권가는 2027년 주당 이익이 올해의 절반 이하로 줄 것으로 본다",
+    "이익이 전적으로 운임에 달려 있다",
+    "3분기 이익에 배를 판 차익이 섞여 있다"
    ],
    "plus": [
-    "같은 매장 매출이 6% 늘어 16분기 연속 성장했다",
-    "주당 이익이 증권가 예상을 21% 넘어 4분기 연속 상회",
-    "자사주를 사서 올해 주식 수를 9% 줄였다"
+    "100원 팔아 남기는 돈이 1년 전 40원에서 73원으로 늘었다",
+    "번 돈의 85% 이상을 배당으로 돌려준다",
+    "빚이 거의 없다 — 배 값어치의 6%도 안 된다"
    ],
    "nextEarnings": null,
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
     "capped": true,
-    "stopPct": 4.3,
-    "realRiskPct": 1.08
+    "stopPct": 3.7,
+    "realRiskPct": 0.92
    },
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 75,
+     "n": 3640,
      "d5": {
-      "n": 75,
-      "win": 61,
-      "med": 2.7,
-      "avg": 5
+      "n": 3620,
+      "win": 53,
+      "med": 0.4,
+      "avg": 0.6
      },
      "d20": {
-      "n": 71,
-      "win": 56,
-      "med": 2.6,
-      "avg": 7
+      "n": 3534,
+      "win": 53,
+      "med": 0.7,
+      "avg": 1.5
      },
      "d60": {
-      "n": 59,
-      "win": 56,
-      "med": 5.2,
-      "avg": 12.3
+      "n": 3036,
+      "win": 57,
+      "med": 2.9,
+      "avg": 5.9
      },
      "rule": {
-      "n": 74,
-      "win": 35,
-      "med": -3.4,
-      "avg": 2.8
+      "n": 3595,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.6
      },
-     "stopRate": 41
+     "stopRate": 44
     },
     "ticker": [
      {
-      "d": "2025-11-25",
+      "d": "2026-01-07",
       "rs2": false,
-      "r20": 39.88,
-      "r60": 5.77,
-      "rule": 14.71
+      "r20": 12.78,
+      "r60": 36.07,
+      "rule": 15.61
      },
      {
-      "d": "2026-08-03",
+      "d": "2026-02-26",
       "rs2": false,
-      "r20": 29.36,
-      "r60": 48.27,
-      "rule": -4.1
+      "r20": -3.04,
+      "r60": 12.71,
+      "rule": -5.21
      },
      {
-      "d": "2026-10-12",
-      "rs2": true,
-      "r20": 5.16,
-      "r60": null,
-      "rule": 8.44
+      "d": "2026-05-05",
+      "rs2": false,
+      "r20": -9.39,
+      "r60": 9.94,
+      "rule": 0.32
+     },
+     {
+      "d": "2026-06-22",
+      "rs2": false,
+      "r20": 2.3,
+      "r60": 27.18,
+      "rule": -8.1
+     },
+     {
+      "d": "2026-09-15",
+      "rs2": false,
+      "r20": 9.94,
+      "r60": -3.02,
+      "rule": -3.49
      }
     ]
    },
    "headlines": [
-    "2026-12-24 Zacks: Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
-    "2026-12-23 Zacks: Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?",
-    "2026-12-22 Trefis: Who Gets Paid When You Buy An Anthropologie Dress?",
-    "2026-12-17 Zacks: Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
-    "2026-12-16 Zacks: Here's Why Abercrombie & Fitch (ANF) is a Strong Value Stock",
-    "2026-12-16 Zacks: Are Retail-Wholesale Stocks Lagging  Abercrombie & Fitch (ANF) This Year?",
-    "2026-12-16 Zacks: Here is Why Growth Investors Should Buy Abercrombie (ANF) Now",
-    "2026-11-30 CNBC: Jim Cramer's top 10 things to watch in the stock market Monday",
-    "2026-11-30 CNBC: Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
-    "2026-11-27 CNBC: Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz"
+    "2026-12-29 Insider Monkey: International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
+    "2026-12-25 Simply Wall St.: International Seaways (INSW) Stock Looks In Line With Fair Value Despite Massive Dividend",
+    "2026-12-24 Zacks: This Top Transportation Stock is a #1 (Strong Buy): Why It Should Be on Your Radar",
+    "2026-12-23 Zacks: Do Okeanis Eco Tankers' Fleet Upgrade Efforts Signal More Upside?",
+    "2026-12-22 Zacks: Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?",
+    "2026-12-16 Zacks: INSW Rides on Fleet-Expansion Efforts: Time to Buy the Stock?",
+    "2026-12-16 Fintel: International Seaways, Inc. Approves Dividend Equivalent Rights on December 10, 2026",
+    "2026-12-15 SEC: SEC 8-K · 임원 변동, 재무제표·첨부",
+    "2026-12-14 Zacks: Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW",
+    "2026-12-11 Zacks: Why Is Okeanis Eco Tankers Corp. (ECO) Down 2.4% Since Last Earnings Report?"
+   ]
+  },
+  {
+   "codeRank": 2,
+   "ticker": "TNK",
+   "tier": "S/A 만",
+   "sector": "Energy",
+   "industry": "Oil & Gas Midstream",
+   "rsTop": {
+    "m1": 7.1,
+    "m3": 55.5,
+    "m6": 4.1
+   },
+   "ret": {
+    "m1": 12.33,
+    "m3": -3.14,
+    "m6": 44.63
+   },
+   "base": {
+    "days": 39,
+    "weeks": 7.8,
+    "depthPct": 19,
+    "priorPct": 34.6,
+    "pivot": 100.69,
+    "pivotDate": "2026-11-02",
+    "breakDate": null
+   },
+   "volX": 1.09,
+   "bbw": "0.172→0.193",
+   "checklist": "3/9",
+   "grades": [
+    "S1",
+    "A2"
+   ],
+   "gradeSummary": "4분기 운임을 역대 최고가로 미리 잡아 사상 최대 실적을 예고했다",
+   "minus": [
+    "증권가 2027년 주당 이익 전망은 올해의 절반 이하다",
+    "앞으로 3년간 새 배가 많이 나와 운임을 누를 수 있다",
+    "최근 일주일 새 다음 분기 이익 전망이 15% 내려갔다"
+   ],
+   "plus": [
+    "3분기 매출이 1년 전보다 61% 늘었다",
+    "빚이 사실상 없고 쌓아 둔 현금이 넉넉하다",
+    "정유 쪽이 돈을 잘 벌어 유조선 수요가 계속 늘고 있다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 3.2,
+    "realRiskPct": 0.8
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3640,
+     "d5": {
+      "n": 3620,
+      "win": 53,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3534,
+      "win": 53,
+      "med": 0.7,
+      "avg": 1.5
+     },
+     "d60": {
+      "n": 3036,
+      "win": 57,
+      "med": 2.9,
+      "avg": 5.9
+     },
+     "rule": {
+      "n": 3595,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.6
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2025-10-20",
+      "rs2": false,
+      "r20": 14.6,
+      "r60": 9.35,
+      "rule": 10.44
+     },
+     {
+      "d": "2026-01-07",
+      "rs2": false,
+      "r20": 13.06,
+      "r60": 28.44,
+      "rule": 15.04
+     },
+     {
+      "d": "2026-02-11",
+      "rs2": false,
+      "r20": -9.12,
+      "r60": 16.93,
+      "rule": 0.63
+     },
+     {
+      "d": "2026-10-08",
+      "rs2": false,
+      "r20": -19.45,
+      "r60": null,
+      "rule": -4.16
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-25 Motley Fool: Teekay Group Q3: Tanker Cash Tops $1.4 Billion",
+    "2026-12-21 The Motley Fool: 3 Things to Know About Teekay Tankers' Q3",
+    "2026-12-16 Zacks: Is TEEKAY TANK LTD (TNK) Stock Undervalued Right Now?",
+    "2026-12-09 Zacks: Teekay Tankers (TNK) Just Overtook the 50-Day Moving Average",
+    "2026-12-07 Zacks: Teekay Tankers (TNK) Just Flashed Golden Cross Signal: Do You Buy?",
+    "2026-12-01 Zacks: Wall Street Analysts Think Teekay Tankers (TNK) Is a Good Investment: Is It?",
+    "2026-11-25 Zacks: Should Value Investors Buy TEEKAY TANK LTD (TNK) Stock?"
+   ]
+  },
+  {
+   "codeRank": 3,
+   "ticker": "NMM",
+   "tier": "S/A 만",
+   "sector": "Industrials",
+   "industry": "Marine Shipping",
+   "rsTop": {
+    "m1": 4.3,
+    "m3": 33,
+    "m6": 6.7
+   },
+   "ret": {
+    "m1": 17.56,
+    "m3": 8.07,
+    "m6": 35.66
+   },
+   "base": null,
+   "volX": 2.87,
+   "bbw": "0.168→0.199",
+   "checklist": "1/9",
+   "grades": [
+    "A2",
+    "A1"
+   ],
+   "gradeSummary": "유조선 운임이 올라 이익이 3배가 됐고 받아 놓은 계약도 사상 최대다",
+   "minus": [
+    "배당이 분기당 0.06달러로 벌이에 비해 매우 적다",
+    "컨테이너선 하루 벌이는 1년 전과 거의 같다",
+    "새 배 7척을 사기로 해 돈이 나간다"
+   ],
+   "plus": [
+    "4분기 운항일의 80%는 이미 계약을 끝냈다",
+    "빚을 예정보다 앞당겨 갚고 있다",
+    "대표가 2026-12-15 자기 돈으로 주식을 샀다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 2.6,
+    "realRiskPct": 0.64
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3640,
+     "d5": {
+      "n": 3620,
+      "win": 53,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3534,
+      "win": 53,
+      "med": 0.7,
+      "avg": 1.5
+     },
+     "d60": {
+      "n": 3036,
+      "win": 57,
+      "med": 2.9,
+      "avg": 5.9
+     },
+     "rule": {
+      "n": 3595,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.6
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2026-01-07",
+      "rs2": false,
+      "r20": 7.54,
+      "r60": 23.16,
+      "rule": 11.21
+     },
+     {
+      "d": "2026-02-27",
+      "rs2": false,
+      "r20": -13.08,
+      "r60": -3.81,
+      "rule": -9.03
+     },
+     {
+      "d": "2026-05-05",
+      "rs2": false,
+      "r20": -8.34,
+      "r60": 4.12,
+      "rule": -5.71
+     },
+     {
+      "d": "2026-10-12",
+      "rs2": false,
+      "r20": -9.84,
+      "r60": null,
+      "rule": -5.98
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-23 Simply Wall St.: Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
+    "2026-12-16 MT Newswires: Navios Maritime Partners Insider Bought Shares Worth $1,454,069, According to a Recent SEC Filing",
+    "2026-12-15 BNK Invest: Tuesday 12/15 Insider Buying Report: SYM, NMM",
+    "2026-11-19 Fintel: Navios Maritime Partners L.P. Enters $90.4 Million Credit Facility and Agrees to $124.0 Million Tanker Acquisition"
+   ]
+  },
+  {
+   "codeRank": 4,
+   "ticker": "GRVY",
+   "tier": "S/A 만",
+   "sector": "Communication Services",
+   "industry": "Electronic Gaming & Multimedia",
+   "rsTop": {
+    "m1": 13,
+    "m3": 24.4,
+    "m6": 17.5
+   },
+   "ret": {
+    "m1": 8.19,
+    "m3": 12.58,
+    "m6": 20.58
+   },
+   "base": null,
+   "volX": 1.49,
+   "bbw": "0.1→0.12",
+   "checklist": "1/9",
+   "grades": [
+    "A1",
+    "B1"
+   ],
+   "gradeSummary": "새로 낸 모바일 게임들이 매출을 1년 전보다 42% 끌어올렸다",
+   "minus": [
+    "원가가 매출보다 빨리 늘었다 — 원가 60% 증가, 매출 42% 증가",
+    "순이익은 1년 전보다 7.7% 느는 데 그쳤다",
+    "예전부터 하던 온라인 게임 매출은 줄고 있다"
+   ],
+   "plus": [
+    "2027년에 내놓을 신작이 10개가 넘는다",
+    "영업이익이 1년 전보다 35% 늘었다",
+    "현금을 넉넉히 쌓아 두고 있다"
+   ],
+   "nextEarnings": null,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 2.5,
+    "realRiskPct": 0.64
+   },
+   "watchOnly": false,
+   "odds": {
+    "sameRule": {
+     "n": 3640,
+     "d5": {
+      "n": 3620,
+      "win": 53,
+      "med": 0.4,
+      "avg": 0.6
+     },
+     "d20": {
+      "n": 3534,
+      "win": 53,
+      "med": 0.7,
+      "avg": 1.5
+     },
+     "d60": {
+      "n": 3036,
+      "win": 57,
+      "med": 2.9,
+      "avg": 5.9
+     },
+     "rule": {
+      "n": 3595,
+      "win": 36,
+      "med": -1.9,
+      "avg": 0.6
+     },
+     "stopRate": 44
+    },
+    "ticker": [
+     {
+      "d": "2026-01-12",
+      "rs2": false,
+      "r20": 4.86,
+      "r60": -4.72,
+      "rule": -5.06
+     },
+     {
+      "d": "2026-04-20",
+      "rs2": false,
+      "r20": 0.54,
+      "r60": -1.27,
+      "rule": -1.4
+     },
+     {
+      "d": "2026-06-01",
+      "rs2": false,
+      "r20": -0.32,
+      "r60": 10.99,
+      "rule": -4.26
+     },
+     {
+      "d": "2026-08-07",
+      "rs2": false,
+      "r20": 6.52,
+      "r60": 0.22,
+      "rule": 5.45
+     },
+     {
+      "d": "2026-11-09",
+      "rs2": false,
+      "r20": 0.6,
+      "r60": null,
+      "rule": -0.66
+     }
+    ]
+   },
+   "headlines": [
+    "2026-12-16 Fintel: GRAVITY Co., Ltd. Announces Notice of Closing of the Shareholder Register"
    ]
   }
  ]

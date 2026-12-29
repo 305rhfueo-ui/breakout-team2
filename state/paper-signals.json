@@ -347,6 +347,38 @@
    "agent": [
     "rs"
    ]
+  },
+  {
+   "ticker": "INSW",
+   "session": "2026-12-29",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "TNK",
+   "session": "2026-12-29",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "NMM",
+   "session": "2026-12-29",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
+  },
+  {
+   "ticker": "GRVY",
+   "session": "2026-12-29",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }
