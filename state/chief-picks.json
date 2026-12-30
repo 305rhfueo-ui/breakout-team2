@@ -116,6 +116,19 @@
     "stopPct": 3.7,
     "realRiskPct": 0.92
    }
+  },
+  {
+   "session": "2026-12-30",
+   "ticker": "ABT",
+   "codeRank": 2,
+   "changed": true,
+   "plan": {
+    "riskPct": 2,
+    "weightPct": 25,
+    "capped": true,
+    "stopPct": 2,
+    "realRiskPct": 0.51
+   }
   }
  ]
 }

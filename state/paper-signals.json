@@ -379,6 +379,22 @@
    "agent": [
     "cat"
    ]
+  },
+  {
+   "ticker": "CVLT",
+   "session": "2026-12-30",
+   "star": false,
+   "agent": [
+    "rs"
+   ]
+  },
+  {
+   "ticker": "ABT",
+   "session": "2026-12-30",
+   "star": false,
+   "agent": [
+    "cat"
+   ]
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "session": "2026-12-29",
+ "session": "2026-12-30",
  "regime": {
   "green": true,
-  "ma10": 666.94,
-  "ma20": 659.24,
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "ma10": 671.25,
+  "ma20": 659.22,
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
   "verdict": "green"
  },
  "rule": {
@@ -21,300 +21,164 @@
  "candidates": [
   {
    "codeRank": 1,
-   "ticker": "INSW",
-   "tier": "S/A 만",
-   "sector": "Energy",
-   "industry": "Oil & Gas Midstream",
+   "ticker": "CVLT",
+   "tier": "RS 2%",
+   "sector": "Technology",
+   "industry": "Software - Application",
    "rsTop": {
-    "m1": 3.4,
-    "m3": 36.3,
-    "m6": 2.7
+    "m1": 2,
+    "m3": 4,
+    "m6": 8.8
    },
    "ret": {
-    "m1": 18.62,
-    "m3": 6.92,
-    "m6": 56.79
+    "m1": 21.44,
+    "m3": 29.03,
+    "m6": 31.74
    },
-   "base": {
-    "days": 40,
-    "weeks": 8,
-    "depthPct": 21.7,
-    "priorPct": 32.8,
-    "pivot": 114.42,
-    "pivotDate": "2026-10-30",
-    "breakDate": "2026-12-29"
-   },
-   "volX": 1.14,
-   "bbw": "0.235→0.266",
-   "checklist": "5/9",
+   "base": null,
+   "volX": 1.5,
+   "bbw": "0.179→0.201",
+   "checklist": "2/9",
    "grades": [
-    "A2",
-    "S2"
+    "B1"
    ],
-   "gradeSummary": "유조선 운임이 폭등해 분기 사상 최대 이익을 냈다",
+   "gradeSummary": "유럽에서 대신 팔아 줄 파트너를 넓혔다",
    "minus": [
-    "증권가는 2027년 주당 이익이 올해의 절반 이하로 줄 것으로 본다",
-    "이익이 전적으로 운임에 달려 있다",
-    "3분기 이익에 배를 판 차익이 섞여 있다"
+    "이번 제휴로 돈을 얼마나 더 버는지 안 밝혔다",
+    "재무 책임자가 11월에 떠나 아직 후임이 없다",
+    "다음 분기 주당 이익 예상이 3개월 새 3% 깎였다"
    ],
    "plus": [
-    "100원 팔아 남기는 돈이 1년 전 40원에서 73원으로 늘었다",
-    "번 돈의 85% 이상을 배당으로 돌려준다",
-    "빚이 거의 없다 — 배 값어치의 6%도 안 된다"
+    "구독으로 받는 1년치 매출이 1년 전보다 20% 늘었다",
+    "발표 당일 1년 만의 최고가를 새로 썼다",
+    "100,000곳 넘는 기업이 쓰고 있다"
    ],
    "nextEarnings": null,
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
     "capped": true,
-    "stopPct": 3.7,
-    "realRiskPct": 0.92
+    "stopPct": 4.1,
+    "realRiskPct": 1.03
    },
    "watchOnly": false,
    "odds": {
     "sameRule": {
-     "n": 3640,
+     "n": 75,
      "d5": {
-      "n": 3620,
-      "win": 53,
-      "med": 0.4,
-      "avg": 0.6
+      "n": 75,
+      "win": 61,
+      "med": 2.7,
+      "avg": 5
      },
      "d20": {
-      "n": 3534,
-      "win": 53,
-      "med": 0.7,
-      "avg": 1.5
+      "n": 71,
+      "win": 56,
+      "med": 2.6,
+      "avg": 7
      },
      "d60": {
-      "n": 3036,
-      "win": 57,
-      "med": 2.9,
-      "avg": 5.9
+      "n": 59,
+      "win": 56,
+      "med": 5.2,
+      "avg": 12.3
      },
      "rule": {
-      "n": 3595,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.6
+      "n": 74,
+      "win": 35,
+      "med": -3.4,
+      "avg": 2.8
      },
-     "stopRate": 44
+     "stopRate": 41
     },
     "ticker": [
      {
-      "d": "2026-01-07",
+      "d": "2025-09-15",
       "rs2": false,
-      "r20": 12.78,
-      "r60": 36.07,
-      "rule": 15.61
+      "r20": -8.31,
+      "r60": -35.17,
+      "rule": -4.55
      },
      {
-      "d": "2026-02-26",
+      "d": "2026-10-21",
       "rs2": false,
-      "r20": -3.04,
-      "r60": 12.71,
-      "rule": -5.21
+      "r20": -7.52,
+      "r60": null,
+      "rule": -4.81
      },
      {
-      "d": "2026-05-05",
+      "d": "2026-12-04",
       "rs2": false,
-      "r20": -9.39,
-      "r60": 9.94,
-      "rule": 0.32
-     },
-     {
-      "d": "2026-06-22",
-      "rs2": false,
-      "r20": 2.3,
-      "r60": 27.18,
-      "rule": -8.1
-     },
-     {
-      "d": "2026-09-15",
-      "rs2": false,
-      "r20": 9.94,
-      "r60": -3.02,
-      "rule": -3.49
+      "r20": null,
+      "r60": null,
+      "rule": null
      }
     ]
    },
    "headlines": [
-    "2026-12-29 Insider Monkey: International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
-    "2026-12-25 Simply Wall St.: International Seaways (INSW) Stock Looks In Line With Fair Value Despite Massive Dividend",
-    "2026-12-24 Zacks: This Top Transportation Stock is a #1 (Strong Buy): Why It Should Be on Your Radar",
-    "2026-12-23 Zacks: Do Okeanis Eco Tankers' Fleet Upgrade Efforts Signal More Upside?",
-    "2026-12-22 Zacks: Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?",
-    "2026-12-16 Zacks: INSW Rides on Fleet-Expansion Efforts: Time to Buy the Stock?",
-    "2026-12-16 Fintel: International Seaways, Inc. Approves Dividend Equivalent Rights on December 10, 2026",
-    "2026-12-15 SEC: SEC 8-K · 임원 변동, 재무제표·첨부",
-    "2026-12-14 Zacks: Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW",
-    "2026-12-11 Zacks: Why Is Okeanis Eco Tankers Corp. (ECO) Down 2.4% Since Last Earnings Report?"
+    "2026-12-30 Simply Wall St.: 3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+    "2026-12-29 Zacks: Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
+    "2026-12-23 Trefis: Is Buying Commvault Stock Near A High A Mistake?",
+    "2026-12-21 Trefis: What Would Slower Growth Do To Rubrik Stock?",
+    "2026-12-17 Zacks: The Zacks Rank Explained: How to Find Strong Buy Computer and Technology Stocks",
+    "2026-12-17 The Motley Fool: Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
+    "2026-12-17 GlobeNewswire: Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
+    "2026-12-17 Simply Wall St.: Is Commvault Systems (CVLT) Still A Bargain After A 152% Run?",
+    "2026-12-17 Simply Wall St.: Commvault Systems (CVLT) Could Be 9% Undervalued Following Rising Earnings Expectations",
+    "2026-12-15 Zacks: Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors"
    ]
   },
   {
    "codeRank": 2,
-   "ticker": "TNK",
+   "ticker": "ABT",
    "tier": "S/A 만",
-   "sector": "Energy",
-   "industry": "Oil & Gas Midstream",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
    "rsTop": {
-    "m1": 7.1,
-    "m3": 55.5,
-    "m6": 4.1
+    "m1": 12.5,
+    "m3": 22.9,
+    "m6": 15.9
    },
    "ret": {
-    "m1": 12.33,
-    "m3": -3.14,
-    "m6": 44.63
+    "m1": 6.29,
+    "m3": 12.01,
+    "m6": 20.22
    },
    "base": {
-    "days": 39,
-    "weeks": 7.8,
-    "depthPct": 19,
-    "priorPct": 34.6,
-    "pivot": 100.69,
-    "pivotDate": "2026-11-02",
+    "days": 38,
+    "weeks": 7.6,
+    "depthPct": 14.2,
+    "priorPct": 23.2,
+    "pivot": 117.07,
+    "pivotDate": "2026-11-05",
     "breakDate": null
    },
-   "volX": 1.09,
-   "bbw": "0.172→0.193",
-   "checklist": "3/9",
-   "grades": [
-    "S1",
-    "A2"
-   ],
-   "gradeSummary": "4분기 운임을 역대 최고가로 미리 잡아 사상 최대 실적을 예고했다",
-   "minus": [
-    "증권가 2027년 주당 이익 전망은 올해의 절반 이하다",
-    "앞으로 3년간 새 배가 많이 나와 운임을 누를 수 있다",
-    "최근 일주일 새 다음 분기 이익 전망이 15% 내려갔다"
-   ],
-   "plus": [
-    "3분기 매출이 1년 전보다 61% 늘었다",
-    "빚이 사실상 없고 쌓아 둔 현금이 넉넉하다",
-    "정유 쪽이 돈을 잘 벌어 유조선 수요가 계속 늘고 있다"
-   ],
-   "nextEarnings": null,
-   "plan": {
-    "riskPct": 2,
-    "weightPct": 25,
-    "capped": true,
-    "stopPct": 3.2,
-    "realRiskPct": 0.8
-   },
-   "watchOnly": false,
-   "odds": {
-    "sameRule": {
-     "n": 3640,
-     "d5": {
-      "n": 3620,
-      "win": 53,
-      "med": 0.4,
-      "avg": 0.6
-     },
-     "d20": {
-      "n": 3534,
-      "win": 53,
-      "med": 0.7,
-      "avg": 1.5
-     },
-     "d60": {
-      "n": 3036,
-      "win": 57,
-      "med": 2.9,
-      "avg": 5.9
-     },
-     "rule": {
-      "n": 3595,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.6
-     },
-     "stopRate": 44
-    },
-    "ticker": [
-     {
-      "d": "2025-10-20",
-      "rs2": false,
-      "r20": 14.6,
-      "r60": 9.35,
-      "rule": 10.44
-     },
-     {
-      "d": "2026-01-07",
-      "rs2": false,
-      "r20": 13.06,
-      "r60": 28.44,
-      "rule": 15.04
-     },
-     {
-      "d": "2026-02-11",
-      "rs2": false,
-      "r20": -9.12,
-      "r60": 16.93,
-      "rule": 0.63
-     },
-     {
-      "d": "2026-10-08",
-      "rs2": false,
-      "r20": -19.45,
-      "r60": null,
-      "rule": -4.16
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-25 Motley Fool: Teekay Group Q3: Tanker Cash Tops $1.4 Billion",
-    "2026-12-21 The Motley Fool: 3 Things to Know About Teekay Tankers' Q3",
-    "2026-12-16 Zacks: Is TEEKAY TANK LTD (TNK) Stock Undervalued Right Now?",
-    "2026-12-09 Zacks: Teekay Tankers (TNK) Just Overtook the 50-Day Moving Average",
-    "2026-12-07 Zacks: Teekay Tankers (TNK) Just Flashed Golden Cross Signal: Do You Buy?",
-    "2026-12-01 Zacks: Wall Street Analysts Think Teekay Tankers (TNK) Is a Good Investment: Is It?",
-    "2026-11-25 Zacks: Should Value Investors Buy TEEKAY TANK LTD (TNK) Stock?"
-   ]
-  },
-  {
-   "codeRank": 3,
-   "ticker": "NMM",
-   "tier": "S/A 만",
-   "sector": "Industrials",
-   "industry": "Marine Shipping",
-   "rsTop": {
-    "m1": 4.3,
-    "m3": 33,
-    "m6": 6.7
-   },
-   "ret": {
-    "m1": 17.56,
-    "m3": 8.07,
-    "m6": 35.66
-   },
-   "base": null,
-   "volX": 2.87,
-   "bbw": "0.168→0.199",
-   "checklist": "1/9",
+   "volX": 1.24,
+   "bbw": "0.064→0.082",
+   "checklist": "4/9",
    "grades": [
     "A2",
-    "A1"
+    "B1",
+    "D2"
    ],
-   "gradeSummary": "유조선 운임이 올라 이익이 3배가 됐고 받아 놓은 계약도 사상 최대다",
+   "gradeSummary": "대장암 검진 검사에 나라가 쳐주는 값이 26% 올랐다",
    "minus": [
-    "배당이 분기당 0.06달러로 벌이에 비해 매우 적다",
-    "컨테이너선 하루 벌이는 1년 전과 거의 같다",
-    "새 배 7척을 사기로 해 돈이 나간다"
+    "값 인상이 매출에 다 반영되려면 3년쯤 걸린다",
+    "내년에 실제로 오르는 검사 단가는 5% 남짓에 그칠 전망이다",
+    "분유 소송이 아직 1만2700여 아기분 남아 있다"
    ],
    "plus": [
-    "4분기 운항일의 80%는 이미 계약을 끝냈다",
-    "빚을 예정보다 앞당겨 갚고 있다",
-    "대표가 2026-12-15 자기 돈으로 주식을 샀다"
+    "검진 검사 한 건당 받는 돈이 26% 늘었다",
+    "값을 깎겠다던 방침이 뒤집혀 걱정거리가 사라졌다",
+    "경쟁사 합의로 소송 비용 규모를 가늠하게 됐다"
    ],
    "nextEarnings": null,
    "plan": {
     "riskPct": 2,
     "weightPct": 25,
     "capped": true,
-    "stopPct": 2.6,
-    "realRiskPct": 0.64
+    "stopPct": 2,
+    "realRiskPct": 0.51
    },
    "watchOnly": false,
    "odds": {
@@ -348,155 +212,25 @@
     },
     "ticker": [
      {
-      "d": "2026-01-07",
+      "d": "2026-11-04",
       "rs2": false,
-      "r20": 7.54,
-      "r60": 23.16,
-      "rule": 11.21
-     },
-     {
-      "d": "2026-02-27",
-      "rs2": false,
-      "r20": -13.08,
-      "r60": -3.81,
-      "rule": -9.03
-     },
-     {
-      "d": "2026-05-05",
-      "rs2": false,
-      "r20": -8.34,
-      "r60": 4.12,
-      "rule": -5.71
-     },
-     {
-      "d": "2026-10-12",
-      "rs2": false,
-      "r20": -9.84,
+      "r20": -11.27,
       "r60": null,
-      "rule": -5.98
-     }
-    ]
-   },
-   "headlines": [
-    "2026-12-23 Simply Wall St.: Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
-    "2026-12-16 MT Newswires: Navios Maritime Partners Insider Bought Shares Worth $1,454,069, According to a Recent SEC Filing",
-    "2026-12-15 BNK Invest: Tuesday 12/15 Insider Buying Report: SYM, NMM",
-    "2026-11-19 Fintel: Navios Maritime Partners L.P. Enters $90.4 Million Credit Facility and Agrees to $124.0 Million Tanker Acquisition"
-   ]
-  },
-  {
-   "codeRank": 4,
-   "ticker": "GRVY",
-   "tier": "S/A 만",
-   "sector": "Communication Services",
-   "industry": "Electronic Gaming & Multimedia",
-   "rsTop": {
-    "m1": 13,
-    "m3": 24.4,
-    "m6": 17.5
-   },
-   "ret": {
-    "m1": 8.19,
-    "m3": 12.58,
-    "m6": 20.58
-   },
-   "base": null,
-   "volX": 1.49,
-   "bbw": "0.1→0.12",
-   "checklist": "1/9",
-   "grades": [
-    "A1",
-    "B1"
-   ],
-   "gradeSummary": "새로 낸 모바일 게임들이 매출을 1년 전보다 42% 끌어올렸다",
-   "minus": [
-    "원가가 매출보다 빨리 늘었다 — 원가 60% 증가, 매출 42% 증가",
-    "순이익은 1년 전보다 7.7% 느는 데 그쳤다",
-    "예전부터 하던 온라인 게임 매출은 줄고 있다"
-   ],
-   "plus": [
-    "2027년에 내놓을 신작이 10개가 넘는다",
-    "영업이익이 1년 전보다 35% 늘었다",
-    "현금을 넉넉히 쌓아 두고 있다"
-   ],
-   "nextEarnings": null,
-   "plan": {
-    "riskPct": 2,
-    "weightPct": 25,
-    "capped": true,
-    "stopPct": 2.5,
-    "realRiskPct": 0.64
-   },
-   "watchOnly": false,
-   "odds": {
-    "sameRule": {
-     "n": 3640,
-     "d5": {
-      "n": 3620,
-      "win": 53,
-      "med": 0.4,
-      "avg": 0.6
-     },
-     "d20": {
-      "n": 3534,
-      "win": 53,
-      "med": 0.7,
-      "avg": 1.5
-     },
-     "d60": {
-      "n": 3036,
-      "win": 57,
-      "med": 2.9,
-      "avg": 5.9
-     },
-     "rule": {
-      "n": 3595,
-      "win": 36,
-      "med": -1.9,
-      "avg": 0.6
-     },
-     "stopRate": 44
-    },
-    "ticker": [
-     {
-      "d": "2026-01-12",
-      "rs2": false,
-      "r20": 4.86,
-      "r60": -4.72,
       "rule": -5.06
-     },
-     {
-      "d": "2026-04-20",
-      "rs2": false,
-      "r20": 0.54,
-      "r60": -1.27,
-      "rule": -1.4
-     },
-     {
-      "d": "2026-06-01",
-      "rs2": false,
-      "r20": -0.32,
-      "r60": 10.99,
-      "rule": -4.26
-     },
-     {
-      "d": "2026-08-07",
-      "rs2": false,
-      "r20": 6.52,
-      "r60": 0.22,
-      "rule": 5.45
-     },
-     {
-      "d": "2026-11-09",
-      "rs2": false,
-      "r20": 0.6,
-      "r60": null,
-      "rule": -0.66
      }
     ]
    },
    "headlines": [
-    "2026-12-16 Fintel: GRAVITY Co., Ltd. Announces Notice of Closing of the Shareholder Register"
+    "2026-12-30 Zacks: Is Abbott (ABT) a Buy as Wall Street Analysts Look Optimistic?",
+    "2026-12-30 Investing.com: Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+    "2026-12-30 Stocktwits: Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
+    "2026-12-30 TIKR: Abbott Rises 4% as Reckitt’s $425 Million Baby Formula Settlement Eases Litigation Fears",
+    "2026-12-30 Proactive: Reckitt agrees to pay up to $425 million to settle baby formula claims",
+    "2026-12-29 Simply Wall St.: Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact",
+    "2026-12-29 Trefis: Is Abbott Stock About To Rebound?",
+    "2026-12-28 Zacks: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
+    "2026-12-25 Zacks: NVST or ABT: Which Is the Better Value Stock Right Now?",
+    "2026-12-24 Zacks: Abbott (ABT) Rises Higher Than Market: Key Facts"
    ]
   }
  ]

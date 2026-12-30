@@ -2471,44 +2471,58 @@
   ]
  },
  "CVLT": {
-  "session": "2026-12-04",
-  "date": "2026-12-04",
+  "session": "2026-12-30",
+  "date": "2026-12-30",
   "grades": [
    "B1"
   ],
-  "summary": "아마존 클라우드용 복구 기능을 새로 내놨다",
+  "summary": "유럽에서 대신 팔아 줄 파트너를 넓혔다",
   "evidence": [
    {
-    "claim": "아마존 클라우드용 복구 서비스에 백업 안에서 랜섬웨어 흔적을 찾아내는 기능과 AI가 쓸 수 있는 연결 기능을 더했다. 위험한 삭제는 사람 승인을 받게 했다.",
-    "url": "https://finance.yahoo.com/technology/ai/articles/commvault-brings-risk-informed-agent-133000764.html",
-    "date": "2026-11-30",
-    "linkOk": false
+    "claim": "유럽 복구 서비스 업체 데이터배럭스와 손잡고, 그 회사가 코발트 기술로 복구 서비스를 대신 팔게 했다. 계약 금액은 밝히지 않았다.",
+    "url": "https://www.storagenewsletter.com/2026/12/16/commvault-and-databarracks-deepen-strategic-partnership-for-resilience-in-the-frontier-ai-era/",
+    "date": "2026-12-03",
+    "linkOk": true
    },
    {
-    "claim": "분기 매출은 1년 전보다 13% 늘었고 1년 단위 구독 매출은 20% 늘어 11억 400만 달러가 됐다. 올해 구독 매출 목표도 조금 올렸다.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+    "claim": "발표 당일 주가가 장중 9.1% 올라 177.50달러로 1년 만의 최고가를 새로 썼다.",
+    "url": "https://stockstory.org/us/stocks/nasdaq/cvlt/news/why-up-down/why-are-commvault-shares-soaring-today",
+    "date": "2026-12-03",
+    "linkOk": true
+   },
+   {
+    "claim": "참고(두 달 전 실적): 구독으로 묶인 1년치 매출이 11억 달러로 1년 전보다 20% 늘었고, 분기 매출은 13% 늘었다.",
+    "url": "https://www.stocktitan.net/sec-filings/CVLT/8-k-commvault-systems-inc-reports-material-event-7a00048113a4.html",
     "date": "2026-10-27",
     "linkOk": true
    }
   ],
   "plus": [
-   "1년 단위 구독 매출이 20% 속도로 늘고 있다",
-   "분기 영업이익이 1년 전보다 두 배 넘게 늘었다"
+   "구독으로 받는 1년치 매출이 1년 전보다 20% 늘었다",
+   "발표 당일 1년 만의 최고가를 새로 썼다",
+   "100,000곳 넘는 기업이 쓰고 있다"
   ],
   "minus": [
-   "새 기능이 당장 회사 가치 판단을 바꿀 정도는 아니라는 평가가 있다",
-   "최고재무책임자 자리가 비어 임시로 채워 둔 상태다"
+   "이번 제휴로 돈을 얼마나 더 버는지 안 밝혔다",
+   "재무 책임자가 11월에 떠나 아직 후임이 없다",
+   "다음 분기 주당 이익 예상이 3개월 새 3% 깎였다"
   ],
   "next": [
-   "2027-01-26 예정 다음 실적에서 구독 매출 목표(12억 500만~12억 1,500만 달러)를 지키는지",
-   "새 복구 기능이 고객 수나 매출로 확인되는지"
+   "2027-01-26 실적에서 구독 매출이 회사가 말한 2.93억~2.97억 달러 안에 드는지",
+   "새 재무 책임자를 누구로 뽑는지"
   ],
   "plain": true,
   "eventDate": null,
-  "company": "기업의 데이터와 시스템을 백업해 두고 사고가 나면 깨끗한 상태로 되살려 주는 소프트웨어를 구독료로 판다.",
+  "company": "회사의 데이터·시스템이 해킹이나 장애로 망가졌을 때 원래 상태로 되돌려 주는 소프트웨어를 구독료로 파는 회사다.",
   "history": [
    {
     "date": "2026-12-04",
+    "grades": [
+     "B1"
+    ]
+   },
+   {
+    "date": "2026-12-30",
     "grades": [
      "B1"
     ]
@@ -5314,6 +5328,63 @@
     "date": "2026-12-29",
     "grades": [
      "C"
+    ]
+   }
+  ]
+ },
+ "ABT": {
+  "session": "2026-12-30",
+  "date": "2026-12-30",
+  "grades": [
+   "A2",
+   "B1",
+   "D2"
+  ],
+  "summary": "대장암 검진 검사에 나라가 쳐주는 값이 26% 올랐다",
+  "evidence": [
+   {
+    "claim": "미국 건강보험 당국이 대장암 검진 검사 '콜로가드 플러스'에 쳐주는 값을 592달러에서 745달러로 26% 올렸다. 504달러로 깎겠다던 방침을 뒤집은 것이다.",
+    "url": "https://www.investing.com/news/stock-market-news/abbott-shares-rise-4-after-cms-hikes-cologuard-plus-reimbursement-by-26-5107683",
+    "date": "2026-12-30",
+    "linkOk": true
+   },
+   {
+    "claim": "증권사 에버코어는 \"값이 594달러로 유지되는 가장 좋은 시나리오보다도 나은 결과\"라고 했다. 주가는 4% 올라 두 달 만에 가장 큰 하루 상승이었다.",
+    "url": "https://finance.yahoo.com/healthcare/articles/abbott-medicare-reimbursement-hike-surpasses-174014200.html",
+    "date": "2026-12-30",
+    "linkOk": false
+   },
+   {
+    "claim": "같은 분유 소송을 겪던 경쟁사 레킷이 1만5천여 건을 최대 4억2500만 달러에 합의해, 애보트의 남은 소송 부담도 생각보다 작을 거라는 기대가 나왔다.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-rises-4-reckitt-425-152702335.html",
+    "date": "2026-12-30",
+    "linkOk": false
+   }
+  ],
+  "plus": [
+   "검진 검사 한 건당 받는 돈이 26% 늘었다",
+   "값을 깎겠다던 방침이 뒤집혀 걱정거리가 사라졌다",
+   "경쟁사 합의로 소송 비용 규모를 가늠하게 됐다"
+  ],
+  "minus": [
+   "값 인상이 매출에 다 반영되려면 3년쯤 걸린다",
+   "내년에 실제로 오르는 검사 단가는 5% 남짓에 그칠 전망이다",
+   "분유 소송이 아직 1만2700여 아기분 남아 있다"
+  ],
+  "next": [
+   "2027-01-28 실적에서 암 진단 매출이 얼마나 늘었는지",
+   "보험회사들과 새 가격 계약을 언제 맺는지"
+  ],
+  "plain": true,
+  "eventDate": null,
+  "company": "혈당측정기 같은 의료기기와 병원 진단검사, 분유·영양식, 복제약을 파는 회사다. 올해 3월 암 조기검진 회사 이그잭트사이언스를 사들였다.",
+  "history": [
+   {
+    "date": "2026-12-30",
+    "grades": [
+     "A2",
+     "B1",
+     "D2"
     ]
    }
   ]
